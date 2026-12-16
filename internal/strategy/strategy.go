@@ -19,7 +19,7 @@ const (
 	// commit.
 	Nested = "nested"
 	// Serial runs one pipeline per commit, one at a time. It is the
-	// baseline.
+	// first baseline.
 	Serial = "serial"
 	// Batch runs one shard of all pending commits, with no smaller shard to
 	// fall back to. It is the baseline that shows what the nested shards add.

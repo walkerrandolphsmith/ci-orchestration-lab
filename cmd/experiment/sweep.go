@@ -162,7 +162,13 @@ func sweepCmd(args []string) error {
 				if err != nil {
 					return fmt.Errorf("%s: %w", r.cfg.Name, err)
 				}
-				sw.Base = rep.Base
+				// Every run clones HEAD again, and the summary cites one base
+				// commit for all of them.
+				if sw.Base == "" {
+					sw.Base = rep.Base
+				} else if rep.Base != sw.Base {
+					return fmt.Errorf("%s ran from commit %s, but the sweep started at %s: HEAD moved, no summary written", r.cfg.Name, short(rep.Base), short(sw.Base))
+				}
 				sw.Runs = append(sw.Runs, SweepRun{Name: r.cfg.Name, Strategy: st, Rate: rate, Seed: seed, Outcome: rep.Outcome, Summary: rep.Summary})
 			}
 		}
