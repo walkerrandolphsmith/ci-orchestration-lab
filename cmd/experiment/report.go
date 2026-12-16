@@ -189,7 +189,7 @@ func writeEvidence(o runOpts, r Report) error {
 				if err != nil {
 					continue
 				}
-				fmt.Fprintf(&runs, "==> %s (round %d, %d commit(s), %s) <==\n%s\n", sh.RunID, rd.ID, sh.Size, sh.Status, data)
+				fmt.Fprintf(&runs, "==> %s (round %d, %s, %s) <==\n%s\n", sh.RunID, rd.ID, plural(sh.Size, "commit"), sh.Status, data)
 			}
 		}
 		if err := os.WriteFile(base+"-runs.log", []byte(scrub(runs.String())), 0o644); err != nil {
@@ -228,6 +228,13 @@ func secs(v float64) string {
 	return fmt.Sprintf("%.1fs", v)
 }
 
+func plural(n int, word string) string {
+	if n == 1 {
+		return "1 " + word
+	}
+	return fmt.Sprintf("%d %ss", n, word)
+}
+
 func short(sha string) string {
 	if len(sha) > 7 {
 		return sha[:7]
@@ -246,7 +253,11 @@ func markdown(r Report) string {
 		if t.IsZero() {
 			return ""
 		}
-		return fmt.Sprintf("+%.1fs", t.Sub(first).Seconds())
+		d := t.Sub(first).Seconds()
+		if d > -0.05 && d < 0 {
+			d = 0
+		}
+		return fmt.Sprintf("%+.1fs", d)
 	}
 
 	fmt.Fprintf(&b, "# Experiment %s\n\n", c.Name)
@@ -328,7 +339,7 @@ func markdown(r Report) string {
 			if strings.HasPrefix(sh.Result.URL, "https://") {
 				link = fmt.Sprintf("[%s](%s)", sh.RunID, sh.Result.URL)
 			}
-			fmt.Fprintf(&b, "- %s (%d commits, %s): %s\n", link, sh.Size, sh.Status, why)
+			fmt.Fprintf(&b, "- %s (%s, %s): %s\n", link, plural(sh.Size, "commit"), sh.Status, why)
 		}
 	}
 	if n == 0 {

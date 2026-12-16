@@ -137,7 +137,7 @@ func (p *proc) stop() {
 	if p == nil || p.cmd.Process == nil {
 		return
 	}
-	p.cmd.Process.Signal(syscall.SIGTERM)
+	p.cmd.Process.Signal(syscall.SIGINT) // gh webhook forward deletes its hook on SIGINT
 	done := make(chan struct{})
 	go func() { p.cmd.Wait(); close(done) }()
 	select {
