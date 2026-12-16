@@ -15,6 +15,7 @@ import (
 	"net/http"
 	"os"
 	"os/exec"
+	"os/signal"
 	"path/filepath"
 	"strings"
 	"syscall"
@@ -131,25 +132,72 @@ type proc struct {
 	name string
 	cmd  *exec.Cmd
 	log  string
+	done chan struct{}
 }
 
+// launch starts cmd in its own process group, so that a signal reaches every
+// process it spawns. gh runs an extension as a child process and does not
+// pass SIGINT on to it. WaitDelay stops Wait from blocking on an output pipe
+// that a leftover child still holds open. Only the goroutine here calls Wait.
+func launch(name, log string, cmd *exec.Cmd, after func()) (*proc, error) {
+	cmd.SysProcAttr = &syscall.SysProcAttr{Setpgid: true}
+	cmd.WaitDelay = 5 * time.Second
+	if err := cmd.Start(); err != nil {
+		return nil, err
+	}
+	p := &proc{name: name, cmd: cmd, log: log, done: make(chan struct{})}
+	go func() {
+		cmd.Wait()
+		after()
+		close(p.done)
+	}()
+	return p, nil
+}
+
+// stop sends SIGINT to the process group, so gh webhook forward deletes its
+// hook, and waits for the whole group to exit. It sends SIGKILL to the group
+// if the processes do not exit in time.
 func (p *proc) stop() {
-	if p == nil || p.cmd.Process == nil {
+	if p == nil {
 		return
 	}
-	p.cmd.Process.Signal(syscall.SIGINT) // gh webhook forward deletes its hook on SIGINT
-	done := make(chan struct{})
-	go func() { p.cmd.Wait(); close(done) }()
-	select {
-	case <-done:
-	case <-time.After(10 * time.Second):
-		p.cmd.Process.Kill()
-		<-done
+	pgid := p.cmd.Process.Pid
+	syscall.Kill(-pgid, syscall.SIGINT)
+	if !p.wait(pgid, 15*time.Second) {
+		logf("%s did not exit after SIGINT, sending SIGKILL", p.name)
+		syscall.Kill(-pgid, syscall.SIGKILL)
+		if !p.wait(pgid, 10*time.Second) {
+			logf("%s did not exit after SIGKILL", p.name)
+		}
 	}
+}
+
+// wait reports whether the process and every member of its group exited
+// before the timeout.
+func (p *proc) wait(pgid int, timeout time.Duration) bool {
+	deadline := time.After(timeout)
+	select {
+	case <-p.done:
+	case <-deadline:
+		return false
+	}
+	for syscall.Kill(-pgid, 0) == nil {
+		select {
+		case <-deadline:
+			return false
+		case <-time.After(100 * time.Millisecond):
+		}
+	}
+	return true
 }
 
 func run(o runOpts) error {
-	ctx, cancel := context.WithTimeout(context.Background(), o.timeout)
+	// The children run in their own process groups, so a terminal interrupt
+	// does not reach them. Cancel the context instead, so the deferred stops
+	// run and the temporary webhook is deleted.
+	sigCtx, stopSignals := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
+	defer stopSignals()
+	ctx, cancel := context.WithTimeout(sigCtx, o.timeout)
 	defer cancel()
 
 	source, err := filepath.Abs(o.source)
@@ -169,16 +217,16 @@ func run(o runOpts) error {
 	}
 	logf("work directory %s", o.work)
 
-	bin := filepath.Join(o.work, "bin")
-	for _, c := range []string{"receiver", "scheduler"} {
-		if err := sh(ctx, source, "go", "build", "-o", filepath.Join(bin, c), "./cmd/"+c); err != nil {
-			return fmt.Errorf("build %s: %w", c, err)
-		}
-	}
-
 	repo := filepath.Join(o.work, "repo")
 	if err := sh(ctx, "", "git", "clone", "--quiet", "--no-local", source, repo); err != nil {
 		return err
+	}
+	// Build the services from the clone, so they match the base commit.
+	bin := filepath.Join(o.work, "bin")
+	for _, c := range []string{"receiver", "scheduler"} {
+		if err := sh(ctx, repo, "go", "build", "-o", filepath.Join(bin, c), "./cmd/"+c); err != nil {
+			return fmt.Errorf("build %s: %w", c, err)
+		}
 	}
 	if err := git(ctx, repo, "checkout", "--quiet", "-B", o.cfg.Branch); err != nil {
 		return err
@@ -310,6 +358,10 @@ func run(o runOpts) error {
 	return writeEvidence(o, rep)
 }
 
+// httpClient talks to the local receiver and scheduler. The timeout keeps a
+// stuck service from hanging the experiment.
+var httpClient = &http.Client{Timeout: 10 * time.Second}
+
 func logf(format string, args ...any) {
 	fmt.Fprintf(os.Stderr, "experiment: "+format+"\n", args...)
 }
@@ -332,11 +384,12 @@ func start(work, name, path string, args, env []string) (*proc, error) {
 	cmd := exec.Command(path, args...)
 	cmd.Env = append(os.Environ(), env...)
 	cmd.Stdout, cmd.Stderr = f, f
-	if err := cmd.Start(); err != nil {
+	p, err := launch(name, logPath, cmd, func() { f.Close() })
+	if err != nil {
+		f.Close()
 		return nil, err
 	}
-	go func() { cmd.Wait(); f.Close() }()
-	return &proc{name: name, cmd: cmd, log: logPath}, nil
+	return p, nil
 }
 
 // startForward runs gh webhook forward and waits until it says it is
@@ -351,7 +404,9 @@ func startForward(ctx context.Context, work, repo, url, secret string) (*proc, e
 	cmd := exec.Command("gh", "webhook", "forward", "--repo="+repo, "--events=push", "--url="+url, "--secret="+secret)
 	pr, pw := io.Pipe()
 	cmd.Stdout, cmd.Stderr = io.MultiWriter(f, pw), io.MultiWriter(f, pw)
-	if err := cmd.Start(); err != nil {
+	p, err := launch("forward", logPath, cmd, func() { pw.Close(); f.Close() })
+	if err != nil {
+		f.Close()
 		return nil, err
 	}
 	ready := make(chan struct{})
@@ -365,8 +420,6 @@ func startForward(ctx context.Context, work, repo, url, secret string) (*proc, e
 			}
 		}
 	}()
-	p := &proc{name: "forward", cmd: cmd, log: logPath}
-	go func() { cmd.Wait(); pw.Close(); f.Close() }()
 	select {
 	case <-ready:
 		// Give GitHub a moment to activate the hook.
@@ -384,7 +437,7 @@ func startForward(ctx context.Context, work, repo, url, secret string) (*proc, e
 
 func waitHealthy(ctx context.Context, url string) error {
 	for i := 0; i < 100; i++ {
-		resp, err := http.Get(url)
+		resp, err := httpClient.Get(url)
 		if err == nil {
 			resp.Body.Close()
 			if resp.StatusCode == 200 {
@@ -438,7 +491,7 @@ func waitDone(ctx context.Context, addr string, commits int) string {
 }
 
 func getJSON(url string, v any) error {
-	resp, err := http.Get(url)
+	resp, err := httpClient.Get(url)
 	if err != nil {
 		return err
 	}
@@ -492,7 +545,7 @@ func deliverPush(ctx context.Context, addr, secret, branch, before, after, msg s
 	req.Header.Set(webhook.EventHeader, "push")
 	req.Header.Set(webhook.DeliveryHeader, after)
 	req.Header.Set(webhook.SignatureHeader, webhook.Sign([]byte(secret), body))
-	resp, err := http.DefaultClient.Do(req)
+	resp, err := httpClient.Do(req)
 	if err != nil {
 		return err
 	}
