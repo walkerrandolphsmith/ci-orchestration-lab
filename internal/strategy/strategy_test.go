@@ -21,6 +21,10 @@ func TestSizes(t *testing.T) {
 		{"capped", 40, 16, Nested, []int{16, 8, 4, 1}},
 		{"no cap", 40, 0, Nested, []int{40, 20, 10, 1}},
 		{"serial", 9, 16, Serial, []int{1}},
+		// The batch-only baseline: one shard, never a smaller one.
+		{"batch", 10, 16, Batch, []int{10}},
+		{"batch capped", 40, 16, Batch, []int{16}},
+		{"batch empty", 0, 16, Batch, nil},
 	}
 	for _, c := range cases {
 		if got := Sizes(c.strategy, c.n, c.max); !reflect.DeepEqual(got, c.want) {

@@ -3,6 +3,8 @@
 //	experiment run     produce a stream of commits on an orchestrated branch,
 //	                   run the receiver and the scheduler against it, wait
 //	                   until every commit is verified, and write a report
+//	experiment sweep   repeat local runs over several strategies, flake
+//	                   rates and seeds, and write one summary of them all
 //	experiment compare write a comparison of several run reports
 //
 // In local mode the commits go to a scratch clone and the driver delivers
@@ -25,6 +27,8 @@ func main() {
 	switch os.Args[1] {
 	case "run":
 		err = runCmd(os.Args[2:])
+	case "sweep":
+		err = sweepCmd(os.Args[2:])
 	case "compare":
 		err = compareCmd(os.Args[2:])
 	default:
@@ -37,6 +41,6 @@ func main() {
 }
 
 func usage() {
-	fmt.Fprintln(os.Stderr, "usage: experiment run [flags] | experiment compare [flags] report.json...")
+	fmt.Fprintln(os.Stderr, "usage: experiment run [flags] | experiment sweep [flags] | experiment compare [flags] report.json...")
 	os.Exit(2)
 }
