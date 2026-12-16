@@ -30,15 +30,18 @@ The main evidence is two real experiments on GitHub: real pushes, real
 webhooks and real GitHub Actions runs (see
 [Evidence: GitHub Actions](#evidence-github-actions)). The local evidence
 comes from the same system on one laptop with the local executor (see
-[Evidence: local runs](#evidence-local-runs)). Both were produced by the
-scripts in `scripts/`, and every number below comes from the files they
-wrote under [docs/evidence](docs/evidence).
+[Evidence: local runs](#evidence-local-runs)), and a
+[seed sweep](#evidence-seed-sweep) repeats the local comparison over ten
+seeds. All of it was produced by the scripts in `scripts/`, and the measured
+numbers below come from the files they wrote under
+[docs/evidence](docs/evidence).
 
 - [The problem](#the-problem)
 - [The naive strategy](#the-naive-strategy)
 - [How the lab is built](#how-the-lab-is-built)
 - [Evidence: GitHub Actions](#evidence-github-actions)
 - [Evidence: local runs](#evidence-local-runs)
+- [Evidence: seed sweep](#evidence-seed-sweep)
 - [Run it yourself](#run-it-yourself)
 - [Repository layout](#repository-layout)
 - [Known limitations](#known-limitations)
@@ -108,10 +111,15 @@ keeps the queue, every round, every shard result and a decision log:
 `baseline`, `queued`, `plan`, `advance`, `fallback`, `requeue`, `stall`,
 `resume` and `resubmit`. The evidence reports print this log.
 
-**The baseline is one run per commit.** The same receiver with
+**The first baseline is one run per commit.** The same receiver with
 `-strategy serial` tests one commit at a time, in order, and retries a
-failed run. The experiments run both strategies on the same stream of
-commits.
+failed run.
+
+**The second baseline is batch-only.** With `-strategy batch` a round is one
+shard of all pending commits (capped like the largest nested shard), with no
+smaller shard to fall back to. It has the same stall rule. Comparing it with
+nested shards shows what the extra shards buy and what they cost. The
+experiments run the strategies on the same stream of commits.
 
 ## How the lab is built
 
@@ -424,6 +432,51 @@ commits, the broken one included. The naive strategy treats a commit as
 verified when a later commit passes. It does not say that the broken commit
 on its own was broken. See [Known limitations](#known-limitations).
 
+## Evidence: seed sweep
+
+Produced by `make evidence-sweep` (`scripts/evidence-sweep.sh`) on an Apple
+Silicon laptop with Go 1.27.4, from base commit `60d145d`. It runs the local
+experiment with the settings of the local runs above (32 commits, one every
+0.5 seconds) for each of the three strategies, at flake rates of 0.03, 0.06
+and 0.12 per change test, with ten seeds each: 90 runs, about 90 minutes.
+The results of every run are in
+[sweep.md](docs/evidence/sweep.md) and
+[sweep.json](docs/evidence/sweep.json).
+
+| Flake rate | Strategy | Runs that verified all 32 commits | Time to verify all 32, median (real) | Runner time, median (modeled) |
+|---|---|---|---|---|
+| 0.03 | Nested shards | 10 of 10 | 23.5s | 3.2h |
+| 0.03 | Batch-only | 10 of 10 | 23.9s | 1.1h |
+| 0.03 | One run per commit | 10 of 10 | 113.5s | 4.7h |
+| 0.06 | Nested shards | 10 of 10 | 24.3s | 3.4h |
+| 0.06 | Batch-only | 6 of 10 | 24.6s | 1.1h |
+| 0.06 | One run per commit | 10 of 10 | 112.0s | 4.7h |
+| 0.12 | Nested shards | 10 of 10 | 30.6s | 4.1h |
+| 0.12 | Batch-only | 1 of 10 | 28.8s | 1.3h |
+| 0.12 | One run per commit | 9 of 10 | 118.8s | 5.0h |
+
+The medians cover only the runs that verified every commit. That flatters
+batch-only at the higher rates, where its few finished runs are the lucky
+ones: at 0.12 its figures come from a single run.
+
+- **Nested shards finished every run,** and at the median took about a fifth
+  to a quarter of the time of one run per commit.
+- **Batch-only is as fast and much cheaper while flakes are rare.** At 0.03
+  it used about a third of the runner time of nested shards.
+- **Batch-only stalls as flakes grow.** It stalled in 4 of 10 runs at 0.06
+  and 9 of 10 at 0.12. One flake fails the whole round, and after 3 such
+  rounds in a row the receiver takes it for a real break and waits.
+- **One run per commit stalled once,** at 0.12, when one commit flaked 3
+  times in a row.
+
+A stall is not permanent: the next push resumes the receiver. In these runs
+the stream had ended, so nothing did. On a branch that keeps receiving
+commits, a stall would be a delay instead.
+
+The flake draws depend only on the seed, the run id and the change id. Which
+commits share a round depends on timing, so a repeat of the sweep can plan
+different rounds and these counts can move.
+
 ## Run it yourself
 
 | Tool | Version used for the evidence |
@@ -438,6 +491,7 @@ on its own was broken. See [Known limitations](#known-limitations).
 make test            # the lab's tests with the race detector
 make lint            # gofmt, go vet, shellcheck
 make evidence-local  # the local experiments, about 3 minutes, rewrites docs/evidence/local-*
+make evidence-sweep  # the seed sweep, about 90 minutes, rewrites docs/evidence/sweep.*
 make evidence-github # the GitHub experiments, about 15 minutes, rewrites docs/evidence/gh-*
 ```
 
@@ -448,6 +502,13 @@ One experiment by hand, locally:
 ```sh
 go run ./cmd/experiment run -name try -strategy nested -commits 16 \
   -interval 500ms -flake-rate 0.06 -out /tmp/lab-evidence
+```
+
+A smaller sweep by hand, with lists separated by commas:
+
+```sh
+go run ./cmd/experiment sweep -strategies nested,batch -flake-rates 0.06 \
+  -seeds s01,s02 -out /tmp/lab-sweep
 ```
 
 `-broken N -fix M` makes commit N really broken and commit M its fix.
@@ -493,7 +554,7 @@ internal/webhook/        X-Hub-Signature-256 and the push payload
 subject/                 the subject under orchestration (own Go module)
   ci/pipeline.sh         its pipeline, used by the workflow and the local executor
 .github/workflows/       orchestrated.yml (the subject's pipeline), ci.yml (the lab's CI)
-scripts/                 evidence-local.sh, evidence-github.sh
+scripts/                 evidence-local.sh, evidence-sweep.sh, evidence-github.sh
 docs/evidence/           reports, state, logs and run logs written by the scripts
 ```
 
@@ -528,8 +589,12 @@ docs/evidence/           reports, state, logs and run logs written by the script
 - **Time is scaled.** Only the modeled sleeps scale. Compiling the tests,
   starting a runner and the GitHub API do not, so on GitHub the real
   durations are mostly runner overhead.
-- **Few experiments.** Each strategy ran once per setting with one seed.
-  The runs show the mechanism. They are not a benchmark.
+- **Limited experiments.** The GitHub experiments and the local runs ran
+  once per strategy with one seed. The [seed sweep](#evidence-seed-sweep)
+  repeats the local comparison over ten seeds at three flake rates, but on
+  one machine, with one stream length and push rate, no really broken commit
+  and only independent flakes. Ten seeds show the direction, not a precise
+  stall rate. It is not a benchmark.
 
 ## Possible extensions
 
