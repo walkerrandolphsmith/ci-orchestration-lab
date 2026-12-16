@@ -264,12 +264,78 @@ Each run prints both durations, for example
 
 ## Evidence: GitHub Actions
 
-GITHUB_EVIDENCE
+Produced by `make evidence-github` (`scripts/evidence-github.sh`) on
+2026-12-16, from base commit `6555007`. In this experiment every part is
+real. The driver pushes commits to `lab/gh-nested` (or `lab/gh-serial`) in
+this repository. GitHub sends the `push` webhooks through a temporary
+repository webhook, which `gh webhook forward` creates and then deletes. The
+scheduler dispatches `orchestrated.yml` on GitHub-hosted `ubuntu-24.04`
+runners. Only the receiver and the scheduler run on the laptop. Each
+experiment pushes 16 commits, one about every 11.5 seconds (a 10 second wait
+plus the push). Both use a flake rate of 0.08 per change test, the same
+seed, a time scale of 0.005 and a concurrency limit of 4.
+
+A GitHub run took 22 to 36 seconds from start to end, 28 seconds on
+average. Most of that time is the runner, the checkout and the Go setup,
+which are not scaled. So a commit arrived about every 11.5 seconds, and one
+run took about 28 seconds. This is
+the same shape as the local runs: commits arrive faster than one run can
+verify them.
+
+| Measure | Nested shards | One run per commit |
+|---|---|---|
+| Time to verify all 16 commits (real) | 3.5min | 9.7min |
+| Push to verified, mean (real) | 56.1s | 3.6min |
+| Push to verified, max (real) | 85.2s | 6.8min |
+| Pipeline runs | 15 (14 passed, 1 failed) | 17 (16 passed, 1 failed) |
+| Rounds | 6 | 17 |
+| Fallbacks to a smaller shard | 1 | 0 |
+| Most runs at once | 3 | 1 |
+| Runner time, all runs added up (real) | 6.8min | 8.2min |
+| Runner time, all runs added up (modeled) | 2.2h | 2.4h |
+
+The comparison is in
+[docs/evidence/gh-comparison.md](docs/evidence/gh-comparison.md). The
+reports [gh-nested.md](docs/evidence/gh-nested.md) and
+[gh-serial.md](docs/evidence/gh-serial.md) link every shard to its GitHub
+Actions run. The receiver and scheduler logs are in the `.log` files.
+
+**The nested strategy kept up.** It needed 6 rounds and 15 runs:
+
+| Round | Pending | Shards (commits: result) | Verified |
+|---|---|---|---|
+| 1 | 1 | 1: passed | 1 |
+| 2 | 2 | 2: passed, 1: passed | 2 |
+| 3 | 3 | [3: failed](https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790936617), [2: passed](https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790936626), 1: passed | 2, fallback |
+| 4 | 4 | 4: passed, 2: passed, 1: passed | 4 |
+| 5 | 4 | 4: passed, 2: passed, 1: passed | 4 |
+| 6 | 3 | 3: passed, 2: passed, 1: passed | 3 |
+
+In round 3 the shard of 3 failed on the flaky test
+`TestChangeVerification/c0005`. The receiver fell back to the shard of 2,
+which passed, and verified commits 4 and 5. Commit 6 went back to the queue,
+and in round 4 a shard of 4 verified it together with commits 7 to 9. A
+round took about 30 to 40 seconds, and in that time 3 or 4 new commits
+arrived. So no round had more than 4 commits to verify, and the last commit
+was verified 39 seconds after its push.
+
+**The serial baseline fell behind.** Its runs took about as long as the
+nested runs, but each run verified only one commit, so the queue grew with
+every push. The last commit was verified 6.8 minutes after its push. One
+run flaked
+([round 14](https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792725914),
+on `TestChangeVerification/c0014`), and the retry passed.
+
+On GitHub the nested strategy also used fewer runs (15 against 17) and less
+runner time (6.8 against 8.2 real minutes). A run over 4 commits took about
+as long as a run over 1 commit, because the fixed cost of a run is much
+larger than the scaled test time. The local runs show the other side: there
+a larger shard costs more, because the scaled tests are most of a run.
 
 ## Evidence: local runs
 
 Produced by `make evidence-local` (`scripts/evidence-local.sh`) on an Apple
-Silicon laptop with Go 1.27.4. The driver clones the repository into a
+Silicon laptop with Go 1.27.4, from base commit `7efb008`. The driver clones the repository into a
 scratch directory, starts the receiver and the scheduler with the local
 executor, and makes 32 commits on `lab/local-nested` (or
 `lab/local-serial`), one every 0.5 seconds. For each commit it sends the
@@ -372,7 +438,7 @@ on its own was broken. See [Known limitations](#known-limitations).
 make test            # the lab's tests with the race detector
 make lint            # gofmt, go vet, shellcheck
 make evidence-local  # the local experiments, about 3 minutes, rewrites docs/evidence/local-*
-make evidence-github # the GitHub experiments, about 30 minutes, rewrites docs/evidence/gh-*
+make evidence-github # the GitHub experiments, about 15 minutes, rewrites docs/evidence/gh-*
 ```
 
 The experiments clone `HEAD`, so commit your changes first.

@@ -1,0 +1,1476 @@
+{
+  "config": {
+    "name": "gh-nested",
+    "mode": "github",
+    "strategy": "nested",
+    "branch": "lab/gh-nested",
+    "commits": 16,
+    "interval_seconds": 10,
+    "flake_rate": 0.08,
+    "flake_seed": "lab",
+    "time_scale": 0.005,
+    "concurrency": 4,
+    "max_batch": 16,
+    "github_repo": "walkerrandolphsmith/ci-orchestration-lab"
+  },
+  "base": "65550072e55d97e971364fe18564641fdaec2a2c",
+  "started_at": "2026-12-16T11:55:38.097146Z",
+  "finished_at": "2026-12-16T11:59:14.97114Z",
+  "outcome": "all verified",
+  "pushed": [
+    {
+      "seq": 1,
+      "sha": "d07d78a10072ec56bfa1fddb1c491b3907ac2aac",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:55:43.421864Z"
+    },
+    {
+      "seq": 2,
+      "sha": "42a6c632af2e5f74cad76bf16762970ad0be8da7",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:55:55.089036Z"
+    },
+    {
+      "seq": 3,
+      "sha": "cf0545bd2574ff7974b4db612d280b01b545f272",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:56:06.658769Z"
+    },
+    {
+      "seq": 4,
+      "sha": "73761d0df4e4bf8ef4d1301a76bdf3d7aad799bb",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:56:18.138223Z"
+    },
+    {
+      "seq": 5,
+      "sha": "1842dd615c6a07fc4a5e2dc17f6ae44438b9cd42",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:56:29.472008Z"
+    },
+    {
+      "seq": 6,
+      "sha": "0d62227da79b3e1c8a81fb82b55df6e4b12ddb61",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:56:40.914239Z"
+    },
+    {
+      "seq": 7,
+      "sha": "7585d42aca25afad1e4503c66f2d43a2f7cecd5f",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:56:52.441593Z"
+    },
+    {
+      "seq": 8,
+      "sha": "aee818991fb4c4af5ca518ce33a6cd3e69f8fe9c",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:57:04.006518Z"
+    },
+    {
+      "seq": 9,
+      "sha": "38fa469856260207c0fc8e2ac4a0c3f001c65d73",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:57:15.378235Z"
+    },
+    {
+      "seq": 10,
+      "sha": "dd8300821ba223c475966f9b1cefaf1487bcd9a5",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:57:26.813986Z"
+    },
+    {
+      "seq": 11,
+      "sha": "cfbed3c66cd308ce1bd38d1d33462ff33215ff66",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:57:38.192134Z"
+    },
+    {
+      "seq": 12,
+      "sha": "a75d730b9dfc18e2633efe04fa7d0e685be480ee",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:57:49.637318Z"
+    },
+    {
+      "seq": 13,
+      "sha": "ccb45eddcb70cb47c22f43f3a419b9d0c309935b",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:58:01.045781Z"
+    },
+    {
+      "seq": 14,
+      "sha": "13230c8e03d6afbe3e1fdff61acb53de8df56e69",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:58:12.643986Z"
+    },
+    {
+      "seq": 15,
+      "sha": "cc0178aeb85fd6c8f924fd7fdefa4574f77f4031",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:58:24.168055Z"
+    },
+    {
+      "seq": 16,
+      "sha": "7dd433adfad9e270303284c2a67fb5501c098570",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:58:35.762235Z"
+    }
+  ],
+  "summary": {
+    "commits": 16,
+    "verified": 16,
+    "rounds": 6,
+    "runs": 15,
+    "runs_passed": 14,
+    "runs_failed": 1,
+    "runs_error": 0,
+    "fallbacks": 1,
+    "rounds_none_passed": 0,
+    "peak_running": 3,
+    "push_span_seconds": 172.340371,
+    "time_to_verify_seconds": 211.081891,
+    "latency_mean_seconds": 56.143374,
+    "latency_p50_seconds": 57.479893,
+    "latency_max_seconds": 85.220872,
+    "runner_real_seconds": 407,
+    "runner_modeled_seconds": 8100,
+    "modeled_time_to_verify_seconds": 35038.0742,
+    "modeled_push_span_seconds": 34468.0742
+  },
+  "state": {
+    "branch": "lab/gh-nested",
+    "strategy": "nested",
+    "green": "7dd433adfad9e270303284c2a67fb5501c098570",
+    "commits": [
+      {
+        "seq": 1,
+        "sha": "d07d78a10072ec56bfa1fddb1c491b3907ac2aac",
+        "message": "change c0001",
+        "received_at": "2026-12-16T06:55:44.442864-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T06:56:13.608993-05:00",
+        "verified_by": "gh-nested-r001-n01",
+        "round": 1
+      },
+      {
+        "seq": 2,
+        "sha": "42a6c632af2e5f74cad76bf16762970ad0be8da7",
+        "message": "change c0002",
+        "received_at": "2026-12-16T06:55:56.215477-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T06:56:47.723686-05:00",
+        "verified_by": "gh-nested-r002-n02",
+        "round": 2
+      },
+      {
+        "seq": 3,
+        "sha": "cf0545bd2574ff7974b4db612d280b01b545f272",
+        "message": "change c0003",
+        "received_at": "2026-12-16T06:56:07.696249-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T06:56:47.723686-05:00",
+        "verified_by": "gh-nested-r002-n02",
+        "round": 2
+      },
+      {
+        "seq": 4,
+        "sha": "73761d0df4e4bf8ef4d1301a76bdf3d7aad799bb",
+        "message": "change c0004",
+        "received_at": "2026-12-16T06:56:19.259037-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T06:57:26.951901-05:00",
+        "verified_by": "gh-nested-r003-n02",
+        "round": 3
+      },
+      {
+        "seq": 5,
+        "sha": "1842dd615c6a07fc4a5e2dc17f6ae44438b9cd42",
+        "message": "change c0005",
+        "received_at": "2026-12-16T06:56:30.517136-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T06:57:26.951901-05:00",
+        "verified_by": "gh-nested-r003-n02",
+        "round": 3
+      },
+      {
+        "seq": 6,
+        "sha": "0d62227da79b3e1c8a81fb82b55df6e4b12ddb61",
+        "message": "change c0006",
+        "received_at": "2026-12-16T06:56:42.011453-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T06:58:06.135111-05:00",
+        "verified_by": "gh-nested-r004-n04",
+        "round": 4
+      },
+      {
+        "seq": 7,
+        "sha": "7585d42aca25afad1e4503c66f2d43a2f7cecd5f",
+        "message": "change c0007",
+        "received_at": "2026-12-16T06:56:53.404309-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T06:58:06.135111-05:00",
+        "verified_by": "gh-nested-r004-n04",
+        "round": 4
+      },
+      {
+        "seq": 8,
+        "sha": "aee818991fb4c4af5ca518ce33a6cd3e69f8fe9c",
+        "message": "change c0008",
+        "received_at": "2026-12-16T06:57:05.114421-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T06:58:06.135111-05:00",
+        "verified_by": "gh-nested-r004-n04",
+        "round": 4
+      },
+      {
+        "seq": 9,
+        "sha": "38fa469856260207c0fc8e2ac4a0c3f001c65d73",
+        "message": "change c0009",
+        "received_at": "2026-12-16T06:57:16.524402-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T06:58:06.135111-05:00",
+        "verified_by": "gh-nested-r004-n04",
+        "round": 4
+      },
+      {
+        "seq": 10,
+        "sha": "dd8300821ba223c475966f9b1cefaf1487bcd9a5",
+        "message": "change c0010",
+        "received_at": "2026-12-16T06:57:27.937149-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T06:58:40.266522-05:00",
+        "verified_by": "gh-nested-r005-n04",
+        "round": 5
+      },
+      {
+        "seq": 11,
+        "sha": "cfbed3c66cd308ce1bd38d1d33462ff33215ff66",
+        "message": "change c0011",
+        "received_at": "2026-12-16T06:57:39.316111-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T06:58:40.266522-05:00",
+        "verified_by": "gh-nested-r005-n04",
+        "round": 5
+      },
+      {
+        "seq": 12,
+        "sha": "a75d730b9dfc18e2633efe04fa7d0e685be480ee",
+        "message": "change c0012",
+        "received_at": "2026-12-16T06:57:50.869682-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T06:58:40.266522-05:00",
+        "verified_by": "gh-nested-r005-n04",
+        "round": 5
+      },
+      {
+        "seq": 13,
+        "sha": "ccb45eddcb70cb47c22f43f3a419b9d0c309935b",
+        "message": "change c0013",
+        "received_at": "2026-12-16T06:58:02.19447-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T06:58:40.266522-05:00",
+        "verified_by": "gh-nested-r005-n04",
+        "round": 5
+      },
+      {
+        "seq": 14,
+        "sha": "13230c8e03d6afbe3e1fdff61acb53de8df56e69",
+        "message": "change c0014",
+        "received_at": "2026-12-16T06:58:13.744107-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T06:59:14.503755-05:00",
+        "verified_by": "gh-nested-r006-n03",
+        "round": 6
+      },
+      {
+        "seq": 15,
+        "sha": "cc0178aeb85fd6c8f924fd7fdefa4574f77f4031",
+        "message": "change c0015",
+        "received_at": "2026-12-16T06:58:25.091769-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T06:59:14.503755-05:00",
+        "verified_by": "gh-nested-r006-n03",
+        "round": 6
+      },
+      {
+        "seq": 16,
+        "sha": "7dd433adfad9e270303284c2a67fb5501c098570",
+        "message": "change c0016",
+        "received_at": "2026-12-16T06:58:36.777437-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T06:59:14.503755-05:00",
+        "verified_by": "gh-nested-r006-n03",
+        "round": 6
+      }
+    ],
+    "rounds": [
+      {
+        "id": 1,
+        "base": "65550072e55d97e971364fe18564641fdaec2a2c",
+        "pending": 1,
+        "planned_at": "2026-12-16T06:55:44.952462-05:00",
+        "decided_at": "2026-12-16T06:56:13.608993-05:00",
+        "shards": [
+          {
+            "run_id": "gh-nested-r001-n01",
+            "size": 1,
+            "target": "d07d78a10072ec56bfa1fddb1c491b3907ac2aac",
+            "commits": [
+              "d07d78a10072ec56bfa1fddb1c491b3907ac2aac"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-nested-r001-n01",
+              "sha": "d07d78a10072ec56bfa1fddb1c491b3907ac2aac",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790755226",
+              "executor": "github",
+              "queued_at": "2026-12-16T06:55:44.960002-05:00",
+              "started_at": "2026-12-16T11:55:45Z",
+              "completed_at": "2026-12-16T11:56:09Z",
+              "real_seconds": 24,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0001"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run gh-nested-r001-n01)"
+      },
+      {
+        "id": 2,
+        "base": "d07d78a10072ec56bfa1fddb1c491b3907ac2aac",
+        "pending": 2,
+        "planned_at": "2026-12-16T06:56:14.110799-05:00",
+        "decided_at": "2026-12-16T06:56:47.723686-05:00",
+        "shards": [
+          {
+            "run_id": "gh-nested-r002-n02",
+            "size": 2,
+            "target": "cf0545bd2574ff7974b4db612d280b01b545f272",
+            "commits": [
+              "42a6c632af2e5f74cad76bf16762970ad0be8da7",
+              "cf0545bd2574ff7974b4db612d280b01b545f272"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-nested-r002-n02",
+              "sha": "cf0545bd2574ff7974b4db612d280b01b545f272",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790839629",
+              "executor": "github",
+              "queued_at": "2026-12-16T06:56:14.118762-05:00",
+              "started_at": "2026-12-16T11:56:15Z",
+              "completed_at": "2026-12-16T11:56:41Z",
+              "real_seconds": 26,
+              "modeled_seconds": 540,
+              "changes": [
+                "c0002",
+                "c0003"
+              ]
+            }
+          },
+          {
+            "run_id": "gh-nested-r002-n01",
+            "size": 1,
+            "target": "42a6c632af2e5f74cad76bf16762970ad0be8da7",
+            "commits": [
+              "42a6c632af2e5f74cad76bf16762970ad0be8da7"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-nested-r002-n01",
+              "sha": "42a6c632af2e5f74cad76bf16762970ad0be8da7",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790839612",
+              "executor": "github",
+              "queued_at": "2026-12-16T06:56:14.119431-05:00",
+              "started_at": "2026-12-16T11:56:15Z",
+              "completed_at": "2026-12-16T11:56:39Z",
+              "real_seconds": 24,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0002"
+              ]
+            }
+          }
+        ],
+        "verified": 2,
+        "fallback": false,
+        "reason": "the largest shard, 2 commits, passed (run gh-nested-r002-n02)"
+      },
+      {
+        "id": 3,
+        "base": "cf0545bd2574ff7974b4db612d280b01b545f272",
+        "pending": 3,
+        "planned_at": "2026-12-16T06:56:48.225805-05:00",
+        "decided_at": "2026-12-16T06:57:26.951901-05:00",
+        "shards": [
+          {
+            "run_id": "gh-nested-r003-n03",
+            "size": 3,
+            "target": "0d62227da79b3e1c8a81fb82b55df6e4b12ddb61",
+            "commits": [
+              "73761d0df4e4bf8ef4d1301a76bdf3d7aad799bb",
+              "1842dd615c6a07fc4a5e2dc17f6ae44438b9cd42",
+              "0d62227da79b3e1c8a81fb82b55df6e4b12ddb61"
+            ],
+            "status": "failed",
+            "result": {
+              "run_id": "gh-nested-r003-n03",
+              "sha": "0d62227da79b3e1c8a81fb82b55df6e4b12ddb61",
+              "status": "failed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790936617",
+              "executor": "github",
+              "queued_at": "2026-12-16T06:56:48.233053-05:00",
+              "started_at": "2026-12-16T11:56:49Z",
+              "completed_at": "2026-12-16T11:57:19Z",
+              "real_seconds": 30,
+              "modeled_seconds": 570,
+              "changes": [
+                "c0004",
+                "c0005",
+                "c0006"
+              ],
+              "failed_tests": [
+                "TestChangeVerification",
+                "TestChangeVerification/c0005"
+              ]
+            }
+          },
+          {
+            "run_id": "gh-nested-r003-n02",
+            "size": 2,
+            "target": "1842dd615c6a07fc4a5e2dc17f6ae44438b9cd42",
+            "commits": [
+              "73761d0df4e4bf8ef4d1301a76bdf3d7aad799bb",
+              "1842dd615c6a07fc4a5e2dc17f6ae44438b9cd42"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-nested-r003-n02",
+              "sha": "1842dd615c6a07fc4a5e2dc17f6ae44438b9cd42",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790936626",
+              "executor": "github",
+              "queued_at": "2026-12-16T06:56:48.232789-05:00",
+              "started_at": "2026-12-16T11:56:49Z",
+              "completed_at": "2026-12-16T11:57:18Z",
+              "real_seconds": 29,
+              "modeled_seconds": 540,
+              "changes": [
+                "c0004",
+                "c0005"
+              ]
+            }
+          },
+          {
+            "run_id": "gh-nested-r003-n01",
+            "size": 1,
+            "target": "73761d0df4e4bf8ef4d1301a76bdf3d7aad799bb",
+            "commits": [
+              "73761d0df4e4bf8ef4d1301a76bdf3d7aad799bb"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-nested-r003-n01",
+              "sha": "73761d0df4e4bf8ef4d1301a76bdf3d7aad799bb",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790936587",
+              "executor": "github",
+              "queued_at": "2026-12-16T06:56:48.23282-05:00",
+              "started_at": "2026-12-16T11:56:49Z",
+              "completed_at": "2026-12-16T11:57:21Z",
+              "real_seconds": 32,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0004"
+              ]
+            }
+          }
+        ],
+        "verified": 2,
+        "fallback": true,
+        "reason": "shard of 3 commits failed, so fall back to the largest passing shard, 2 commits (run gh-nested-r003-n02)"
+      },
+      {
+        "id": 4,
+        "base": "1842dd615c6a07fc4a5e2dc17f6ae44438b9cd42",
+        "pending": 4,
+        "planned_at": "2026-12-16T06:57:27.454012-05:00",
+        "decided_at": "2026-12-16T06:58:06.135111-05:00",
+        "shards": [
+          {
+            "run_id": "gh-nested-r004-n04",
+            "size": 4,
+            "target": "38fa469856260207c0fc8e2ac4a0c3f001c65d73",
+            "commits": [
+              "0d62227da79b3e1c8a81fb82b55df6e4b12ddb61",
+              "7585d42aca25afad1e4503c66f2d43a2f7cecd5f",
+              "aee818991fb4c4af5ca518ce33a6cd3e69f8fe9c",
+              "38fa469856260207c0fc8e2ac4a0c3f001c65d73"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-nested-r004-n04",
+              "sha": "38fa469856260207c0fc8e2ac4a0c3f001c65d73",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791048269",
+              "executor": "github",
+              "queued_at": "2026-12-16T06:57:27.461532-05:00",
+              "started_at": "2026-12-16T11:57:28Z",
+              "completed_at": "2026-12-16T11:58:00Z",
+              "real_seconds": 32,
+              "modeled_seconds": 600,
+              "changes": [
+                "c0006",
+                "c0007",
+                "c0008",
+                "c0009"
+              ]
+            }
+          },
+          {
+            "run_id": "gh-nested-r004-n02",
+            "size": 2,
+            "target": "7585d42aca25afad1e4503c66f2d43a2f7cecd5f",
+            "commits": [
+              "0d62227da79b3e1c8a81fb82b55df6e4b12ddb61",
+              "7585d42aca25afad1e4503c66f2d43a2f7cecd5f"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-nested-r004-n02",
+              "sha": "7585d42aca25afad1e4503c66f2d43a2f7cecd5f",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791048126",
+              "executor": "github",
+              "queued_at": "2026-12-16T06:57:27.461048-05:00",
+              "started_at": "2026-12-16T11:57:28Z",
+              "completed_at": "2026-12-16T11:57:54Z",
+              "real_seconds": 26,
+              "modeled_seconds": 540,
+              "changes": [
+                "c0006",
+                "c0007"
+              ]
+            }
+          },
+          {
+            "run_id": "gh-nested-r004-n01",
+            "size": 1,
+            "target": "0d62227da79b3e1c8a81fb82b55df6e4b12ddb61",
+            "commits": [
+              "0d62227da79b3e1c8a81fb82b55df6e4b12ddb61"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-nested-r004-n01",
+              "sha": "0d62227da79b3e1c8a81fb82b55df6e4b12ddb61",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791048158",
+              "executor": "github",
+              "queued_at": "2026-12-16T06:57:27.461116-05:00",
+              "started_at": "2026-12-16T11:57:28Z",
+              "completed_at": "2026-12-16T11:57:54Z",
+              "real_seconds": 26,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0006"
+              ]
+            }
+          }
+        ],
+        "verified": 4,
+        "fallback": false,
+        "reason": "the largest shard, 4 commits, passed (run gh-nested-r004-n04)"
+      },
+      {
+        "id": 5,
+        "base": "38fa469856260207c0fc8e2ac4a0c3f001c65d73",
+        "pending": 4,
+        "planned_at": "2026-12-16T06:58:06.635579-05:00",
+        "decided_at": "2026-12-16T06:58:40.266522-05:00",
+        "shards": [
+          {
+            "run_id": "gh-nested-r005-n04",
+            "size": 4,
+            "target": "ccb45eddcb70cb47c22f43f3a419b9d0c309935b",
+            "commits": [
+              "dd8300821ba223c475966f9b1cefaf1487bcd9a5",
+              "cfbed3c66cd308ce1bd38d1d33462ff33215ff66",
+              "a75d730b9dfc18e2633efe04fa7d0e685be480ee",
+              "ccb45eddcb70cb47c22f43f3a419b9d0c309935b"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-nested-r005-n04",
+              "sha": "ccb45eddcb70cb47c22f43f3a419b9d0c309935b",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791155303",
+              "executor": "github",
+              "queued_at": "2026-12-16T06:58:06.641951-05:00",
+              "started_at": "2026-12-16T11:58:07Z",
+              "completed_at": "2026-12-16T11:58:34Z",
+              "real_seconds": 27,
+              "modeled_seconds": 600,
+              "changes": [
+                "c0010",
+                "c0011",
+                "c0012",
+                "c0013"
+              ]
+            }
+          },
+          {
+            "run_id": "gh-nested-r005-n02",
+            "size": 2,
+            "target": "cfbed3c66cd308ce1bd38d1d33462ff33215ff66",
+            "commits": [
+              "dd8300821ba223c475966f9b1cefaf1487bcd9a5",
+              "cfbed3c66cd308ce1bd38d1d33462ff33215ff66"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-nested-r005-n02",
+              "sha": "cfbed3c66cd308ce1bd38d1d33462ff33215ff66",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791155306",
+              "executor": "github",
+              "queued_at": "2026-12-16T06:58:06.642059-05:00",
+              "started_at": "2026-12-16T11:58:07Z",
+              "completed_at": "2026-12-16T11:58:34Z",
+              "real_seconds": 27,
+              "modeled_seconds": 540,
+              "changes": [
+                "c0010",
+                "c0011"
+              ]
+            }
+          },
+          {
+            "run_id": "gh-nested-r005-n01",
+            "size": 1,
+            "target": "dd8300821ba223c475966f9b1cefaf1487bcd9a5",
+            "commits": [
+              "dd8300821ba223c475966f9b1cefaf1487bcd9a5"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-nested-r005-n01",
+              "sha": "dd8300821ba223c475966f9b1cefaf1487bcd9a5",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791155170",
+              "executor": "github",
+              "queued_at": "2026-12-16T06:58:06.641989-05:00",
+              "started_at": "2026-12-16T11:58:07Z",
+              "completed_at": "2026-12-16T11:58:34Z",
+              "real_seconds": 27,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0010"
+              ]
+            }
+          }
+        ],
+        "verified": 4,
+        "fallback": false,
+        "reason": "the largest shard, 4 commits, passed (run gh-nested-r005-n04)"
+      },
+      {
+        "id": 6,
+        "base": "ccb45eddcb70cb47c22f43f3a419b9d0c309935b",
+        "pending": 3,
+        "planned_at": "2026-12-16T06:58:40.768601-05:00",
+        "decided_at": "2026-12-16T06:59:14.503755-05:00",
+        "shards": [
+          {
+            "run_id": "gh-nested-r006-n03",
+            "size": 3,
+            "target": "7dd433adfad9e270303284c2a67fb5501c098570",
+            "commits": [
+              "13230c8e03d6afbe3e1fdff61acb53de8df56e69",
+              "cc0178aeb85fd6c8f924fd7fdefa4574f77f4031",
+              "7dd433adfad9e270303284c2a67fb5501c098570"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-nested-r006-n03",
+              "sha": "7dd433adfad9e270303284c2a67fb5501c098570",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791248629",
+              "executor": "github",
+              "queued_at": "2026-12-16T06:58:40.774844-05:00",
+              "started_at": "2026-12-16T11:58:41Z",
+              "completed_at": "2026-12-16T11:59:08Z",
+              "real_seconds": 27,
+              "modeled_seconds": 570,
+              "changes": [
+                "c0014",
+                "c0015",
+                "c0016"
+              ]
+            }
+          },
+          {
+            "run_id": "gh-nested-r006-n02",
+            "size": 2,
+            "target": "cc0178aeb85fd6c8f924fd7fdefa4574f77f4031",
+            "commits": [
+              "13230c8e03d6afbe3e1fdff61acb53de8df56e69",
+              "cc0178aeb85fd6c8f924fd7fdefa4574f77f4031"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-nested-r006-n02",
+              "sha": "cc0178aeb85fd6c8f924fd7fdefa4574f77f4031",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791248567",
+              "executor": "github",
+              "queued_at": "2026-12-16T06:58:40.774739-05:00",
+              "started_at": "2026-12-16T11:58:41Z",
+              "completed_at": "2026-12-16T11:59:09Z",
+              "real_seconds": 28,
+              "modeled_seconds": 540,
+              "changes": [
+                "c0014",
+                "c0015"
+              ]
+            }
+          },
+          {
+            "run_id": "gh-nested-r006-n01",
+            "size": 1,
+            "target": "13230c8e03d6afbe3e1fdff61acb53de8df56e69",
+            "commits": [
+              "13230c8e03d6afbe3e1fdff61acb53de8df56e69"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-nested-r006-n01",
+              "sha": "13230c8e03d6afbe3e1fdff61acb53de8df56e69",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791248992",
+              "executor": "github",
+              "queued_at": "2026-12-16T06:58:40.774709-05:00",
+              "started_at": "2026-12-16T11:58:41Z",
+              "completed_at": "2026-12-16T11:59:03Z",
+              "real_seconds": 22,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0014"
+              ]
+            }
+          }
+        ],
+        "verified": 3,
+        "fallback": false,
+        "reason": "the largest shard, 3 commits, passed (run gh-nested-r006-n03)"
+      }
+    ],
+    "decisions": [
+      {
+        "at": "2026-12-16T06:55:40.936197-05:00",
+        "kind": "baseline",
+        "reason": "first push seen: 6555007 is the starting verified-green point",
+        "commits": [
+          "65550072e55d97e971364fe18564641fdaec2a2c"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:55:44.442871-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-nested queued 1 commit(s); 1 pending",
+        "commits": [
+          "d07d78a10072ec56bfa1fddb1c491b3907ac2aac"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:55:44.952482-05:00",
+        "round": 1,
+        "kind": "plan",
+        "reason": "1 pending on top of 6555007, nested strategy: run shards of 1 (d07d78a..d07d78a) commits"
+      },
+      {
+        "at": "2026-12-16T06:55:56.215481-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-nested queued 1 commit(s); 2 pending",
+        "commits": [
+          "42a6c632af2e5f74cad76bf16762970ad0be8da7"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:56:07.696255-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-nested queued 1 commit(s); 3 pending",
+        "commits": [
+          "cf0545bd2574ff7974b4db612d280b01b545f272"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:56:13.608993-05:00",
+        "round": 1,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run gh-nested-r001-n01); verified-green moves to d07d78a",
+        "commits": [
+          "d07d78a10072ec56bfa1fddb1c491b3907ac2aac"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:56:13.609003-05:00",
+        "round": 1,
+        "kind": "requeue",
+        "reason": "2 commit(s) after d07d78a stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T06:56:14.11085-05:00",
+        "round": 2,
+        "kind": "plan",
+        "reason": "2 pending on top of d07d78a, nested strategy: run shards of 2 (42a6c63..cf0545b), 1 (42a6c63..42a6c63) commits"
+      },
+      {
+        "at": "2026-12-16T06:56:19.259045-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-nested queued 1 commit(s); 3 pending",
+        "commits": [
+          "73761d0df4e4bf8ef4d1301a76bdf3d7aad799bb"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:56:30.517149-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-nested queued 1 commit(s); 4 pending",
+        "commits": [
+          "1842dd615c6a07fc4a5e2dc17f6ae44438b9cd42"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:56:42.011464-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-nested queued 1 commit(s); 5 pending",
+        "commits": [
+          "0d62227da79b3e1c8a81fb82b55df6e4b12ddb61"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:56:47.723687-05:00",
+        "round": 2,
+        "kind": "advance",
+        "reason": "the largest shard, 2 commits, passed (run gh-nested-r002-n02); verified-green moves to cf0545b",
+        "commits": [
+          "42a6c632af2e5f74cad76bf16762970ad0be8da7",
+          "cf0545bd2574ff7974b4db612d280b01b545f272"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:56:47.723699-05:00",
+        "round": 2,
+        "kind": "requeue",
+        "reason": "3 commit(s) after cf0545b stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T06:56:48.225831-05:00",
+        "round": 3,
+        "kind": "plan",
+        "reason": "3 pending on top of cf0545b, nested strategy: run shards of 3 (73761d0..0d62227), 2 (73761d0..1842dd6), 1 (73761d0..73761d0) commits"
+      },
+      {
+        "at": "2026-12-16T06:56:53.404312-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-nested queued 1 commit(s); 4 pending",
+        "commits": [
+          "7585d42aca25afad1e4503c66f2d43a2f7cecd5f"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:57:05.114424-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-nested queued 1 commit(s); 5 pending",
+        "commits": [
+          "aee818991fb4c4af5ca518ce33a6cd3e69f8fe9c"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:57:16.524405-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-nested queued 1 commit(s); 6 pending",
+        "commits": [
+          "38fa469856260207c0fc8e2ac4a0c3f001c65d73"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:57:26.951902-05:00",
+        "round": 3,
+        "kind": "fallback",
+        "reason": "shard of 3 commits failed, so fall back to the largest passing shard, 2 commits (run gh-nested-r003-n02); verified-green moves to 1842dd6",
+        "commits": [
+          "73761d0df4e4bf8ef4d1301a76bdf3d7aad799bb",
+          "1842dd615c6a07fc4a5e2dc17f6ae44438b9cd42"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:57:26.951911-05:00",
+        "round": 3,
+        "kind": "requeue",
+        "reason": "4 commit(s) after 1842dd6 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T06:57:27.454058-05:00",
+        "round": 4,
+        "kind": "plan",
+        "reason": "4 pending on top of 1842dd6, nested strategy: run shards of 4 (0d62227..38fa469), 2 (0d62227..7585d42), 1 (0d62227..0d62227) commits"
+      },
+      {
+        "at": "2026-12-16T06:57:27.937152-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-nested queued 1 commit(s); 5 pending",
+        "commits": [
+          "dd8300821ba223c475966f9b1cefaf1487bcd9a5"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:57:39.316118-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-nested queued 1 commit(s); 6 pending",
+        "commits": [
+          "cfbed3c66cd308ce1bd38d1d33462ff33215ff66"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:57:50.869689-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-nested queued 1 commit(s); 7 pending",
+        "commits": [
+          "a75d730b9dfc18e2633efe04fa7d0e685be480ee"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:58:02.194474-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-nested queued 1 commit(s); 8 pending",
+        "commits": [
+          "ccb45eddcb70cb47c22f43f3a419b9d0c309935b"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:58:06.135111-05:00",
+        "round": 4,
+        "kind": "advance",
+        "reason": "the largest shard, 4 commits, passed (run gh-nested-r004-n04); verified-green moves to 38fa469",
+        "commits": [
+          "0d62227da79b3e1c8a81fb82b55df6e4b12ddb61",
+          "7585d42aca25afad1e4503c66f2d43a2f7cecd5f",
+          "aee818991fb4c4af5ca518ce33a6cd3e69f8fe9c",
+          "38fa469856260207c0fc8e2ac4a0c3f001c65d73"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:58:06.135119-05:00",
+        "round": 4,
+        "kind": "requeue",
+        "reason": "4 commit(s) after 38fa469 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T06:58:06.635617-05:00",
+        "round": 5,
+        "kind": "plan",
+        "reason": "4 pending on top of 38fa469, nested strategy: run shards of 4 (dd83008..ccb45ed), 2 (dd83008..cfbed3c), 1 (dd83008..dd83008) commits"
+      },
+      {
+        "at": "2026-12-16T06:58:13.74411-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-nested queued 1 commit(s); 5 pending",
+        "commits": [
+          "13230c8e03d6afbe3e1fdff61acb53de8df56e69"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:58:25.091772-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-nested queued 1 commit(s); 6 pending",
+        "commits": [
+          "cc0178aeb85fd6c8f924fd7fdefa4574f77f4031"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:58:36.777442-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-nested queued 1 commit(s); 7 pending",
+        "commits": [
+          "7dd433adfad9e270303284c2a67fb5501c098570"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:58:40.266524-05:00",
+        "round": 5,
+        "kind": "advance",
+        "reason": "the largest shard, 4 commits, passed (run gh-nested-r005-n04); verified-green moves to ccb45ed",
+        "commits": [
+          "dd8300821ba223c475966f9b1cefaf1487bcd9a5",
+          "cfbed3c66cd308ce1bd38d1d33462ff33215ff66",
+          "a75d730b9dfc18e2633efe04fa7d0e685be480ee",
+          "ccb45eddcb70cb47c22f43f3a419b9d0c309935b"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:58:40.266533-05:00",
+        "round": 5,
+        "kind": "requeue",
+        "reason": "3 commit(s) after ccb45ed stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T06:58:40.76861-05:00",
+        "round": 6,
+        "kind": "plan",
+        "reason": "3 pending on top of ccb45ed, nested strategy: run shards of 3 (13230c8..7dd433a), 2 (13230c8..cc0178a), 1 (13230c8..13230c8) commits"
+      },
+      {
+        "at": "2026-12-16T06:59:14.503756-05:00",
+        "round": 6,
+        "kind": "advance",
+        "reason": "the largest shard, 3 commits, passed (run gh-nested-r006-n03); verified-green moves to 7dd433a",
+        "commits": [
+          "13230c8e03d6afbe3e1fdff61acb53de8df56e69",
+          "cc0178aeb85fd6c8f924fd7fdefa4574f77f4031",
+          "7dd433adfad9e270303284c2a67fb5501c098570"
+        ]
+      }
+    ],
+    "attempts": 0,
+    "stalled": false
+  },
+  "runs": {
+    "executor": "github",
+    "concurrency": 4,
+    "running": 0,
+    "peak_running": 3,
+    "runs": [
+      {
+        "request": {
+          "run_id": "gh-nested-r001-n01",
+          "sha": "d07d78a10072ec56bfa1fddb1c491b3907ac2aac",
+          "base_sha": "65550072e55d97e971364fe18564641fdaec2a2c",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:54984/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T06:55:44.960002-05:00",
+        "result": {
+          "run_id": "gh-nested-r001-n01",
+          "sha": "d07d78a10072ec56bfa1fddb1c491b3907ac2aac",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790755226",
+          "executor": "github",
+          "queued_at": "2026-12-16T06:55:44.960002-05:00",
+          "started_at": "2026-12-16T11:55:45Z",
+          "completed_at": "2026-12-16T11:56:09Z",
+          "real_seconds": 24,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0001"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-nested-r002-n02",
+          "sha": "cf0545bd2574ff7974b4db612d280b01b545f272",
+          "base_sha": "d07d78a10072ec56bfa1fddb1c491b3907ac2aac",
+          "commits": 2,
+          "callback_url": "http://127.0.0.1:54984/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T06:56:14.118762-05:00",
+        "result": {
+          "run_id": "gh-nested-r002-n02",
+          "sha": "cf0545bd2574ff7974b4db612d280b01b545f272",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790839629",
+          "executor": "github",
+          "queued_at": "2026-12-16T06:56:14.118762-05:00",
+          "started_at": "2026-12-16T11:56:15Z",
+          "completed_at": "2026-12-16T11:56:41Z",
+          "real_seconds": 26,
+          "modeled_seconds": 540,
+          "changes": [
+            "c0002",
+            "c0003"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-nested-r002-n01",
+          "sha": "42a6c632af2e5f74cad76bf16762970ad0be8da7",
+          "base_sha": "d07d78a10072ec56bfa1fddb1c491b3907ac2aac",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:54984/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T06:56:14.119431-05:00",
+        "result": {
+          "run_id": "gh-nested-r002-n01",
+          "sha": "42a6c632af2e5f74cad76bf16762970ad0be8da7",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790839612",
+          "executor": "github",
+          "queued_at": "2026-12-16T06:56:14.119431-05:00",
+          "started_at": "2026-12-16T11:56:15Z",
+          "completed_at": "2026-12-16T11:56:39Z",
+          "real_seconds": 24,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0002"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-nested-r003-n02",
+          "sha": "1842dd615c6a07fc4a5e2dc17f6ae44438b9cd42",
+          "base_sha": "cf0545bd2574ff7974b4db612d280b01b545f272",
+          "commits": 2,
+          "callback_url": "http://127.0.0.1:54984/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T06:56:48.232789-05:00",
+        "result": {
+          "run_id": "gh-nested-r003-n02",
+          "sha": "1842dd615c6a07fc4a5e2dc17f6ae44438b9cd42",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790936626",
+          "executor": "github",
+          "queued_at": "2026-12-16T06:56:48.232789-05:00",
+          "started_at": "2026-12-16T11:56:49Z",
+          "completed_at": "2026-12-16T11:57:18Z",
+          "real_seconds": 29,
+          "modeled_seconds": 540,
+          "changes": [
+            "c0004",
+            "c0005"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-nested-r003-n01",
+          "sha": "73761d0df4e4bf8ef4d1301a76bdf3d7aad799bb",
+          "base_sha": "cf0545bd2574ff7974b4db612d280b01b545f272",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:54984/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T06:56:48.23282-05:00",
+        "result": {
+          "run_id": "gh-nested-r003-n01",
+          "sha": "73761d0df4e4bf8ef4d1301a76bdf3d7aad799bb",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790936587",
+          "executor": "github",
+          "queued_at": "2026-12-16T06:56:48.23282-05:00",
+          "started_at": "2026-12-16T11:56:49Z",
+          "completed_at": "2026-12-16T11:57:21Z",
+          "real_seconds": 32,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0004"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-nested-r003-n03",
+          "sha": "0d62227da79b3e1c8a81fb82b55df6e4b12ddb61",
+          "base_sha": "cf0545bd2574ff7974b4db612d280b01b545f272",
+          "commits": 3,
+          "callback_url": "http://127.0.0.1:54984/results"
+        },
+        "status": "failed",
+        "queued_at": "2026-12-16T06:56:48.233053-05:00",
+        "result": {
+          "run_id": "gh-nested-r003-n03",
+          "sha": "0d62227da79b3e1c8a81fb82b55df6e4b12ddb61",
+          "status": "failed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790936617",
+          "executor": "github",
+          "queued_at": "2026-12-16T06:56:48.233053-05:00",
+          "started_at": "2026-12-16T11:56:49Z",
+          "completed_at": "2026-12-16T11:57:19Z",
+          "real_seconds": 30,
+          "modeled_seconds": 570,
+          "changes": [
+            "c0004",
+            "c0005",
+            "c0006"
+          ],
+          "failed_tests": [
+            "TestChangeVerification",
+            "TestChangeVerification/c0005"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-nested-r004-n02",
+          "sha": "7585d42aca25afad1e4503c66f2d43a2f7cecd5f",
+          "base_sha": "1842dd615c6a07fc4a5e2dc17f6ae44438b9cd42",
+          "commits": 2,
+          "callback_url": "http://127.0.0.1:54984/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T06:57:27.461048-05:00",
+        "result": {
+          "run_id": "gh-nested-r004-n02",
+          "sha": "7585d42aca25afad1e4503c66f2d43a2f7cecd5f",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791048126",
+          "executor": "github",
+          "queued_at": "2026-12-16T06:57:27.461048-05:00",
+          "started_at": "2026-12-16T11:57:28Z",
+          "completed_at": "2026-12-16T11:57:54Z",
+          "real_seconds": 26,
+          "modeled_seconds": 540,
+          "changes": [
+            "c0006",
+            "c0007"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-nested-r004-n01",
+          "sha": "0d62227da79b3e1c8a81fb82b55df6e4b12ddb61",
+          "base_sha": "1842dd615c6a07fc4a5e2dc17f6ae44438b9cd42",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:54984/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T06:57:27.461116-05:00",
+        "result": {
+          "run_id": "gh-nested-r004-n01",
+          "sha": "0d62227da79b3e1c8a81fb82b55df6e4b12ddb61",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791048158",
+          "executor": "github",
+          "queued_at": "2026-12-16T06:57:27.461116-05:00",
+          "started_at": "2026-12-16T11:57:28Z",
+          "completed_at": "2026-12-16T11:57:54Z",
+          "real_seconds": 26,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0006"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-nested-r004-n04",
+          "sha": "38fa469856260207c0fc8e2ac4a0c3f001c65d73",
+          "base_sha": "1842dd615c6a07fc4a5e2dc17f6ae44438b9cd42",
+          "commits": 4,
+          "callback_url": "http://127.0.0.1:54984/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T06:57:27.461532-05:00",
+        "result": {
+          "run_id": "gh-nested-r004-n04",
+          "sha": "38fa469856260207c0fc8e2ac4a0c3f001c65d73",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791048269",
+          "executor": "github",
+          "queued_at": "2026-12-16T06:57:27.461532-05:00",
+          "started_at": "2026-12-16T11:57:28Z",
+          "completed_at": "2026-12-16T11:58:00Z",
+          "real_seconds": 32,
+          "modeled_seconds": 600,
+          "changes": [
+            "c0006",
+            "c0007",
+            "c0008",
+            "c0009"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-nested-r005-n04",
+          "sha": "ccb45eddcb70cb47c22f43f3a419b9d0c309935b",
+          "base_sha": "38fa469856260207c0fc8e2ac4a0c3f001c65d73",
+          "commits": 4,
+          "callback_url": "http://127.0.0.1:54984/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T06:58:06.641951-05:00",
+        "result": {
+          "run_id": "gh-nested-r005-n04",
+          "sha": "ccb45eddcb70cb47c22f43f3a419b9d0c309935b",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791155303",
+          "executor": "github",
+          "queued_at": "2026-12-16T06:58:06.641951-05:00",
+          "started_at": "2026-12-16T11:58:07Z",
+          "completed_at": "2026-12-16T11:58:34Z",
+          "real_seconds": 27,
+          "modeled_seconds": 600,
+          "changes": [
+            "c0010",
+            "c0011",
+            "c0012",
+            "c0013"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-nested-r005-n01",
+          "sha": "dd8300821ba223c475966f9b1cefaf1487bcd9a5",
+          "base_sha": "38fa469856260207c0fc8e2ac4a0c3f001c65d73",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:54984/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T06:58:06.641989-05:00",
+        "result": {
+          "run_id": "gh-nested-r005-n01",
+          "sha": "dd8300821ba223c475966f9b1cefaf1487bcd9a5",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791155170",
+          "executor": "github",
+          "queued_at": "2026-12-16T06:58:06.641989-05:00",
+          "started_at": "2026-12-16T11:58:07Z",
+          "completed_at": "2026-12-16T11:58:34Z",
+          "real_seconds": 27,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0010"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-nested-r005-n02",
+          "sha": "cfbed3c66cd308ce1bd38d1d33462ff33215ff66",
+          "base_sha": "38fa469856260207c0fc8e2ac4a0c3f001c65d73",
+          "commits": 2,
+          "callback_url": "http://127.0.0.1:54984/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T06:58:06.642059-05:00",
+        "result": {
+          "run_id": "gh-nested-r005-n02",
+          "sha": "cfbed3c66cd308ce1bd38d1d33462ff33215ff66",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791155306",
+          "executor": "github",
+          "queued_at": "2026-12-16T06:58:06.642059-05:00",
+          "started_at": "2026-12-16T11:58:07Z",
+          "completed_at": "2026-12-16T11:58:34Z",
+          "real_seconds": 27,
+          "modeled_seconds": 540,
+          "changes": [
+            "c0010",
+            "c0011"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-nested-r006-n01",
+          "sha": "13230c8e03d6afbe3e1fdff61acb53de8df56e69",
+          "base_sha": "ccb45eddcb70cb47c22f43f3a419b9d0c309935b",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:54984/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T06:58:40.774709-05:00",
+        "result": {
+          "run_id": "gh-nested-r006-n01",
+          "sha": "13230c8e03d6afbe3e1fdff61acb53de8df56e69",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791248992",
+          "executor": "github",
+          "queued_at": "2026-12-16T06:58:40.774709-05:00",
+          "started_at": "2026-12-16T11:58:41Z",
+          "completed_at": "2026-12-16T11:59:03Z",
+          "real_seconds": 22,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0014"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-nested-r006-n02",
+          "sha": "cc0178aeb85fd6c8f924fd7fdefa4574f77f4031",
+          "base_sha": "ccb45eddcb70cb47c22f43f3a419b9d0c309935b",
+          "commits": 2,
+          "callback_url": "http://127.0.0.1:54984/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T06:58:40.774739-05:00",
+        "result": {
+          "run_id": "gh-nested-r006-n02",
+          "sha": "cc0178aeb85fd6c8f924fd7fdefa4574f77f4031",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791248567",
+          "executor": "github",
+          "queued_at": "2026-12-16T06:58:40.774739-05:00",
+          "started_at": "2026-12-16T11:58:41Z",
+          "completed_at": "2026-12-16T11:59:09Z",
+          "real_seconds": 28,
+          "modeled_seconds": 540,
+          "changes": [
+            "c0014",
+            "c0015"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-nested-r006-n03",
+          "sha": "7dd433adfad9e270303284c2a67fb5501c098570",
+          "base_sha": "ccb45eddcb70cb47c22f43f3a419b9d0c309935b",
+          "commits": 3,
+          "callback_url": "http://127.0.0.1:54984/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T06:58:40.774844-05:00",
+        "result": {
+          "run_id": "gh-nested-r006-n03",
+          "sha": "7dd433adfad9e270303284c2a67fb5501c098570",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791248629",
+          "executor": "github",
+          "queued_at": "2026-12-16T06:58:40.774844-05:00",
+          "started_at": "2026-12-16T11:58:41Z",
+          "completed_at": "2026-12-16T11:59:08Z",
+          "real_seconds": 27,
+          "modeled_seconds": 570,
+          "changes": [
+            "c0014",
+            "c0015",
+            "c0016"
+          ]
+        },
+        "delivered": true
+      }
+    ]
+  }
+}
