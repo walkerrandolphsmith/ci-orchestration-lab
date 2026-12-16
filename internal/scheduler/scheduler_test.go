@@ -167,8 +167,10 @@ echo "base=$1 run=$LAB_RUN_ID scale=$LAB_TIME_SCALE"
 	if res := l.Run(context.Background(), protocol.RunRequest{RunID: "r-bad", SHA: bad, BaseSHA: base}); res.Status != protocol.StatusFailed {
 		t.Fatalf("bad run = %+v", res)
 	}
-	if res := l.Run(context.Background(), protocol.RunRequest{RunID: "r-base", SHA: base}); res.Status != protocol.StatusError {
-		t.Fatalf("run without a report = %+v, want error", res)
+	stale := `{"passed": false, "changes": ["old"], "failed_tests": ["TestOld"], "modeled_seconds": 1}`
+	must(t, os.WriteFile(filepath.Join(l.LogDir, "r-base.json"), []byte(stale), 0o644))
+	if res := l.Run(context.Background(), protocol.RunRequest{RunID: "r-base", SHA: base}); res.Status != protocol.StatusError || len(res.FailedTests) != 0 {
+		t.Fatalf("run without a report, over a stale report from an earlier run = %+v, want error", res)
 	}
 	if out := gitRun(t, repo, "worktree", "list"); strings.Count(out, "\n") != 1 {
 		t.Fatalf("worktrees left behind:\n%s", out)

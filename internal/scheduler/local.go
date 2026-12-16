@@ -50,6 +50,9 @@ func (l *Local) Run(ctx context.Context, req protocol.RunRequest) protocol.RunRe
 	logPath := filepath.Join(l.LogDir, req.RunID+".log")
 	reportPath := filepath.Join(l.LogDir, req.RunID+".json")
 	res.URL = logPath
+	if err := os.Remove(reportPath); err != nil && !os.IsNotExist(err) {
+		return errResult(res, err)
+	}
 	logf, err := os.Create(logPath)
 	if err != nil {
 		return errResult(res, err)
