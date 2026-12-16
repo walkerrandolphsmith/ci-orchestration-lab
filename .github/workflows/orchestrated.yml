@@ -6,6 +6,8 @@ name: orchestrated
 run-name: "${{ inputs.run_id }} at ${{ inputs.sha }}"
 
 on:
+  push:
+    branches: [lab/probe]
   workflow_dispatch:
     inputs:
       sha:
@@ -43,6 +45,7 @@ permissions:
 jobs:
   pipeline:
     name: pipeline
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
