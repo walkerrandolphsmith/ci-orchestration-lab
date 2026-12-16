@@ -1,0 +1,638 @@
+==> local-nested-broken-r001-n01 (round 1, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-broken-r001-n01 95ca86e8667129f6746d276de2f842c564fe6847
+Preparing worktree (detached HEAD 95ca86e)
+HEAD is now at 95ca86e change c0001
+pipeline: 95ca86e against base 7efb008: changes c0001
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0001
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0001 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-broken-r001-n01 verified 1 change(s): modeled 8m30s, real 2.564s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.660s
+$ git worktree remove --force $WORK/worktrees/local-nested-broken-r001-n01
+
+==> local-nested-broken-r002-n05 (round 2, 5 commits, failed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-broken-r002-n05 72e482226cbe281945cd530e0cfcce322469d9b1
+Preparing worktree (detached HEAD 72e4822)
+HEAD is now at 72e4822 change c0006
+pipeline: 72e4822 against base 95ca86e: changes c0002,c0003,c0004,c0005,c0006
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0002
+=== RUN   TestChangeVerification/c0003
+=== RUN   TestChangeVerification/c0004
+=== RUN   TestChangeVerification/c0005
+=== RUN   TestChangeVerification/c0006
+    changes_test.go:150: settlement for c0006 not confirmed within 50ms (flaky: the worker was busy)
+--- FAIL: TestChangeVerification (0.83s)
+    --- PASS: TestChangeVerification/c0002 (0.16s)
+    --- PASS: TestChangeVerification/c0003 (0.16s)
+    --- PASS: TestChangeVerification/c0004 (0.16s)
+    --- PASS: TestChangeVerification/c0005 (0.15s)
+    --- FAIL: TestChangeVerification/c0006 (0.20s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.61s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+FAIL
+lab: run local-nested-broken-r002-n05 verified 5 change(s): modeled 10m30s, real 3.241s (scale 0.005)
+FAIL	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	3.314s
+FAIL
+$ git worktree remove --force $WORK/worktrees/local-nested-broken-r002-n05
+
+==> local-nested-broken-r002-n03 (round 2, 3 commits, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-broken-r002-n03 780c33944e9783f9086b31b419cfe68bf0c3b807
+Preparing worktree (detached HEAD 780c339)
+HEAD is now at 780c339 change c0004
+pipeline: 780c339 against base 95ca86e: changes c0002,c0003,c0004
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0002
+=== RUN   TestChangeVerification/c0003
+=== RUN   TestChangeVerification/c0004
+--- PASS: TestChangeVerification (0.47s)
+    --- PASS: TestChangeVerification/c0002 (0.16s)
+    --- PASS: TestChangeVerification/c0003 (0.15s)
+    --- PASS: TestChangeVerification/c0004 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-broken-r002-n03 verified 3 change(s): modeled 9m30s, real 2.88s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.944s
+$ git worktree remove --force $WORK/worktrees/local-nested-broken-r002-n03
+
+==> local-nested-broken-r002-n02 (round 2, 2 commits, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-broken-r002-n02 cab8c7269b27a3e0952eb5b9fab5e6169d201a4d
+Preparing worktree (detached HEAD cab8c72)
+HEAD is now at cab8c72 change c0003
+pipeline: cab8c72 against base 95ca86e: changes c0002,c0003
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0002
+=== RUN   TestChangeVerification/c0003
+--- PASS: TestChangeVerification (0.31s)
+    --- PASS: TestChangeVerification/c0002 (0.16s)
+    --- PASS: TestChangeVerification/c0003 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-broken-r002-n02 verified 2 change(s): modeled 9m0s, real 2.724s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.809s
+$ git worktree remove --force $WORK/worktrees/local-nested-broken-r002-n02
+
+==> local-nested-broken-r002-n01 (round 2, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-broken-r002-n01 9796f25208bf12e529898afaade4f489a2a4dad9
+Preparing worktree (detached HEAD 9796f25)
+HEAD is now at 9796f25 change c0002
+pipeline: 9796f25 against base 95ca86e: changes c0002
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0002
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0002 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-broken-r002-n01 verified 1 change(s): modeled 8m30s, real 2.571s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.700s
+$ git worktree remove --force $WORK/worktrees/local-nested-broken-r002-n01
+
+==> local-nested-broken-r003-n09 (round 3, 9 commits, failed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-broken-r003-n09 2ff442b175d450957651e9f1dd9bacd8aeaaa3f7
+Preparing worktree (detached HEAD 2ff442b)
+HEAD is now at 2ff442b change c0013
+pipeline: 2ff442b against base 780c339: changes c0005,c0006,c0007,c0008,c0009,c0010,c0011,c0012,c0013
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0005
+=== RUN   TestChangeVerification/c0006
+=== RUN   TestChangeVerification/c0007
+=== RUN   TestChangeVerification/c0008
+=== RUN   TestChangeVerification/c0009
+=== RUN   TestChangeVerification/c0010
+    changes_test.go:148: change c0010 breaks the settlement total and no fix for it is in the tree
+=== RUN   TestChangeVerification/c0011
+=== RUN   TestChangeVerification/c0012
+=== RUN   TestChangeVerification/c0013
+--- FAIL: TestChangeVerification (1.40s)
+    --- PASS: TestChangeVerification/c0005 (0.16s)
+    --- PASS: TestChangeVerification/c0006 (0.15s)
+    --- PASS: TestChangeVerification/c0007 (0.16s)
+    --- PASS: TestChangeVerification/c0008 (0.16s)
+    --- PASS: TestChangeVerification/c0009 (0.15s)
+    --- FAIL: TestChangeVerification/c0010 (0.15s)
+    --- PASS: TestChangeVerification/c0011 (0.16s)
+    --- PASS: TestChangeVerification/c0012 (0.16s)
+    --- PASS: TestChangeVerification/c0013 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+FAIL
+lab: run local-nested-broken-r003-n09 verified 9 change(s): modeled 12m30s, real 3.808s (scale 0.005)
+FAIL	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	3.879s
+FAIL
+$ git worktree remove --force $WORK/worktrees/local-nested-broken-r003-n09
+
+==> local-nested-broken-r003-n05 (round 3, 5 commits, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-broken-r003-n05 9c7c3d935c61d09b656f58c8b5e648b72a1214e9
+Preparing worktree (detached HEAD 9c7c3d9)
+HEAD is now at 9c7c3d9 change c0009
+pipeline: 9c7c3d9 against base 780c339: changes c0005,c0006,c0007,c0008,c0009
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0005
+=== RUN   TestChangeVerification/c0006
+=== RUN   TestChangeVerification/c0007
+=== RUN   TestChangeVerification/c0008
+=== RUN   TestChangeVerification/c0009
+--- PASS: TestChangeVerification (0.78s)
+    --- PASS: TestChangeVerification/c0005 (0.15s)
+    --- PASS: TestChangeVerification/c0006 (0.15s)
+    --- PASS: TestChangeVerification/c0007 (0.16s)
+    --- PASS: TestChangeVerification/c0008 (0.16s)
+    --- PASS: TestChangeVerification/c0009 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-broken-r003-n05 verified 5 change(s): modeled 10m30s, real 3.188s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	3.254s
+$ git worktree remove --force $WORK/worktrees/local-nested-broken-r003-n05
+
+==> local-nested-broken-r003-n03 (round 3, 3 commits, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-broken-r003-n03 251806635ccdc20c8a75f1f7b9035087147a05e7
+Preparing worktree (detached HEAD 2518066)
+HEAD is now at 2518066 change c0007
+pipeline: 2518066 against base 780c339: changes c0005,c0006,c0007
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0005
+=== RUN   TestChangeVerification/c0006
+=== RUN   TestChangeVerification/c0007
+--- PASS: TestChangeVerification (0.47s)
+    --- PASS: TestChangeVerification/c0005 (0.16s)
+    --- PASS: TestChangeVerification/c0006 (0.16s)
+    --- PASS: TestChangeVerification/c0007 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-broken-r003-n03 verified 3 change(s): modeled 9m30s, real 2.882s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.944s
+$ git worktree remove --force $WORK/worktrees/local-nested-broken-r003-n03
+
+==> local-nested-broken-r003-n01 (round 3, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-broken-r003-n01 f155934499f384329718bb6b80a2e47b9953d0d5
+Preparing worktree (detached HEAD f155934)
+HEAD is now at f155934 change c0005
+pipeline: f155934 against base 780c339: changes c0005
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0005
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0005 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-broken-r003-n01 verified 1 change(s): modeled 8m30s, real 2.57s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.655s
+$ git worktree remove --force $WORK/worktrees/local-nested-broken-r003-n01
+
+==> local-nested-broken-r004-n11 (round 4, 11 commits, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-broken-r004-n11 3757bee947e5fade6439e4c8d0fa4cac0a9be4b1
+Preparing worktree (detached HEAD 3757bee)
+HEAD is now at 3757bee change c0020
+pipeline: 3757bee against base 9c7c3d9: changes c0010,c0011,c0012,c0013,c0014,c0015,c0016,c0017,c0018,c0019,c0020
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0010
+=== RUN   TestChangeVerification/c0011
+=== RUN   TestChangeVerification/c0012
+=== RUN   TestChangeVerification/c0013
+=== RUN   TestChangeVerification/c0014
+=== RUN   TestChangeVerification/c0015
+=== RUN   TestChangeVerification/c0016
+=== RUN   TestChangeVerification/c0017
+=== RUN   TestChangeVerification/c0018
+=== RUN   TestChangeVerification/c0019
+=== RUN   TestChangeVerification/c0020
+--- PASS: TestChangeVerification (1.70s)
+    --- PASS: TestChangeVerification/c0010 (0.15s)
+    --- PASS: TestChangeVerification/c0011 (0.16s)
+    --- PASS: TestChangeVerification/c0012 (0.15s)
+    --- PASS: TestChangeVerification/c0013 (0.15s)
+    --- PASS: TestChangeVerification/c0014 (0.16s)
+    --- PASS: TestChangeVerification/c0015 (0.15s)
+    --- PASS: TestChangeVerification/c0016 (0.15s)
+    --- PASS: TestChangeVerification/c0017 (0.16s)
+    --- PASS: TestChangeVerification/c0018 (0.15s)
+    --- PASS: TestChangeVerification/c0019 (0.15s)
+    --- PASS: TestChangeVerification/c0020 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.91s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-broken-r004-n11 verified 11 change(s): modeled 13m30s, real 4.119s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	4.184s
+$ git worktree remove --force $WORK/worktrees/local-nested-broken-r004-n11
+
+==> local-nested-broken-r004-n06 (round 4, 6 commits, failed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-broken-r004-n06 61ef33a3a4890b659065758a8781c147af4d75d1
+Preparing worktree (detached HEAD 61ef33a)
+HEAD is now at 61ef33a change c0015: fixes c0010
+pipeline: 61ef33a against base 9c7c3d9: changes c0010,c0011,c0012,c0013,c0014,c0015
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0010
+=== RUN   TestChangeVerification/c0011
+=== RUN   TestChangeVerification/c0012
+=== RUN   TestChangeVerification/c0013
+=== RUN   TestChangeVerification/c0014
+    changes_test.go:150: settlement for c0014 not confirmed within 50ms (flaky: the worker was busy)
+=== RUN   TestChangeVerification/c0015
+--- FAIL: TestChangeVerification (0.98s)
+    --- PASS: TestChangeVerification/c0010 (0.15s)
+    --- PASS: TestChangeVerification/c0011 (0.16s)
+    --- PASS: TestChangeVerification/c0012 (0.15s)
+    --- PASS: TestChangeVerification/c0013 (0.15s)
+    --- FAIL: TestChangeVerification/c0014 (0.20s)
+    --- PASS: TestChangeVerification/c0015 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+FAIL
+lab: run local-nested-broken-r004-n06 verified 6 change(s): modeled 11m0s, real 3.39s (scale 0.005)
+FAIL	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	3.456s
+FAIL
+$ git worktree remove --force $WORK/worktrees/local-nested-broken-r004-n06
+
+==> local-nested-broken-r004-n03 (round 4, 3 commits, failed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-broken-r004-n03 1a93da55e0d63a3a59e1fc7767c0f5c716d7cd7b
+Preparing worktree (detached HEAD 1a93da5)
+HEAD is now at 1a93da5 change c0012
+pipeline: 1a93da5 against base 9c7c3d9: changes c0010,c0011,c0012
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0010
+    changes_test.go:148: change c0010 breaks the settlement total and no fix for it is in the tree
+=== RUN   TestChangeVerification/c0011
+=== RUN   TestChangeVerification/c0012
+--- FAIL: TestChangeVerification (0.46s)
+    --- FAIL: TestChangeVerification/c0010 (0.15s)
+    --- PASS: TestChangeVerification/c0011 (0.15s)
+    --- PASS: TestChangeVerification/c0012 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.61s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+FAIL
+lab: run local-nested-broken-r004-n03 verified 3 change(s): modeled 9m30s, real 2.878s (scale 0.005)
+FAIL	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.941s
+FAIL
+$ git worktree remove --force $WORK/worktrees/local-nested-broken-r004-n03
+
+==> local-nested-broken-r004-n01 (round 4, 1 commit, failed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-broken-r004-n01 4d19be3e3ec253f463c8b8c4cec6df660f961f23
+Preparing worktree (detached HEAD 4d19be3)
+HEAD is now at 4d19be3 change c0010: really broken (breaks the settlement total)
+pipeline: 4d19be3 against base 9c7c3d9: changes c0010
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0010
+    changes_test.go:148: change c0010 breaks the settlement total and no fix for it is in the tree
+--- FAIL: TestChangeVerification (0.15s)
+    --- FAIL: TestChangeVerification/c0010 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+FAIL
+lab: run local-nested-broken-r004-n01 verified 1 change(s): modeled 8m30s, real 2.561s (scale 0.005)
+FAIL	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.637s
+FAIL
+$ git worktree remove --force $WORK/worktrees/local-nested-broken-r004-n01
+
+==> local-nested-broken-r005-n04 (round 5, 4 commits, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-broken-r005-n04 9ab1ef16b0d3d7414008bc87d2d95310290a94d5
+Preparing worktree (detached HEAD 9ab1ef1)
+HEAD is now at 9ab1ef1 change c0024
+pipeline: 9ab1ef1 against base 3757bee: changes c0021,c0022,c0023,c0024
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0021
+=== RUN   TestChangeVerification/c0022
+=== RUN   TestChangeVerification/c0023
+=== RUN   TestChangeVerification/c0024
+--- PASS: TestChangeVerification (0.63s)
+    --- PASS: TestChangeVerification/c0021 (0.16s)
+    --- PASS: TestChangeVerification/c0022 (0.16s)
+    --- PASS: TestChangeVerification/c0023 (0.15s)
+    --- PASS: TestChangeVerification/c0024 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-broken-r005-n04 verified 4 change(s): modeled 10m0s, real 3.041s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	3.105s
+$ git worktree remove --force $WORK/worktrees/local-nested-broken-r005-n04
+
+==> local-nested-broken-r005-n02 (round 5, 2 commits, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-broken-r005-n02 58826ae72b4134ed2699259a70948382147f379e
+Preparing worktree (detached HEAD 58826ae)
+HEAD is now at 58826ae change c0022
+pipeline: 58826ae against base 3757bee: changes c0021,c0022
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0021
+=== RUN   TestChangeVerification/c0022
+--- PASS: TestChangeVerification (0.31s)
+    --- PASS: TestChangeVerification/c0021 (0.16s)
+    --- PASS: TestChangeVerification/c0022 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-broken-r005-n02 verified 2 change(s): modeled 9m0s, real 2.725s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.810s
+$ git worktree remove --force $WORK/worktrees/local-nested-broken-r005-n02
+
+==> local-nested-broken-r005-n01 (round 5, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-broken-r005-n01 4898509934aa8cde0e729c9a05dbe02610ed0faf
+Preparing worktree (detached HEAD 4898509)
+HEAD is now at 4898509 change c0021
+pipeline: 4898509 against base 3757bee: changes c0021
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0021
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0021 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.91s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-broken-r005-n01 verified 1 change(s): modeled 8m30s, real 2.571s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.646s
+$ git worktree remove --force $WORK/worktrees/local-nested-broken-r005-n01
+

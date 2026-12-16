@@ -1,0 +1,3605 @@
+{
+  "config": {
+    "name": "local-serial",
+    "mode": "local",
+    "strategy": "serial",
+    "branch": "lab/local-serial",
+    "commits": 32,
+    "interval_seconds": 0.5,
+    "flake_rate": 0.06,
+    "flake_seed": "lab",
+    "time_scale": 0.005,
+    "concurrency": 4,
+    "max_batch": 16,
+    "github_repo": "walkerrandolphsmith/ci-orchestration-lab"
+  },
+  "base": "7efb008f0cf597953c87c62b9025cce04c6d4f58",
+  "started_at": "2026-12-16T10:50:19.882543Z",
+  "finished_at": "2026-12-16T10:52:11.151186Z",
+  "outcome": "all verified",
+  "pushed": [
+    {
+      "seq": 1,
+      "sha": "f6ef58e3264f254887b114b04e884f254292a881",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:19.97297Z"
+    },
+    {
+      "seq": 2,
+      "sha": "64e42dc533592d987b384f37da086c9ffbd5449b",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:20.568247Z"
+    },
+    {
+      "seq": 3,
+      "sha": "4a1f2dfb970643027d99d72931e166e25506d653",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:21.165313Z"
+    },
+    {
+      "seq": 4,
+      "sha": "b12404cf7e5a3310a36e51b094d224430ef15e87",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:21.769063Z"
+    },
+    {
+      "seq": 5,
+      "sha": "589f24b126863308c7cd6f6459e71eead9bf2539",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:22.356736Z"
+    },
+    {
+      "seq": 6,
+      "sha": "82d63dfe7dd7e234da9d2d33154b59fa36e1ebd3",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:22.944863Z"
+    },
+    {
+      "seq": 7,
+      "sha": "4f178bda1fcdf8d51de69a7cc0fe80672dac09ac",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:23.537093Z"
+    },
+    {
+      "seq": 8,
+      "sha": "0338139a1b614d6e300be980c8cee7c986e4aa27",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:24.125956Z"
+    },
+    {
+      "seq": 9,
+      "sha": "40e0e6466629c8635da07f618ebc45aebbba61d0",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:24.732409Z"
+    },
+    {
+      "seq": 10,
+      "sha": "ac74d6bd220eb8fc9b64de0de3839d1d5789894c",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:25.348431Z"
+    },
+    {
+      "seq": 11,
+      "sha": "2e913289578987e22be7984625bcff5bcc5af622",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:25.950461Z"
+    },
+    {
+      "seq": 12,
+      "sha": "ffdf54878161b34ff3f8971d73bada7c0cf62577",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:26.552708Z"
+    },
+    {
+      "seq": 13,
+      "sha": "a2e37b5117249a24cc622cfbcdf22ff0706b5058",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:27.148038Z"
+    },
+    {
+      "seq": 14,
+      "sha": "3ba029d8a82bc9576407037c056ba2a1d47a75c9",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:27.739442Z"
+    },
+    {
+      "seq": 15,
+      "sha": "ce8f308977f25e78b80d7a336d2a628f1ad2d4d5",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:28.344141Z"
+    },
+    {
+      "seq": 16,
+      "sha": "a765cedd7c9912b14ceaa51fc2741ff59a1b3589",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:28.946854Z"
+    },
+    {
+      "seq": 17,
+      "sha": "0f5c7d37b180497504ea0a0cd4828f56d4634406",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:29.543947Z"
+    },
+    {
+      "seq": 18,
+      "sha": "33fbca43c5765e01345734c67e14bc628755811d",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:30.156895Z"
+    },
+    {
+      "seq": 19,
+      "sha": "fea451fc78bb7bf67bb299350c5f443363f7c43b",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:30.776274Z"
+    },
+    {
+      "seq": 20,
+      "sha": "ba794832302ebc78aefde0b3ae424ab595e29670",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:31.398591Z"
+    },
+    {
+      "seq": 21,
+      "sha": "34bf72de193c0ce7b31d466ee2f0241ff1f45f64",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:31.997259Z"
+    },
+    {
+      "seq": 22,
+      "sha": "407000855dbbfc1b97a5de4b9376775e5c985f7e",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:32.596144Z"
+    },
+    {
+      "seq": 23,
+      "sha": "7e816b8e41fe0523a4f136517b331ca4d0e792e0",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:33.198738Z"
+    },
+    {
+      "seq": 24,
+      "sha": "5c7fcd601cc8a449b06c18d6907326544a6826b7",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:33.802082Z"
+    },
+    {
+      "seq": 25,
+      "sha": "12325ed3e3216ce6ace8c8794ac231487a6b089c",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:34.401228Z"
+    },
+    {
+      "seq": 26,
+      "sha": "8f0c6728ffd81e807519b5efd5382531d378b51e",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:34.990638Z"
+    },
+    {
+      "seq": 27,
+      "sha": "1bb7cd68e2e43ed8047d3f73ebb2421324593c56",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:35.58057Z"
+    },
+    {
+      "seq": 28,
+      "sha": "8d3e9f4ac6541e632da12faa121e0dae0cd0b87c",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:36.179832Z"
+    },
+    {
+      "seq": 29,
+      "sha": "1b4381f0bbb7cc81527b5030cb10b799015de1e0",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:36.780317Z"
+    },
+    {
+      "seq": 30,
+      "sha": "0eaab9921db286f0c72a0a203d79b6ad73d2ae86",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:37.385461Z"
+    },
+    {
+      "seq": 31,
+      "sha": "afa02d1aad14c9d91ef2e8dcab62bd902032988d",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:37.994343Z"
+    },
+    {
+      "seq": 32,
+      "sha": "99511f9a088b0c42e154ce433ac14280d6b812bf",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:38.592784Z"
+    }
+  ],
+  "summary": {
+    "commits": 32,
+    "verified": 32,
+    "rounds": 33,
+    "runs": 33,
+    "runs_passed": 32,
+    "runs_failed": 1,
+    "runs_error": 0,
+    "fallbacks": 0,
+    "rounds_none_passed": 1,
+    "peak_running": 1,
+    "push_span_seconds": 18.619814,
+    "time_to_verify_seconds": 110.982214,
+    "latency_mean_seconds": 47.341397875000006,
+    "latency_p50_seconds": 49.845567,
+    "latency_max_seconds": 92.3624,
+    "runner_real_seconds": 96.64182112899998,
+    "runner_modeled_seconds": 16830,
+    "modeled_time_to_verify_seconds": 16830,
+    "modeled_push_span_seconds": 3723.9628000000002
+  },
+  "state": {
+    "branch": "lab/local-serial",
+    "strategy": "serial",
+    "green": "99511f9a088b0c42e154ce433ac14280d6b812bf",
+    "commits": [
+      {
+        "seq": 1,
+        "sha": "f6ef58e3264f254887b114b04e884f254292a881",
+        "message": "change c0001",
+        "received_at": "2026-12-16T05:50:19.9641-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:23.243652-05:00",
+        "verified_by": "local-serial-r001-n01",
+        "round": 1
+      },
+      {
+        "seq": 2,
+        "sha": "64e42dc533592d987b384f37da086c9ffbd5449b",
+        "message": "change c0002",
+        "received_at": "2026-12-16T05:50:20.559538-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:26.366932-05:00",
+        "verified_by": "local-serial-r002-n01",
+        "round": 2
+      },
+      {
+        "seq": 3,
+        "sha": "4a1f2dfb970643027d99d72931e166e25506d653",
+        "message": "change c0003",
+        "received_at": "2026-12-16T05:50:21.159541-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:29.378325-05:00",
+        "verified_by": "local-serial-r003-n01",
+        "round": 3
+      },
+      {
+        "seq": 4,
+        "sha": "b12404cf7e5a3310a36e51b094d224430ef15e87",
+        "message": "change c0004",
+        "received_at": "2026-12-16T05:50:21.763663-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:32.393317-05:00",
+        "verified_by": "local-serial-r004-n01",
+        "round": 4
+      },
+      {
+        "seq": 5,
+        "sha": "589f24b126863308c7cd6f6459e71eead9bf2539",
+        "message": "change c0005",
+        "received_at": "2026-12-16T05:50:22.351305-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:35.422951-05:00",
+        "verified_by": "local-serial-r005-n01",
+        "round": 5
+      },
+      {
+        "seq": 6,
+        "sha": "82d63dfe7dd7e234da9d2d33154b59fa36e1ebd3",
+        "message": "change c0006",
+        "received_at": "2026-12-16T05:50:22.939673-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:38.423443-05:00",
+        "verified_by": "local-serial-r006-n01",
+        "round": 6
+      },
+      {
+        "seq": 7,
+        "sha": "4f178bda1fcdf8d51de69a7cc0fe80672dac09ac",
+        "message": "change c0007",
+        "received_at": "2026-12-16T05:50:23.532038-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:41.429675-05:00",
+        "verified_by": "local-serial-r007-n01",
+        "round": 7
+      },
+      {
+        "seq": 8,
+        "sha": "0338139a1b614d6e300be980c8cee7c986e4aa27",
+        "message": "change c0008",
+        "received_at": "2026-12-16T05:50:24.118265-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:44.815798-05:00",
+        "verified_by": "local-serial-r008-n01",
+        "round": 8
+      },
+      {
+        "seq": 9,
+        "sha": "40e0e6466629c8635da07f618ebc45aebbba61d0",
+        "message": "change c0009",
+        "received_at": "2026-12-16T05:50:24.727419-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:48.260445-05:00",
+        "verified_by": "local-serial-r009-n01",
+        "round": 9
+      },
+      {
+        "seq": 10,
+        "sha": "ac74d6bd220eb8fc9b64de0de3839d1d5789894c",
+        "message": "change c0010",
+        "received_at": "2026-12-16T05:50:25.343507-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:51.720893-05:00",
+        "verified_by": "local-serial-r010-n01",
+        "round": 10
+      },
+      {
+        "seq": 11,
+        "sha": "2e913289578987e22be7984625bcff5bcc5af622",
+        "message": "change c0011",
+        "received_at": "2026-12-16T05:50:25.944628-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:55.190731-05:00",
+        "verified_by": "local-serial-r011-n01",
+        "round": 11
+      },
+      {
+        "seq": 12,
+        "sha": "ffdf54878161b34ff3f8971d73bada7c0cf62577",
+        "message": "change c0012",
+        "received_at": "2026-12-16T05:50:26.547503-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:58.633492-05:00",
+        "verified_by": "local-serial-r012-n01",
+        "round": 12
+      },
+      {
+        "seq": 13,
+        "sha": "a2e37b5117249a24cc622cfbcdf22ff0706b5058",
+        "message": "change c0013",
+        "received_at": "2026-12-16T05:50:27.139327-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:51:05.561833-05:00",
+        "verified_by": "local-serial-r014-n01",
+        "round": 14
+      },
+      {
+        "seq": 14,
+        "sha": "3ba029d8a82bc9576407037c056ba2a1d47a75c9",
+        "message": "change c0014",
+        "received_at": "2026-12-16T05:50:27.733857-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:51:09.016621-05:00",
+        "verified_by": "local-serial-r015-n01",
+        "round": 15
+      },
+      {
+        "seq": 15,
+        "sha": "ce8f308977f25e78b80d7a336d2a628f1ad2d4d5",
+        "message": "change c0015",
+        "received_at": "2026-12-16T05:50:28.338519-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:51:12.478393-05:00",
+        "verified_by": "local-serial-r016-n01",
+        "round": 16
+      },
+      {
+        "seq": 16,
+        "sha": "a765cedd7c9912b14ceaa51fc2741ff59a1b3589",
+        "message": "change c0016",
+        "received_at": "2026-12-16T05:50:28.941403-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:51:15.950233-05:00",
+        "verified_by": "local-serial-r017-n01",
+        "round": 17
+      },
+      {
+        "seq": 17,
+        "sha": "0f5c7d37b180497504ea0a0cd4828f56d4634406",
+        "message": "change c0017",
+        "received_at": "2026-12-16T05:50:29.538321-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:51:19.389514-05:00",
+        "verified_by": "local-serial-r018-n01",
+        "round": 18
+      },
+      {
+        "seq": 18,
+        "sha": "33fbca43c5765e01345734c67e14bc628755811d",
+        "message": "change c0018",
+        "received_at": "2026-12-16T05:50:30.148834-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:51:22.85849-05:00",
+        "verified_by": "local-serial-r019-n01",
+        "round": 19
+      },
+      {
+        "seq": 19,
+        "sha": "fea451fc78bb7bf67bb299350c5f443363f7c43b",
+        "message": "change c0019",
+        "received_at": "2026-12-16T05:50:30.770583-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:51:26.319565-05:00",
+        "verified_by": "local-serial-r020-n01",
+        "round": 20
+      },
+      {
+        "seq": 20,
+        "sha": "ba794832302ebc78aefde0b3ae424ab595e29670",
+        "message": "change c0020",
+        "received_at": "2026-12-16T05:50:31.392902-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:51:29.771076-05:00",
+        "verified_by": "local-serial-r021-n01",
+        "round": 21
+      },
+      {
+        "seq": 21,
+        "sha": "34bf72de193c0ce7b31d466ee2f0241ff1f45f64",
+        "message": "change c0021",
+        "received_at": "2026-12-16T05:50:31.991677-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:51:33.217537-05:00",
+        "verified_by": "local-serial-r022-n01",
+        "round": 22
+      },
+      {
+        "seq": 22,
+        "sha": "407000855dbbfc1b97a5de4b9376775e5c985f7e",
+        "message": "change c0022",
+        "received_at": "2026-12-16T05:50:32.58899-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:51:36.627331-05:00",
+        "verified_by": "local-serial-r023-n01",
+        "round": 23
+      },
+      {
+        "seq": 23,
+        "sha": "7e816b8e41fe0523a4f136517b331ca4d0e792e0",
+        "message": "change c0023",
+        "received_at": "2026-12-16T05:50:33.189881-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:51:40.046026-05:00",
+        "verified_by": "local-serial-r024-n01",
+        "round": 24
+      },
+      {
+        "seq": 24,
+        "sha": "5c7fcd601cc8a449b06c18d6907326544a6826b7",
+        "message": "change c0024",
+        "received_at": "2026-12-16T05:50:33.796243-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:51:43.452593-05:00",
+        "verified_by": "local-serial-r025-n01",
+        "round": 25
+      },
+      {
+        "seq": 25,
+        "sha": "12325ed3e3216ce6ace8c8794ac231487a6b089c",
+        "message": "change c0025",
+        "received_at": "2026-12-16T05:50:34.395469-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:51:46.908342-05:00",
+        "verified_by": "local-serial-r026-n01",
+        "round": 26
+      },
+      {
+        "seq": 26,
+        "sha": "8f0c6728ffd81e807519b5efd5382531d378b51e",
+        "message": "change c0026",
+        "received_at": "2026-12-16T05:50:34.985514-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:51:50.360465-05:00",
+        "verified_by": "local-serial-r027-n01",
+        "round": 27
+      },
+      {
+        "seq": 27,
+        "sha": "1bb7cd68e2e43ed8047d3f73ebb2421324593c56",
+        "message": "change c0027",
+        "received_at": "2026-12-16T05:50:35.575359-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:51:53.775505-05:00",
+        "verified_by": "local-serial-r028-n01",
+        "round": 28
+      },
+      {
+        "seq": 28,
+        "sha": "8d3e9f4ac6541e632da12faa121e0dae0cd0b87c",
+        "message": "change c0028",
+        "received_at": "2026-12-16T05:50:36.171288-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:51:57.23333-05:00",
+        "verified_by": "local-serial-r029-n01",
+        "round": 29
+      },
+      {
+        "seq": 29,
+        "sha": "1b4381f0bbb7cc81527b5030cb10b799015de1e0",
+        "message": "change c0029",
+        "received_at": "2026-12-16T05:50:36.77494-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:52:00.66766-05:00",
+        "verified_by": "local-serial-r030-n01",
+        "round": 30
+      },
+      {
+        "seq": 30,
+        "sha": "0eaab9921db286f0c72a0a203d79b6ad73d2ae86",
+        "message": "change c0030",
+        "received_at": "2026-12-16T05:50:37.380099-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:52:04.09927-05:00",
+        "verified_by": "local-serial-r031-n01",
+        "round": 31
+      },
+      {
+        "seq": 31,
+        "sha": "afa02d1aad14c9d91ef2e8dcab62bd902032988d",
+        "message": "change c0031",
+        "received_at": "2026-12-16T05:50:37.989423-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:52:07.533938-05:00",
+        "verified_by": "local-serial-r032-n01",
+        "round": 32
+      },
+      {
+        "seq": 32,
+        "sha": "99511f9a088b0c42e154ce433ac14280d6b812bf",
+        "message": "change c0032",
+        "received_at": "2026-12-16T05:50:38.586548-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:52:10.955184-05:00",
+        "verified_by": "local-serial-r033-n01",
+        "round": 33
+      }
+    ],
+    "rounds": [
+      {
+        "id": 1,
+        "base": "7efb008f0cf597953c87c62b9025cce04c6d4f58",
+        "pending": 1,
+        "planned_at": "2026-12-16T05:50:20.315297-05:00",
+        "decided_at": "2026-12-16T05:50:23.243652-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r001-n01",
+            "size": 1,
+            "target": "f6ef58e3264f254887b114b04e884f254292a881",
+            "commits": [
+              "f6ef58e3264f254887b114b04e884f254292a881"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r001-n01",
+              "sha": "f6ef58e3264f254887b114b04e884f254292a881",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r001-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:20.325068-05:00",
+              "started_at": "2026-12-16T05:50:20.325163-05:00",
+              "completed_at": "2026-12-16T05:50:23.243102-05:00",
+              "real_seconds": 2.917934041,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0001"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r001-n01)"
+      },
+      {
+        "id": 2,
+        "base": "f6ef58e3264f254887b114b04e884f254292a881",
+        "pending": 5,
+        "planned_at": "2026-12-16T05:50:23.445831-05:00",
+        "decided_at": "2026-12-16T05:50:26.366932-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r002-n01",
+            "size": 1,
+            "target": "64e42dc533592d987b384f37da086c9ffbd5449b",
+            "commits": [
+              "64e42dc533592d987b384f37da086c9ffbd5449b"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r002-n01",
+              "sha": "64e42dc533592d987b384f37da086c9ffbd5449b",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r002-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:23.451734-05:00",
+              "started_at": "2026-12-16T05:50:23.451781-05:00",
+              "completed_at": "2026-12-16T05:50:26.366659-05:00",
+              "real_seconds": 2.914872583,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0002"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r002-n01)"
+      },
+      {
+        "id": 3,
+        "base": "64e42dc533592d987b384f37da086c9ffbd5449b",
+        "pending": 9,
+        "planned_at": "2026-12-16T05:50:26.459451-05:00",
+        "decided_at": "2026-12-16T05:50:29.378325-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r003-n01",
+            "size": 1,
+            "target": "4a1f2dfb970643027d99d72931e166e25506d653",
+            "commits": [
+              "4a1f2dfb970643027d99d72931e166e25506d653"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r003-n01",
+              "sha": "4a1f2dfb970643027d99d72931e166e25506d653",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r003-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:26.465199-05:00",
+              "started_at": "2026-12-16T05:50:26.465238-05:00",
+              "completed_at": "2026-12-16T05:50:29.378051-05:00",
+              "real_seconds": 2.912807417,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0003"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r003-n01)"
+      },
+      {
+        "id": 4,
+        "base": "4a1f2dfb970643027d99d72931e166e25506d653",
+        "pending": 13,
+        "planned_at": "2026-12-16T05:50:29.476736-05:00",
+        "decided_at": "2026-12-16T05:50:32.393317-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r004-n01",
+            "size": 1,
+            "target": "b12404cf7e5a3310a36e51b094d224430ef15e87",
+            "commits": [
+              "b12404cf7e5a3310a36e51b094d224430ef15e87"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r004-n01",
+              "sha": "b12404cf7e5a3310a36e51b094d224430ef15e87",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r004-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:29.48184-05:00",
+              "started_at": "2026-12-16T05:50:29.481984-05:00",
+              "completed_at": "2026-12-16T05:50:32.393029-05:00",
+              "real_seconds": 2.911039459,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0004"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r004-n01)"
+      },
+      {
+        "id": 5,
+        "base": "b12404cf7e5a3310a36e51b094d224430ef15e87",
+        "pending": 17,
+        "planned_at": "2026-12-16T05:50:32.499194-05:00",
+        "decided_at": "2026-12-16T05:50:35.422951-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r005-n01",
+            "size": 1,
+            "target": "589f24b126863308c7cd6f6459e71eead9bf2539",
+            "commits": [
+              "589f24b126863308c7cd6f6459e71eead9bf2539"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r005-n01",
+              "sha": "589f24b126863308c7cd6f6459e71eead9bf2539",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r005-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:32.505301-05:00",
+              "started_at": "2026-12-16T05:50:32.505349-05:00",
+              "completed_at": "2026-12-16T05:50:35.422695-05:00",
+              "real_seconds": 2.917339834,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0005"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r005-n01)"
+      },
+      {
+        "id": 6,
+        "base": "589f24b126863308c7cd6f6459e71eead9bf2539",
+        "pending": 21,
+        "planned_at": "2026-12-16T05:50:35.515631-05:00",
+        "decided_at": "2026-12-16T05:50:38.423443-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r006-n01",
+            "size": 1,
+            "target": "82d63dfe7dd7e234da9d2d33154b59fa36e1ebd3",
+            "commits": [
+              "82d63dfe7dd7e234da9d2d33154b59fa36e1ebd3"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r006-n01",
+              "sha": "82d63dfe7dd7e234da9d2d33154b59fa36e1ebd3",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r006-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:35.521678-05:00",
+              "started_at": "2026-12-16T05:50:35.521714-05:00",
+              "completed_at": "2026-12-16T05:50:38.423141-05:00",
+              "real_seconds": 2.9014216250000002,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0006"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r006-n01)"
+      },
+      {
+        "id": 7,
+        "base": "82d63dfe7dd7e234da9d2d33154b59fa36e1ebd3",
+        "pending": 25,
+        "planned_at": "2026-12-16T05:50:38.531279-05:00",
+        "decided_at": "2026-12-16T05:50:41.429675-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r007-n01",
+            "size": 1,
+            "target": "4f178bda1fcdf8d51de69a7cc0fe80672dac09ac",
+            "commits": [
+              "4f178bda1fcdf8d51de69a7cc0fe80672dac09ac"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r007-n01",
+              "sha": "4f178bda1fcdf8d51de69a7cc0fe80672dac09ac",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r007-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:38.536818-05:00",
+              "started_at": "2026-12-16T05:50:38.53686-05:00",
+              "completed_at": "2026-12-16T05:50:41.429441-05:00",
+              "real_seconds": 2.892575833,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0007"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r007-n01)"
+      },
+      {
+        "id": 8,
+        "base": "4f178bda1fcdf8d51de69a7cc0fe80672dac09ac",
+        "pending": 25,
+        "planned_at": "2026-12-16T05:50:41.931743-05:00",
+        "decided_at": "2026-12-16T05:50:44.815798-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r008-n01",
+            "size": 1,
+            "target": "0338139a1b614d6e300be980c8cee7c986e4aa27",
+            "commits": [
+              "0338139a1b614d6e300be980c8cee7c986e4aa27"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r008-n01",
+              "sha": "0338139a1b614d6e300be980c8cee7c986e4aa27",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r008-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:41.93774-05:00",
+              "started_at": "2026-12-16T05:50:41.937792-05:00",
+              "completed_at": "2026-12-16T05:50:44.815571-05:00",
+              "real_seconds": 2.8777745,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0008"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r008-n01)"
+      },
+      {
+        "id": 9,
+        "base": "0338139a1b614d6e300be980c8cee7c986e4aa27",
+        "pending": 24,
+        "planned_at": "2026-12-16T05:50:45.317918-05:00",
+        "decided_at": "2026-12-16T05:50:48.260445-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r009-n01",
+            "size": 1,
+            "target": "40e0e6466629c8635da07f618ebc45aebbba61d0",
+            "commits": [
+              "40e0e6466629c8635da07f618ebc45aebbba61d0"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r009-n01",
+              "sha": "40e0e6466629c8635da07f618ebc45aebbba61d0",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r009-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:45.325942-05:00",
+              "started_at": "2026-12-16T05:50:45.326177-05:00",
+              "completed_at": "2026-12-16T05:50:48.260158-05:00",
+              "real_seconds": 2.933975875,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0009"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r009-n01)"
+      },
+      {
+        "id": 10,
+        "base": "40e0e6466629c8635da07f618ebc45aebbba61d0",
+        "pending": 23,
+        "planned_at": "2026-12-16T05:50:48.761345-05:00",
+        "decided_at": "2026-12-16T05:50:51.720893-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r010-n01",
+            "size": 1,
+            "target": "ac74d6bd220eb8fc9b64de0de3839d1d5789894c",
+            "commits": [
+              "ac74d6bd220eb8fc9b64de0de3839d1d5789894c"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r010-n01",
+              "sha": "ac74d6bd220eb8fc9b64de0de3839d1d5789894c",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r010-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:48.76978-05:00",
+              "started_at": "2026-12-16T05:50:48.769999-05:00",
+              "completed_at": "2026-12-16T05:50:51.720596-05:00",
+              "real_seconds": 2.9505920420000002,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0010"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r010-n01)"
+      },
+      {
+        "id": 11,
+        "base": "ac74d6bd220eb8fc9b64de0de3839d1d5789894c",
+        "pending": 22,
+        "planned_at": "2026-12-16T05:50:52.223022-05:00",
+        "decided_at": "2026-12-16T05:50:55.190731-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r011-n01",
+            "size": 1,
+            "target": "2e913289578987e22be7984625bcff5bcc5af622",
+            "commits": [
+              "2e913289578987e22be7984625bcff5bcc5af622"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r011-n01",
+              "sha": "2e913289578987e22be7984625bcff5bcc5af622",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r011-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:52.231463-05:00",
+              "started_at": "2026-12-16T05:50:52.23166-05:00",
+              "completed_at": "2026-12-16T05:50:55.190491-05:00",
+              "real_seconds": 2.9588249170000003,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0011"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r011-n01)"
+      },
+      {
+        "id": 12,
+        "base": "2e913289578987e22be7984625bcff5bcc5af622",
+        "pending": 21,
+        "planned_at": "2026-12-16T05:50:55.691267-05:00",
+        "decided_at": "2026-12-16T05:50:58.633492-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r012-n01",
+            "size": 1,
+            "target": "ffdf54878161b34ff3f8971d73bada7c0cf62577",
+            "commits": [
+              "ffdf54878161b34ff3f8971d73bada7c0cf62577"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r012-n01",
+              "sha": "ffdf54878161b34ff3f8971d73bada7c0cf62577",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r012-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:55.6979-05:00",
+              "started_at": "2026-12-16T05:50:55.69801-05:00",
+              "completed_at": "2026-12-16T05:50:58.633204-05:00",
+              "real_seconds": 2.935189375,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0012"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r012-n01)"
+      },
+      {
+        "id": 13,
+        "base": "ffdf54878161b34ff3f8971d73bada7c0cf62577",
+        "pending": 20,
+        "planned_at": "2026-12-16T05:50:59.134965-05:00",
+        "decided_at": "2026-12-16T05:51:02.123061-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r013-n01",
+            "size": 1,
+            "target": "a2e37b5117249a24cc622cfbcdf22ff0706b5058",
+            "commits": [
+              "a2e37b5117249a24cc622cfbcdf22ff0706b5058"
+            ],
+            "status": "failed",
+            "result": {
+              "run_id": "local-serial-r013-n01",
+              "sha": "a2e37b5117249a24cc622cfbcdf22ff0706b5058",
+              "status": "failed",
+              "url": "$WORK/runs/local-serial-r013-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:59.143668-05:00",
+              "started_at": "2026-12-16T05:50:59.143782-05:00",
+              "completed_at": "2026-12-16T05:51:02.122789-05:00",
+              "real_seconds": 2.979001292,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0013"
+              ],
+              "failed_tests": [
+                "TestChangeVerification",
+                "TestChangeVerification/c0013"
+              ]
+            }
+          }
+        ],
+        "verified": 0,
+        "fallback": false,
+        "reason": "every shard failed (1 commit), so no commit is verified and all are requeued"
+      },
+      {
+        "id": 14,
+        "base": "ffdf54878161b34ff3f8971d73bada7c0cf62577",
+        "pending": 20,
+        "planned_at": "2026-12-16T05:51:02.623971-05:00",
+        "decided_at": "2026-12-16T05:51:05.561833-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r014-n01",
+            "size": 1,
+            "target": "a2e37b5117249a24cc622cfbcdf22ff0706b5058",
+            "commits": [
+              "a2e37b5117249a24cc622cfbcdf22ff0706b5058"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r014-n01",
+              "sha": "a2e37b5117249a24cc622cfbcdf22ff0706b5058",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r014-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:51:02.632517-05:00",
+              "started_at": "2026-12-16T05:51:02.632654-05:00",
+              "completed_at": "2026-12-16T05:51:05.561555-05:00",
+              "real_seconds": 2.928895625,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0013"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r014-n01)"
+      },
+      {
+        "id": 15,
+        "base": "a2e37b5117249a24cc622cfbcdf22ff0706b5058",
+        "pending": 19,
+        "planned_at": "2026-12-16T05:51:06.064012-05:00",
+        "decided_at": "2026-12-16T05:51:09.016621-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r015-n01",
+            "size": 1,
+            "target": "3ba029d8a82bc9576407037c056ba2a1d47a75c9",
+            "commits": [
+              "3ba029d8a82bc9576407037c056ba2a1d47a75c9"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r015-n01",
+              "sha": "3ba029d8a82bc9576407037c056ba2a1d47a75c9",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r015-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:51:06.072967-05:00",
+              "started_at": "2026-12-16T05:51:06.073097-05:00",
+              "completed_at": "2026-12-16T05:51:09.016347-05:00",
+              "real_seconds": 2.943245,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0014"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r015-n01)"
+      },
+      {
+        "id": 16,
+        "base": "3ba029d8a82bc9576407037c056ba2a1d47a75c9",
+        "pending": 18,
+        "planned_at": "2026-12-16T05:51:09.518788-05:00",
+        "decided_at": "2026-12-16T05:51:12.478393-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r016-n01",
+            "size": 1,
+            "target": "ce8f308977f25e78b80d7a336d2a628f1ad2d4d5",
+            "commits": [
+              "ce8f308977f25e78b80d7a336d2a628f1ad2d4d5"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r016-n01",
+              "sha": "ce8f308977f25e78b80d7a336d2a628f1ad2d4d5",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r016-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:51:09.527734-05:00",
+              "started_at": "2026-12-16T05:51:09.528014-05:00",
+              "completed_at": "2026-12-16T05:51:12.478094-05:00",
+              "real_seconds": 2.9500744169999997,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0015"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r016-n01)"
+      },
+      {
+        "id": 17,
+        "base": "ce8f308977f25e78b80d7a336d2a628f1ad2d4d5",
+        "pending": 17,
+        "planned_at": "2026-12-16T05:51:12.978828-05:00",
+        "decided_at": "2026-12-16T05:51:15.950233-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r017-n01",
+            "size": 1,
+            "target": "a765cedd7c9912b14ceaa51fc2741ff59a1b3589",
+            "commits": [
+              "a765cedd7c9912b14ceaa51fc2741ff59a1b3589"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r017-n01",
+              "sha": "a765cedd7c9912b14ceaa51fc2741ff59a1b3589",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r017-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:51:12.986915-05:00",
+              "started_at": "2026-12-16T05:51:12.987065-05:00",
+              "completed_at": "2026-12-16T05:51:15.949968-05:00",
+              "real_seconds": 2.962898542,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0016"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r017-n01)"
+      },
+      {
+        "id": 18,
+        "base": "a765cedd7c9912b14ceaa51fc2741ff59a1b3589",
+        "pending": 16,
+        "planned_at": "2026-12-16T05:51:16.452357-05:00",
+        "decided_at": "2026-12-16T05:51:19.389514-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r018-n01",
+            "size": 1,
+            "target": "0f5c7d37b180497504ea0a0cd4828f56d4634406",
+            "commits": [
+              "0f5c7d37b180497504ea0a0cd4828f56d4634406"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r018-n01",
+              "sha": "0f5c7d37b180497504ea0a0cd4828f56d4634406",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r018-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:51:16.459089-05:00",
+              "started_at": "2026-12-16T05:51:16.459232-05:00",
+              "completed_at": "2026-12-16T05:51:19.389229-05:00",
+              "real_seconds": 2.929991583,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0017"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r018-n01)"
+      },
+      {
+        "id": 19,
+        "base": "0f5c7d37b180497504ea0a0cd4828f56d4634406",
+        "pending": 15,
+        "planned_at": "2026-12-16T05:51:19.891644-05:00",
+        "decided_at": "2026-12-16T05:51:22.85849-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r019-n01",
+            "size": 1,
+            "target": "33fbca43c5765e01345734c67e14bc628755811d",
+            "commits": [
+              "33fbca43c5765e01345734c67e14bc628755811d"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r019-n01",
+              "sha": "33fbca43c5765e01345734c67e14bc628755811d",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r019-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:51:19.89979-05:00",
+              "started_at": "2026-12-16T05:51:19.899934-05:00",
+              "completed_at": "2026-12-16T05:51:22.858217-05:00",
+              "real_seconds": 2.95827775,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0018"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r019-n01)"
+      },
+      {
+        "id": 20,
+        "base": "33fbca43c5765e01345734c67e14bc628755811d",
+        "pending": 14,
+        "planned_at": "2026-12-16T05:51:23.359914-05:00",
+        "decided_at": "2026-12-16T05:51:26.319565-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r020-n01",
+            "size": 1,
+            "target": "fea451fc78bb7bf67bb299350c5f443363f7c43b",
+            "commits": [
+              "fea451fc78bb7bf67bb299350c5f443363f7c43b"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r020-n01",
+              "sha": "fea451fc78bb7bf67bb299350c5f443363f7c43b",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r020-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:51:23.369601-05:00",
+              "started_at": "2026-12-16T05:51:23.369903-05:00",
+              "completed_at": "2026-12-16T05:51:26.319259-05:00",
+              "real_seconds": 2.949350834,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0019"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r020-n01)"
+      },
+      {
+        "id": 21,
+        "base": "fea451fc78bb7bf67bb299350c5f443363f7c43b",
+        "pending": 13,
+        "planned_at": "2026-12-16T05:51:26.821732-05:00",
+        "decided_at": "2026-12-16T05:51:29.771076-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r021-n01",
+            "size": 1,
+            "target": "ba794832302ebc78aefde0b3ae424ab595e29670",
+            "commits": [
+              "ba794832302ebc78aefde0b3ae424ab595e29670"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r021-n01",
+              "sha": "ba794832302ebc78aefde0b3ae424ab595e29670",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r021-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:51:26.828211-05:00",
+              "started_at": "2026-12-16T05:51:26.828283-05:00",
+              "completed_at": "2026-12-16T05:51:29.770761-05:00",
+              "real_seconds": 2.942473333,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0020"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r021-n01)"
+      },
+      {
+        "id": 22,
+        "base": "ba794832302ebc78aefde0b3ae424ab595e29670",
+        "pending": 12,
+        "planned_at": "2026-12-16T05:51:30.271876-05:00",
+        "decided_at": "2026-12-16T05:51:33.217537-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r022-n01",
+            "size": 1,
+            "target": "34bf72de193c0ce7b31d466ee2f0241ff1f45f64",
+            "commits": [
+              "34bf72de193c0ce7b31d466ee2f0241ff1f45f64"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r022-n01",
+              "sha": "34bf72de193c0ce7b31d466ee2f0241ff1f45f64",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r022-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:51:30.281063-05:00",
+              "started_at": "2026-12-16T05:51:30.281231-05:00",
+              "completed_at": "2026-12-16T05:51:33.217241-05:00",
+              "real_seconds": 2.936004917,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0021"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r022-n01)"
+      },
+      {
+        "id": 23,
+        "base": "34bf72de193c0ce7b31d466ee2f0241ff1f45f64",
+        "pending": 11,
+        "planned_at": "2026-12-16T05:51:33.719615-05:00",
+        "decided_at": "2026-12-16T05:51:36.627331-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r023-n01",
+            "size": 1,
+            "target": "407000855dbbfc1b97a5de4b9376775e5c985f7e",
+            "commits": [
+              "407000855dbbfc1b97a5de4b9376775e5c985f7e"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r023-n01",
+              "sha": "407000855dbbfc1b97a5de4b9376775e5c985f7e",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r023-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:51:33.724968-05:00",
+              "started_at": "2026-12-16T05:51:33.725066-05:00",
+              "completed_at": "2026-12-16T05:51:36.627049-05:00",
+              "real_seconds": 2.901978125,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0022"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r023-n01)"
+      },
+      {
+        "id": 24,
+        "base": "407000855dbbfc1b97a5de4b9376775e5c985f7e",
+        "pending": 10,
+        "planned_at": "2026-12-16T05:51:37.12795-05:00",
+        "decided_at": "2026-12-16T05:51:40.046026-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r024-n01",
+            "size": 1,
+            "target": "7e816b8e41fe0523a4f136517b331ca4d0e792e0",
+            "commits": [
+              "7e816b8e41fe0523a4f136517b331ca4d0e792e0"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r024-n01",
+              "sha": "7e816b8e41fe0523a4f136517b331ca4d0e792e0",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r024-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:51:37.135301-05:00",
+              "started_at": "2026-12-16T05:51:37.135394-05:00",
+              "completed_at": "2026-12-16T05:51:40.045816-05:00",
+              "real_seconds": 2.910417709,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0023"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r024-n01)"
+      },
+      {
+        "id": 25,
+        "base": "7e816b8e41fe0523a4f136517b331ca4d0e792e0",
+        "pending": 9,
+        "planned_at": "2026-12-16T05:51:40.547353-05:00",
+        "decided_at": "2026-12-16T05:51:43.452593-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r025-n01",
+            "size": 1,
+            "target": "5c7fcd601cc8a449b06c18d6907326544a6826b7",
+            "commits": [
+              "5c7fcd601cc8a449b06c18d6907326544a6826b7"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r025-n01",
+              "sha": "5c7fcd601cc8a449b06c18d6907326544a6826b7",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r025-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:51:40.552799-05:00",
+              "started_at": "2026-12-16T05:51:40.552849-05:00",
+              "completed_at": "2026-12-16T05:51:43.452357-05:00",
+              "real_seconds": 2.899502875,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0024"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r025-n01)"
+      },
+      {
+        "id": 26,
+        "base": "5c7fcd601cc8a449b06c18d6907326544a6826b7",
+        "pending": 8,
+        "planned_at": "2026-12-16T05:51:43.952774-05:00",
+        "decided_at": "2026-12-16T05:51:46.908342-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r026-n01",
+            "size": 1,
+            "target": "12325ed3e3216ce6ace8c8794ac231487a6b089c",
+            "commits": [
+              "12325ed3e3216ce6ace8c8794ac231487a6b089c"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r026-n01",
+              "sha": "12325ed3e3216ce6ace8c8794ac231487a6b089c",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r026-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:51:43.961255-05:00",
+              "started_at": "2026-12-16T05:51:43.961385-05:00",
+              "completed_at": "2026-12-16T05:51:46.908021-05:00",
+              "real_seconds": 2.946630792,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0025"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r026-n01)"
+      },
+      {
+        "id": 27,
+        "base": "12325ed3e3216ce6ace8c8794ac231487a6b089c",
+        "pending": 7,
+        "planned_at": "2026-12-16T05:51:47.409236-05:00",
+        "decided_at": "2026-12-16T05:51:50.360465-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r027-n01",
+            "size": 1,
+            "target": "8f0c6728ffd81e807519b5efd5382531d378b51e",
+            "commits": [
+              "8f0c6728ffd81e807519b5efd5382531d378b51e"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r027-n01",
+              "sha": "8f0c6728ffd81e807519b5efd5382531d378b51e",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r027-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:51:47.417912-05:00",
+              "started_at": "2026-12-16T05:51:47.418101-05:00",
+              "completed_at": "2026-12-16T05:51:50.360099-05:00",
+              "real_seconds": 2.941992167,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0026"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r027-n01)"
+      },
+      {
+        "id": 28,
+        "base": "8f0c6728ffd81e807519b5efd5382531d378b51e",
+        "pending": 6,
+        "planned_at": "2026-12-16T05:51:50.86256-05:00",
+        "decided_at": "2026-12-16T05:51:53.775505-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r028-n01",
+            "size": 1,
+            "target": "1bb7cd68e2e43ed8047d3f73ebb2421324593c56",
+            "commits": [
+              "1bb7cd68e2e43ed8047d3f73ebb2421324593c56"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r028-n01",
+              "sha": "1bb7cd68e2e43ed8047d3f73ebb2421324593c56",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r028-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:51:50.868237-05:00",
+              "started_at": "2026-12-16T05:51:50.868297-05:00",
+              "completed_at": "2026-12-16T05:51:53.77522-05:00",
+              "real_seconds": 2.906917708,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0027"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r028-n01)"
+      },
+      {
+        "id": 29,
+        "base": "1bb7cd68e2e43ed8047d3f73ebb2421324593c56",
+        "pending": 5,
+        "planned_at": "2026-12-16T05:51:54.27641-05:00",
+        "decided_at": "2026-12-16T05:51:57.23333-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r029-n01",
+            "size": 1,
+            "target": "8d3e9f4ac6541e632da12faa121e0dae0cd0b87c",
+            "commits": [
+              "8d3e9f4ac6541e632da12faa121e0dae0cd0b87c"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r029-n01",
+              "sha": "8d3e9f4ac6541e632da12faa121e0dae0cd0b87c",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r029-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:51:54.286244-05:00",
+              "started_at": "2026-12-16T05:51:54.286484-05:00",
+              "completed_at": "2026-12-16T05:51:57.233069-05:00",
+              "real_seconds": 2.9465795420000003,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0028"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r029-n01)"
+      },
+      {
+        "id": 30,
+        "base": "8d3e9f4ac6541e632da12faa121e0dae0cd0b87c",
+        "pending": 4,
+        "planned_at": "2026-12-16T05:51:57.735472-05:00",
+        "decided_at": "2026-12-16T05:52:00.66766-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r030-n01",
+            "size": 1,
+            "target": "1b4381f0bbb7cc81527b5030cb10b799015de1e0",
+            "commits": [
+              "1b4381f0bbb7cc81527b5030cb10b799015de1e0"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r030-n01",
+              "sha": "1b4381f0bbb7cc81527b5030cb10b799015de1e0",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r030-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:51:57.743511-05:00",
+              "started_at": "2026-12-16T05:51:57.743657-05:00",
+              "completed_at": "2026-12-16T05:52:00.667414-05:00",
+              "real_seconds": 2.923752125,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0029"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r030-n01)"
+      },
+      {
+        "id": 31,
+        "base": "1b4381f0bbb7cc81527b5030cb10b799015de1e0",
+        "pending": 3,
+        "planned_at": "2026-12-16T05:52:01.169795-05:00",
+        "decided_at": "2026-12-16T05:52:04.09927-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r031-n01",
+            "size": 1,
+            "target": "0eaab9921db286f0c72a0a203d79b6ad73d2ae86",
+            "commits": [
+              "0eaab9921db286f0c72a0a203d79b6ad73d2ae86"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r031-n01",
+              "sha": "0eaab9921db286f0c72a0a203d79b6ad73d2ae86",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r031-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:52:01.176598-05:00",
+              "started_at": "2026-12-16T05:52:01.176718-05:00",
+              "completed_at": "2026-12-16T05:52:04.098983-05:00",
+              "real_seconds": 2.922259875,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0030"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r031-n01)"
+      },
+      {
+        "id": 32,
+        "base": "0eaab9921db286f0c72a0a203d79b6ad73d2ae86",
+        "pending": 2,
+        "planned_at": "2026-12-16T05:52:04.601144-05:00",
+        "decided_at": "2026-12-16T05:52:07.533938-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r032-n01",
+            "size": 1,
+            "target": "afa02d1aad14c9d91ef2e8dcab62bd902032988d",
+            "commits": [
+              "afa02d1aad14c9d91ef2e8dcab62bd902032988d"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r032-n01",
+              "sha": "afa02d1aad14c9d91ef2e8dcab62bd902032988d",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r032-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:52:04.608645-05:00",
+              "started_at": "2026-12-16T05:52:04.608825-05:00",
+              "completed_at": "2026-12-16T05:52:07.533715-05:00",
+              "real_seconds": 2.924884417,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0031"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r032-n01)"
+      },
+      {
+        "id": 33,
+        "base": "afa02d1aad14c9d91ef2e8dcab62bd902032988d",
+        "pending": 1,
+        "planned_at": "2026-12-16T05:52:08.035986-05:00",
+        "decided_at": "2026-12-16T05:52:10.955184-05:00",
+        "shards": [
+          {
+            "run_id": "local-serial-r033-n01",
+            "size": 1,
+            "target": "99511f9a088b0c42e154ce433ac14280d6b812bf",
+            "commits": [
+              "99511f9a088b0c42e154ce433ac14280d6b812bf"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-serial-r033-n01",
+              "sha": "99511f9a088b0c42e154ce433ac14280d6b812bf",
+              "status": "passed",
+              "url": "$WORK/runs/local-serial-r033-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:52:08.042473-05:00",
+              "started_at": "2026-12-16T05:52:08.042527-05:00",
+              "completed_at": "2026-12-16T05:52:10.954877-05:00",
+              "real_seconds": 2.912345,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0032"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-serial-r033-n01)"
+      }
+    ],
+    "decisions": [
+      {
+        "at": "2026-12-16T05:50:19.964083-05:00",
+        "kind": "baseline",
+        "reason": "first push seen: 7efb008 is the starting verified-green point",
+        "commits": [
+          "7efb008f0cf597953c87c62b9025cce04c6d4f58"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:19.964101-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 1 pending",
+        "commits": [
+          "f6ef58e3264f254887b114b04e884f254292a881"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:20.315341-05:00",
+        "round": 1,
+        "kind": "plan",
+        "reason": "1 pending on top of 7efb008, serial strategy: run shards of 1 (f6ef58e..f6ef58e) commits"
+      },
+      {
+        "at": "2026-12-16T05:50:20.559542-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 2 pending",
+        "commits": [
+          "64e42dc533592d987b384f37da086c9ffbd5449b"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:21.159549-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 3 pending",
+        "commits": [
+          "4a1f2dfb970643027d99d72931e166e25506d653"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:21.763665-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 4 pending",
+        "commits": [
+          "b12404cf7e5a3310a36e51b094d224430ef15e87"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:22.351313-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 5 pending",
+        "commits": [
+          "589f24b126863308c7cd6f6459e71eead9bf2539"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:22.939676-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 6 pending",
+        "commits": [
+          "82d63dfe7dd7e234da9d2d33154b59fa36e1ebd3"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:23.243653-05:00",
+        "round": 1,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r001-n01); verified-green moves to f6ef58e",
+        "commits": [
+          "f6ef58e3264f254887b114b04e884f254292a881"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:23.243662-05:00",
+        "round": 1,
+        "kind": "requeue",
+        "reason": "5 commit(s) after f6ef58e stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:50:23.445837-05:00",
+        "round": 2,
+        "kind": "plan",
+        "reason": "5 pending on top of f6ef58e, serial strategy: run shards of 1 (64e42dc..64e42dc) commits"
+      },
+      {
+        "at": "2026-12-16T05:50:23.532041-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 6 pending",
+        "commits": [
+          "4f178bda1fcdf8d51de69a7cc0fe80672dac09ac"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:24.118268-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 7 pending",
+        "commits": [
+          "0338139a1b614d6e300be980c8cee7c986e4aa27"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:24.72743-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 8 pending",
+        "commits": [
+          "40e0e6466629c8635da07f618ebc45aebbba61d0"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:25.34351-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 9 pending",
+        "commits": [
+          "ac74d6bd220eb8fc9b64de0de3839d1d5789894c"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:25.944632-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 10 pending",
+        "commits": [
+          "2e913289578987e22be7984625bcff5bcc5af622"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:26.366933-05:00",
+        "round": 2,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r002-n01); verified-green moves to 64e42dc",
+        "commits": [
+          "64e42dc533592d987b384f37da086c9ffbd5449b"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:26.366945-05:00",
+        "round": 2,
+        "kind": "requeue",
+        "reason": "9 commit(s) after 64e42dc stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:50:26.459458-05:00",
+        "round": 3,
+        "kind": "plan",
+        "reason": "9 pending on top of 64e42dc, serial strategy: run shards of 1 (4a1f2df..4a1f2df) commits"
+      },
+      {
+        "at": "2026-12-16T05:50:26.547506-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 10 pending",
+        "commits": [
+          "ffdf54878161b34ff3f8971d73bada7c0cf62577"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:27.139336-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 11 pending",
+        "commits": [
+          "a2e37b5117249a24cc622cfbcdf22ff0706b5058"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:27.73386-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 12 pending",
+        "commits": [
+          "3ba029d8a82bc9576407037c056ba2a1d47a75c9"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:28.338522-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 13 pending",
+        "commits": [
+          "ce8f308977f25e78b80d7a336d2a628f1ad2d4d5"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:28.941409-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 14 pending",
+        "commits": [
+          "a765cedd7c9912b14ceaa51fc2741ff59a1b3589"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:29.378326-05:00",
+        "round": 3,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r003-n01); verified-green moves to 4a1f2df",
+        "commits": [
+          "4a1f2dfb970643027d99d72931e166e25506d653"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:29.378333-05:00",
+        "round": 3,
+        "kind": "requeue",
+        "reason": "13 commit(s) after 4a1f2df stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:50:29.476741-05:00",
+        "round": 4,
+        "kind": "plan",
+        "reason": "13 pending on top of 4a1f2df, serial strategy: run shards of 1 (b12404c..b12404c) commits"
+      },
+      {
+        "at": "2026-12-16T05:50:29.538324-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 14 pending",
+        "commits": [
+          "0f5c7d37b180497504ea0a0cd4828f56d4634406"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:30.148837-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 15 pending",
+        "commits": [
+          "33fbca43c5765e01345734c67e14bc628755811d"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:30.770587-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 16 pending",
+        "commits": [
+          "fea451fc78bb7bf67bb299350c5f443363f7c43b"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:31.392905-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 17 pending",
+        "commits": [
+          "ba794832302ebc78aefde0b3ae424ab595e29670"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:31.99168-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 18 pending",
+        "commits": [
+          "34bf72de193c0ce7b31d466ee2f0241ff1f45f64"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:32.393318-05:00",
+        "round": 4,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r004-n01); verified-green moves to b12404c",
+        "commits": [
+          "b12404cf7e5a3310a36e51b094d224430ef15e87"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:32.393324-05:00",
+        "round": 4,
+        "kind": "requeue",
+        "reason": "17 commit(s) after b12404c stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:50:32.499201-05:00",
+        "round": 5,
+        "kind": "plan",
+        "reason": "17 pending on top of b12404c, serial strategy: run shards of 1 (589f24b..589f24b) commits"
+      },
+      {
+        "at": "2026-12-16T05:50:32.588994-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 18 pending",
+        "commits": [
+          "407000855dbbfc1b97a5de4b9376775e5c985f7e"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:33.189892-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 19 pending",
+        "commits": [
+          "7e816b8e41fe0523a4f136517b331ca4d0e792e0"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:33.796246-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 20 pending",
+        "commits": [
+          "5c7fcd601cc8a449b06c18d6907326544a6826b7"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:34.395473-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 21 pending",
+        "commits": [
+          "12325ed3e3216ce6ace8c8794ac231487a6b089c"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:34.985527-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 22 pending",
+        "commits": [
+          "8f0c6728ffd81e807519b5efd5382531d378b51e"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:35.422951-05:00",
+        "round": 5,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r005-n01); verified-green moves to 589f24b",
+        "commits": [
+          "589f24b126863308c7cd6f6459e71eead9bf2539"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:35.422962-05:00",
+        "round": 5,
+        "kind": "requeue",
+        "reason": "21 commit(s) after 589f24b stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:50:35.515638-05:00",
+        "round": 6,
+        "kind": "plan",
+        "reason": "21 pending on top of 589f24b, serial strategy: run shards of 1 (82d63df..82d63df) commits"
+      },
+      {
+        "at": "2026-12-16T05:50:35.575368-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 22 pending",
+        "commits": [
+          "1bb7cd68e2e43ed8047d3f73ebb2421324593c56"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:36.171292-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 23 pending",
+        "commits": [
+          "8d3e9f4ac6541e632da12faa121e0dae0cd0b87c"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:36.774944-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 24 pending",
+        "commits": [
+          "1b4381f0bbb7cc81527b5030cb10b799015de1e0"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:37.380107-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 25 pending",
+        "commits": [
+          "0eaab9921db286f0c72a0a203d79b6ad73d2ae86"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:37.989429-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 26 pending",
+        "commits": [
+          "afa02d1aad14c9d91ef2e8dcab62bd902032988d"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:38.423443-05:00",
+        "round": 6,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r006-n01); verified-green moves to 82d63df",
+        "commits": [
+          "82d63dfe7dd7e234da9d2d33154b59fa36e1ebd3"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:38.423453-05:00",
+        "round": 6,
+        "kind": "requeue",
+        "reason": "25 commit(s) after 82d63df stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:50:38.531286-05:00",
+        "round": 7,
+        "kind": "plan",
+        "reason": "25 pending on top of 82d63df, serial strategy: run shards of 1 (4f178bd..4f178bd) commits"
+      },
+      {
+        "at": "2026-12-16T05:50:38.586551-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-serial queued 1 commit(s); 26 pending",
+        "commits": [
+          "99511f9a088b0c42e154ce433ac14280d6b812bf"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:41.429675-05:00",
+        "round": 7,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r007-n01); verified-green moves to 4f178bd",
+        "commits": [
+          "4f178bda1fcdf8d51de69a7cc0fe80672dac09ac"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:41.429682-05:00",
+        "round": 7,
+        "kind": "requeue",
+        "reason": "25 commit(s) after 4f178bd stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:50:41.931749-05:00",
+        "round": 8,
+        "kind": "plan",
+        "reason": "25 pending on top of 4f178bd, serial strategy: run shards of 1 (0338139..0338139) commits"
+      },
+      {
+        "at": "2026-12-16T05:50:44.815799-05:00",
+        "round": 8,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r008-n01); verified-green moves to 0338139",
+        "commits": [
+          "0338139a1b614d6e300be980c8cee7c986e4aa27"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:44.815805-05:00",
+        "round": 8,
+        "kind": "requeue",
+        "reason": "24 commit(s) after 0338139 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:50:45.317943-05:00",
+        "round": 9,
+        "kind": "plan",
+        "reason": "24 pending on top of 0338139, serial strategy: run shards of 1 (40e0e64..40e0e64) commits"
+      },
+      {
+        "at": "2026-12-16T05:50:48.260446-05:00",
+        "round": 9,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r009-n01); verified-green moves to 40e0e64",
+        "commits": [
+          "40e0e6466629c8635da07f618ebc45aebbba61d0"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:48.260457-05:00",
+        "round": 9,
+        "kind": "requeue",
+        "reason": "23 commit(s) after 40e0e64 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:50:48.761367-05:00",
+        "round": 10,
+        "kind": "plan",
+        "reason": "23 pending on top of 40e0e64, serial strategy: run shards of 1 (ac74d6b..ac74d6b) commits"
+      },
+      {
+        "at": "2026-12-16T05:50:51.720894-05:00",
+        "round": 10,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r010-n01); verified-green moves to ac74d6b",
+        "commits": [
+          "ac74d6bd220eb8fc9b64de0de3839d1d5789894c"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:51.720904-05:00",
+        "round": 10,
+        "kind": "requeue",
+        "reason": "22 commit(s) after ac74d6b stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:50:52.223044-05:00",
+        "round": 11,
+        "kind": "plan",
+        "reason": "22 pending on top of ac74d6b, serial strategy: run shards of 1 (2e91328..2e91328) commits"
+      },
+      {
+        "at": "2026-12-16T05:50:55.190732-05:00",
+        "round": 11,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r011-n01); verified-green moves to 2e91328",
+        "commits": [
+          "2e913289578987e22be7984625bcff5bcc5af622"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:55.190742-05:00",
+        "round": 11,
+        "kind": "requeue",
+        "reason": "21 commit(s) after 2e91328 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:50:55.691283-05:00",
+        "round": 12,
+        "kind": "plan",
+        "reason": "21 pending on top of 2e91328, serial strategy: run shards of 1 (ffdf548..ffdf548) commits"
+      },
+      {
+        "at": "2026-12-16T05:50:58.633492-05:00",
+        "round": 12,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r012-n01); verified-green moves to ffdf548",
+        "commits": [
+          "ffdf54878161b34ff3f8971d73bada7c0cf62577"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:58.633502-05:00",
+        "round": 12,
+        "kind": "requeue",
+        "reason": "20 commit(s) after ffdf548 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:50:59.134997-05:00",
+        "round": 13,
+        "kind": "plan",
+        "reason": "20 pending on top of ffdf548, serial strategy: run shards of 1 (a2e37b5..a2e37b5) commits"
+      },
+      {
+        "at": "2026-12-16T05:51:02.123062-05:00",
+        "round": 13,
+        "kind": "requeue",
+        "reason": "every shard failed (1 commit), so no commit is verified and all are requeued (1 round(s) in a row)"
+      },
+      {
+        "at": "2026-12-16T05:51:02.623995-05:00",
+        "round": 14,
+        "kind": "plan",
+        "reason": "20 pending on top of ffdf548, serial strategy: run shards of 1 (a2e37b5..a2e37b5) commits"
+      },
+      {
+        "at": "2026-12-16T05:51:05.561834-05:00",
+        "round": 14,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r014-n01); verified-green moves to a2e37b5",
+        "commits": [
+          "a2e37b5117249a24cc622cfbcdf22ff0706b5058"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:51:05.561847-05:00",
+        "round": 14,
+        "kind": "requeue",
+        "reason": "19 commit(s) after a2e37b5 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:51:06.064033-05:00",
+        "round": 15,
+        "kind": "plan",
+        "reason": "19 pending on top of a2e37b5, serial strategy: run shards of 1 (3ba029d..3ba029d) commits"
+      },
+      {
+        "at": "2026-12-16T05:51:09.016622-05:00",
+        "round": 15,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r015-n01); verified-green moves to 3ba029d",
+        "commits": [
+          "3ba029d8a82bc9576407037c056ba2a1d47a75c9"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:51:09.016635-05:00",
+        "round": 15,
+        "kind": "requeue",
+        "reason": "18 commit(s) after 3ba029d stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:51:09.51881-05:00",
+        "round": 16,
+        "kind": "plan",
+        "reason": "18 pending on top of 3ba029d, serial strategy: run shards of 1 (ce8f308..ce8f308) commits"
+      },
+      {
+        "at": "2026-12-16T05:51:12.478394-05:00",
+        "round": 16,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r016-n01); verified-green moves to ce8f308",
+        "commits": [
+          "ce8f308977f25e78b80d7a336d2a628f1ad2d4d5"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:51:12.478406-05:00",
+        "round": 16,
+        "kind": "requeue",
+        "reason": "17 commit(s) after ce8f308 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:51:12.978855-05:00",
+        "round": 17,
+        "kind": "plan",
+        "reason": "17 pending on top of ce8f308, serial strategy: run shards of 1 (a765ced..a765ced) commits"
+      },
+      {
+        "at": "2026-12-16T05:51:15.950234-05:00",
+        "round": 17,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r017-n01); verified-green moves to a765ced",
+        "commits": [
+          "a765cedd7c9912b14ceaa51fc2741ff59a1b3589"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:51:15.950242-05:00",
+        "round": 17,
+        "kind": "requeue",
+        "reason": "16 commit(s) after a765ced stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:51:16.452369-05:00",
+        "round": 18,
+        "kind": "plan",
+        "reason": "16 pending on top of a765ced, serial strategy: run shards of 1 (0f5c7d3..0f5c7d3) commits"
+      },
+      {
+        "at": "2026-12-16T05:51:19.389514-05:00",
+        "round": 18,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r018-n01); verified-green moves to 0f5c7d3",
+        "commits": [
+          "0f5c7d37b180497504ea0a0cd4828f56d4634406"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:51:19.389522-05:00",
+        "round": 18,
+        "kind": "requeue",
+        "reason": "15 commit(s) after 0f5c7d3 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:51:19.891662-05:00",
+        "round": 19,
+        "kind": "plan",
+        "reason": "15 pending on top of 0f5c7d3, serial strategy: run shards of 1 (33fbca4..33fbca4) commits"
+      },
+      {
+        "at": "2026-12-16T05:51:22.858491-05:00",
+        "round": 19,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r019-n01); verified-green moves to 33fbca4",
+        "commits": [
+          "33fbca43c5765e01345734c67e14bc628755811d"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:51:22.8585-05:00",
+        "round": 19,
+        "kind": "requeue",
+        "reason": "14 commit(s) after 33fbca4 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:51:23.359929-05:00",
+        "round": 20,
+        "kind": "plan",
+        "reason": "14 pending on top of 33fbca4, serial strategy: run shards of 1 (fea451f..fea451f) commits"
+      },
+      {
+        "at": "2026-12-16T05:51:26.319567-05:00",
+        "round": 20,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r020-n01); verified-green moves to fea451f",
+        "commits": [
+          "fea451fc78bb7bf67bb299350c5f443363f7c43b"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:51:26.319579-05:00",
+        "round": 20,
+        "kind": "requeue",
+        "reason": "13 commit(s) after fea451f stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:51:26.821755-05:00",
+        "round": 21,
+        "kind": "plan",
+        "reason": "13 pending on top of fea451f, serial strategy: run shards of 1 (ba79483..ba79483) commits"
+      },
+      {
+        "at": "2026-12-16T05:51:29.771077-05:00",
+        "round": 21,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r021-n01); verified-green moves to ba79483",
+        "commits": [
+          "ba794832302ebc78aefde0b3ae424ab595e29670"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:51:29.771089-05:00",
+        "round": 21,
+        "kind": "requeue",
+        "reason": "12 commit(s) after ba79483 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:51:30.2719-05:00",
+        "round": 22,
+        "kind": "plan",
+        "reason": "12 pending on top of ba79483, serial strategy: run shards of 1 (34bf72d..34bf72d) commits"
+      },
+      {
+        "at": "2026-12-16T05:51:33.217538-05:00",
+        "round": 22,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r022-n01); verified-green moves to 34bf72d",
+        "commits": [
+          "34bf72de193c0ce7b31d466ee2f0241ff1f45f64"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:51:33.217548-05:00",
+        "round": 22,
+        "kind": "requeue",
+        "reason": "11 commit(s) after 34bf72d stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:51:33.719621-05:00",
+        "round": 23,
+        "kind": "plan",
+        "reason": "11 pending on top of 34bf72d, serial strategy: run shards of 1 (4070008..4070008) commits"
+      },
+      {
+        "at": "2026-12-16T05:51:36.627332-05:00",
+        "round": 23,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r023-n01); verified-green moves to 4070008",
+        "commits": [
+          "407000855dbbfc1b97a5de4b9376775e5c985f7e"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:51:36.62734-05:00",
+        "round": 23,
+        "kind": "requeue",
+        "reason": "10 commit(s) after 4070008 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:51:37.127969-05:00",
+        "round": 24,
+        "kind": "plan",
+        "reason": "10 pending on top of 4070008, serial strategy: run shards of 1 (7e816b8..7e816b8) commits"
+      },
+      {
+        "at": "2026-12-16T05:51:40.046027-05:00",
+        "round": 24,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r024-n01); verified-green moves to 7e816b8",
+        "commits": [
+          "7e816b8e41fe0523a4f136517b331ca4d0e792e0"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:51:40.046031-05:00",
+        "round": 24,
+        "kind": "requeue",
+        "reason": "9 commit(s) after 7e816b8 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:51:40.547377-05:00",
+        "round": 25,
+        "kind": "plan",
+        "reason": "9 pending on top of 7e816b8, serial strategy: run shards of 1 (5c7fcd6..5c7fcd6) commits"
+      },
+      {
+        "at": "2026-12-16T05:51:43.452594-05:00",
+        "round": 25,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r025-n01); verified-green moves to 5c7fcd6",
+        "commits": [
+          "5c7fcd601cc8a449b06c18d6907326544a6826b7"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:51:43.452602-05:00",
+        "round": 25,
+        "kind": "requeue",
+        "reason": "8 commit(s) after 5c7fcd6 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:51:43.952789-05:00",
+        "round": 26,
+        "kind": "plan",
+        "reason": "8 pending on top of 5c7fcd6, serial strategy: run shards of 1 (12325ed..12325ed) commits"
+      },
+      {
+        "at": "2026-12-16T05:51:46.908344-05:00",
+        "round": 26,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r026-n01); verified-green moves to 12325ed",
+        "commits": [
+          "12325ed3e3216ce6ace8c8794ac231487a6b089c"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:51:46.908354-05:00",
+        "round": 26,
+        "kind": "requeue",
+        "reason": "7 commit(s) after 12325ed stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:51:47.409279-05:00",
+        "round": 27,
+        "kind": "plan",
+        "reason": "7 pending on top of 12325ed, serial strategy: run shards of 1 (8f0c672..8f0c672) commits"
+      },
+      {
+        "at": "2026-12-16T05:51:50.360466-05:00",
+        "round": 27,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r027-n01); verified-green moves to 8f0c672",
+        "commits": [
+          "8f0c6728ffd81e807519b5efd5382531d378b51e"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:51:50.360492-05:00",
+        "round": 27,
+        "kind": "requeue",
+        "reason": "6 commit(s) after 8f0c672 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:51:50.862566-05:00",
+        "round": 28,
+        "kind": "plan",
+        "reason": "6 pending on top of 8f0c672, serial strategy: run shards of 1 (1bb7cd6..1bb7cd6) commits"
+      },
+      {
+        "at": "2026-12-16T05:51:53.775506-05:00",
+        "round": 28,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r028-n01); verified-green moves to 1bb7cd6",
+        "commits": [
+          "1bb7cd68e2e43ed8047d3f73ebb2421324593c56"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:51:53.775514-05:00",
+        "round": 28,
+        "kind": "requeue",
+        "reason": "5 commit(s) after 1bb7cd6 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:51:54.276504-05:00",
+        "round": 29,
+        "kind": "plan",
+        "reason": "5 pending on top of 1bb7cd6, serial strategy: run shards of 1 (8d3e9f4..8d3e9f4) commits"
+      },
+      {
+        "at": "2026-12-16T05:51:57.233331-05:00",
+        "round": 29,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r029-n01); verified-green moves to 8d3e9f4",
+        "commits": [
+          "8d3e9f4ac6541e632da12faa121e0dae0cd0b87c"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:51:57.233342-05:00",
+        "round": 29,
+        "kind": "requeue",
+        "reason": "4 commit(s) after 8d3e9f4 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:51:57.735501-05:00",
+        "round": 30,
+        "kind": "plan",
+        "reason": "4 pending on top of 8d3e9f4, serial strategy: run shards of 1 (1b4381f..1b4381f) commits"
+      },
+      {
+        "at": "2026-12-16T05:52:00.667661-05:00",
+        "round": 30,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r030-n01); verified-green moves to 1b4381f",
+        "commits": [
+          "1b4381f0bbb7cc81527b5030cb10b799015de1e0"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:52:00.667667-05:00",
+        "round": 30,
+        "kind": "requeue",
+        "reason": "3 commit(s) after 1b4381f stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:52:01.169814-05:00",
+        "round": 31,
+        "kind": "plan",
+        "reason": "3 pending on top of 1b4381f, serial strategy: run shards of 1 (0eaab99..0eaab99) commits"
+      },
+      {
+        "at": "2026-12-16T05:52:04.099271-05:00",
+        "round": 31,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r031-n01); verified-green moves to 0eaab99",
+        "commits": [
+          "0eaab9921db286f0c72a0a203d79b6ad73d2ae86"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:52:04.099278-05:00",
+        "round": 31,
+        "kind": "requeue",
+        "reason": "2 commit(s) after 0eaab99 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:52:04.601175-05:00",
+        "round": 32,
+        "kind": "plan",
+        "reason": "2 pending on top of 0eaab99, serial strategy: run shards of 1 (afa02d1..afa02d1) commits"
+      },
+      {
+        "at": "2026-12-16T05:52:07.533939-05:00",
+        "round": 32,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r032-n01); verified-green moves to afa02d1",
+        "commits": [
+          "afa02d1aad14c9d91ef2e8dcab62bd902032988d"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:52:07.533943-05:00",
+        "round": 32,
+        "kind": "requeue",
+        "reason": "1 commit(s) after afa02d1 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:52:08.035993-05:00",
+        "round": 33,
+        "kind": "plan",
+        "reason": "1 pending on top of afa02d1, serial strategy: run shards of 1 (99511f9..99511f9) commits"
+      },
+      {
+        "at": "2026-12-16T05:52:10.955184-05:00",
+        "round": 33,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-serial-r033-n01); verified-green moves to 99511f9",
+        "commits": [
+          "99511f9a088b0c42e154ce433ac14280d6b812bf"
+        ]
+      }
+    ],
+    "attempts": 0,
+    "stalled": false
+  },
+  "runs": {
+    "executor": "local",
+    "concurrency": 4,
+    "running": 0,
+    "peak_running": 1,
+    "runs": [
+      {
+        "request": {
+          "run_id": "local-serial-r001-n01",
+          "sha": "f6ef58e3264f254887b114b04e884f254292a881",
+          "base_sha": "7efb008f0cf597953c87c62b9025cce04c6d4f58",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:20.325068-05:00",
+        "result": {
+          "run_id": "local-serial-r001-n01",
+          "sha": "f6ef58e3264f254887b114b04e884f254292a881",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r001-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:20.325068-05:00",
+          "started_at": "2026-12-16T05:50:20.325163-05:00",
+          "completed_at": "2026-12-16T05:50:23.243102-05:00",
+          "real_seconds": 2.917934041,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0001"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r002-n01",
+          "sha": "64e42dc533592d987b384f37da086c9ffbd5449b",
+          "base_sha": "f6ef58e3264f254887b114b04e884f254292a881",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:23.451734-05:00",
+        "result": {
+          "run_id": "local-serial-r002-n01",
+          "sha": "64e42dc533592d987b384f37da086c9ffbd5449b",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r002-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:23.451734-05:00",
+          "started_at": "2026-12-16T05:50:23.451781-05:00",
+          "completed_at": "2026-12-16T05:50:26.366659-05:00",
+          "real_seconds": 2.914872583,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0002"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r003-n01",
+          "sha": "4a1f2dfb970643027d99d72931e166e25506d653",
+          "base_sha": "64e42dc533592d987b384f37da086c9ffbd5449b",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:26.465199-05:00",
+        "result": {
+          "run_id": "local-serial-r003-n01",
+          "sha": "4a1f2dfb970643027d99d72931e166e25506d653",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r003-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:26.465199-05:00",
+          "started_at": "2026-12-16T05:50:26.465238-05:00",
+          "completed_at": "2026-12-16T05:50:29.378051-05:00",
+          "real_seconds": 2.912807417,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0003"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r004-n01",
+          "sha": "b12404cf7e5a3310a36e51b094d224430ef15e87",
+          "base_sha": "4a1f2dfb970643027d99d72931e166e25506d653",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:29.48184-05:00",
+        "result": {
+          "run_id": "local-serial-r004-n01",
+          "sha": "b12404cf7e5a3310a36e51b094d224430ef15e87",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r004-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:29.48184-05:00",
+          "started_at": "2026-12-16T05:50:29.481984-05:00",
+          "completed_at": "2026-12-16T05:50:32.393029-05:00",
+          "real_seconds": 2.911039459,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0004"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r005-n01",
+          "sha": "589f24b126863308c7cd6f6459e71eead9bf2539",
+          "base_sha": "b12404cf7e5a3310a36e51b094d224430ef15e87",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:32.505301-05:00",
+        "result": {
+          "run_id": "local-serial-r005-n01",
+          "sha": "589f24b126863308c7cd6f6459e71eead9bf2539",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r005-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:32.505301-05:00",
+          "started_at": "2026-12-16T05:50:32.505349-05:00",
+          "completed_at": "2026-12-16T05:50:35.422695-05:00",
+          "real_seconds": 2.917339834,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0005"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r006-n01",
+          "sha": "82d63dfe7dd7e234da9d2d33154b59fa36e1ebd3",
+          "base_sha": "589f24b126863308c7cd6f6459e71eead9bf2539",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:35.521678-05:00",
+        "result": {
+          "run_id": "local-serial-r006-n01",
+          "sha": "82d63dfe7dd7e234da9d2d33154b59fa36e1ebd3",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r006-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:35.521678-05:00",
+          "started_at": "2026-12-16T05:50:35.521714-05:00",
+          "completed_at": "2026-12-16T05:50:38.423141-05:00",
+          "real_seconds": 2.9014216250000002,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0006"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r007-n01",
+          "sha": "4f178bda1fcdf8d51de69a7cc0fe80672dac09ac",
+          "base_sha": "82d63dfe7dd7e234da9d2d33154b59fa36e1ebd3",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:38.536818-05:00",
+        "result": {
+          "run_id": "local-serial-r007-n01",
+          "sha": "4f178bda1fcdf8d51de69a7cc0fe80672dac09ac",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r007-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:38.536818-05:00",
+          "started_at": "2026-12-16T05:50:38.53686-05:00",
+          "completed_at": "2026-12-16T05:50:41.429441-05:00",
+          "real_seconds": 2.892575833,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0007"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r008-n01",
+          "sha": "0338139a1b614d6e300be980c8cee7c986e4aa27",
+          "base_sha": "4f178bda1fcdf8d51de69a7cc0fe80672dac09ac",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:41.93774-05:00",
+        "result": {
+          "run_id": "local-serial-r008-n01",
+          "sha": "0338139a1b614d6e300be980c8cee7c986e4aa27",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r008-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:41.93774-05:00",
+          "started_at": "2026-12-16T05:50:41.937792-05:00",
+          "completed_at": "2026-12-16T05:50:44.815571-05:00",
+          "real_seconds": 2.8777745,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0008"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r009-n01",
+          "sha": "40e0e6466629c8635da07f618ebc45aebbba61d0",
+          "base_sha": "0338139a1b614d6e300be980c8cee7c986e4aa27",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:45.325942-05:00",
+        "result": {
+          "run_id": "local-serial-r009-n01",
+          "sha": "40e0e6466629c8635da07f618ebc45aebbba61d0",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r009-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:45.325942-05:00",
+          "started_at": "2026-12-16T05:50:45.326177-05:00",
+          "completed_at": "2026-12-16T05:50:48.260158-05:00",
+          "real_seconds": 2.933975875,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0009"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r010-n01",
+          "sha": "ac74d6bd220eb8fc9b64de0de3839d1d5789894c",
+          "base_sha": "40e0e6466629c8635da07f618ebc45aebbba61d0",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:48.76978-05:00",
+        "result": {
+          "run_id": "local-serial-r010-n01",
+          "sha": "ac74d6bd220eb8fc9b64de0de3839d1d5789894c",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r010-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:48.76978-05:00",
+          "started_at": "2026-12-16T05:50:48.769999-05:00",
+          "completed_at": "2026-12-16T05:50:51.720596-05:00",
+          "real_seconds": 2.9505920420000002,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0010"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r011-n01",
+          "sha": "2e913289578987e22be7984625bcff5bcc5af622",
+          "base_sha": "ac74d6bd220eb8fc9b64de0de3839d1d5789894c",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:52.231463-05:00",
+        "result": {
+          "run_id": "local-serial-r011-n01",
+          "sha": "2e913289578987e22be7984625bcff5bcc5af622",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r011-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:52.231463-05:00",
+          "started_at": "2026-12-16T05:50:52.23166-05:00",
+          "completed_at": "2026-12-16T05:50:55.190491-05:00",
+          "real_seconds": 2.9588249170000003,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0011"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r012-n01",
+          "sha": "ffdf54878161b34ff3f8971d73bada7c0cf62577",
+          "base_sha": "2e913289578987e22be7984625bcff5bcc5af622",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:55.6979-05:00",
+        "result": {
+          "run_id": "local-serial-r012-n01",
+          "sha": "ffdf54878161b34ff3f8971d73bada7c0cf62577",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r012-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:55.6979-05:00",
+          "started_at": "2026-12-16T05:50:55.69801-05:00",
+          "completed_at": "2026-12-16T05:50:58.633204-05:00",
+          "real_seconds": 2.935189375,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0012"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r013-n01",
+          "sha": "a2e37b5117249a24cc622cfbcdf22ff0706b5058",
+          "base_sha": "ffdf54878161b34ff3f8971d73bada7c0cf62577",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "failed",
+        "queued_at": "2026-12-16T05:50:59.143668-05:00",
+        "result": {
+          "run_id": "local-serial-r013-n01",
+          "sha": "a2e37b5117249a24cc622cfbcdf22ff0706b5058",
+          "status": "failed",
+          "url": "$WORK/runs/local-serial-r013-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:59.143668-05:00",
+          "started_at": "2026-12-16T05:50:59.143782-05:00",
+          "completed_at": "2026-12-16T05:51:02.122789-05:00",
+          "real_seconds": 2.979001292,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0013"
+          ],
+          "failed_tests": [
+            "TestChangeVerification",
+            "TestChangeVerification/c0013"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r014-n01",
+          "sha": "a2e37b5117249a24cc622cfbcdf22ff0706b5058",
+          "base_sha": "ffdf54878161b34ff3f8971d73bada7c0cf62577",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:51:02.632517-05:00",
+        "result": {
+          "run_id": "local-serial-r014-n01",
+          "sha": "a2e37b5117249a24cc622cfbcdf22ff0706b5058",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r014-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:51:02.632517-05:00",
+          "started_at": "2026-12-16T05:51:02.632654-05:00",
+          "completed_at": "2026-12-16T05:51:05.561555-05:00",
+          "real_seconds": 2.928895625,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0013"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r015-n01",
+          "sha": "3ba029d8a82bc9576407037c056ba2a1d47a75c9",
+          "base_sha": "a2e37b5117249a24cc622cfbcdf22ff0706b5058",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:51:06.072967-05:00",
+        "result": {
+          "run_id": "local-serial-r015-n01",
+          "sha": "3ba029d8a82bc9576407037c056ba2a1d47a75c9",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r015-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:51:06.072967-05:00",
+          "started_at": "2026-12-16T05:51:06.073097-05:00",
+          "completed_at": "2026-12-16T05:51:09.016347-05:00",
+          "real_seconds": 2.943245,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0014"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r016-n01",
+          "sha": "ce8f308977f25e78b80d7a336d2a628f1ad2d4d5",
+          "base_sha": "3ba029d8a82bc9576407037c056ba2a1d47a75c9",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:51:09.527734-05:00",
+        "result": {
+          "run_id": "local-serial-r016-n01",
+          "sha": "ce8f308977f25e78b80d7a336d2a628f1ad2d4d5",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r016-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:51:09.527734-05:00",
+          "started_at": "2026-12-16T05:51:09.528014-05:00",
+          "completed_at": "2026-12-16T05:51:12.478094-05:00",
+          "real_seconds": 2.9500744169999997,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0015"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r017-n01",
+          "sha": "a765cedd7c9912b14ceaa51fc2741ff59a1b3589",
+          "base_sha": "ce8f308977f25e78b80d7a336d2a628f1ad2d4d5",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:51:12.986915-05:00",
+        "result": {
+          "run_id": "local-serial-r017-n01",
+          "sha": "a765cedd7c9912b14ceaa51fc2741ff59a1b3589",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r017-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:51:12.986915-05:00",
+          "started_at": "2026-12-16T05:51:12.987065-05:00",
+          "completed_at": "2026-12-16T05:51:15.949968-05:00",
+          "real_seconds": 2.962898542,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0016"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r018-n01",
+          "sha": "0f5c7d37b180497504ea0a0cd4828f56d4634406",
+          "base_sha": "a765cedd7c9912b14ceaa51fc2741ff59a1b3589",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:51:16.459089-05:00",
+        "result": {
+          "run_id": "local-serial-r018-n01",
+          "sha": "0f5c7d37b180497504ea0a0cd4828f56d4634406",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r018-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:51:16.459089-05:00",
+          "started_at": "2026-12-16T05:51:16.459232-05:00",
+          "completed_at": "2026-12-16T05:51:19.389229-05:00",
+          "real_seconds": 2.929991583,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0017"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r019-n01",
+          "sha": "33fbca43c5765e01345734c67e14bc628755811d",
+          "base_sha": "0f5c7d37b180497504ea0a0cd4828f56d4634406",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:51:19.89979-05:00",
+        "result": {
+          "run_id": "local-serial-r019-n01",
+          "sha": "33fbca43c5765e01345734c67e14bc628755811d",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r019-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:51:19.89979-05:00",
+          "started_at": "2026-12-16T05:51:19.899934-05:00",
+          "completed_at": "2026-12-16T05:51:22.858217-05:00",
+          "real_seconds": 2.95827775,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0018"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r020-n01",
+          "sha": "fea451fc78bb7bf67bb299350c5f443363f7c43b",
+          "base_sha": "33fbca43c5765e01345734c67e14bc628755811d",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:51:23.369601-05:00",
+        "result": {
+          "run_id": "local-serial-r020-n01",
+          "sha": "fea451fc78bb7bf67bb299350c5f443363f7c43b",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r020-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:51:23.369601-05:00",
+          "started_at": "2026-12-16T05:51:23.369903-05:00",
+          "completed_at": "2026-12-16T05:51:26.319259-05:00",
+          "real_seconds": 2.949350834,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0019"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r021-n01",
+          "sha": "ba794832302ebc78aefde0b3ae424ab595e29670",
+          "base_sha": "fea451fc78bb7bf67bb299350c5f443363f7c43b",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:51:26.828211-05:00",
+        "result": {
+          "run_id": "local-serial-r021-n01",
+          "sha": "ba794832302ebc78aefde0b3ae424ab595e29670",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r021-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:51:26.828211-05:00",
+          "started_at": "2026-12-16T05:51:26.828283-05:00",
+          "completed_at": "2026-12-16T05:51:29.770761-05:00",
+          "real_seconds": 2.942473333,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0020"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r022-n01",
+          "sha": "34bf72de193c0ce7b31d466ee2f0241ff1f45f64",
+          "base_sha": "ba794832302ebc78aefde0b3ae424ab595e29670",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:51:30.281063-05:00",
+        "result": {
+          "run_id": "local-serial-r022-n01",
+          "sha": "34bf72de193c0ce7b31d466ee2f0241ff1f45f64",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r022-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:51:30.281063-05:00",
+          "started_at": "2026-12-16T05:51:30.281231-05:00",
+          "completed_at": "2026-12-16T05:51:33.217241-05:00",
+          "real_seconds": 2.936004917,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0021"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r023-n01",
+          "sha": "407000855dbbfc1b97a5de4b9376775e5c985f7e",
+          "base_sha": "34bf72de193c0ce7b31d466ee2f0241ff1f45f64",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:51:33.724968-05:00",
+        "result": {
+          "run_id": "local-serial-r023-n01",
+          "sha": "407000855dbbfc1b97a5de4b9376775e5c985f7e",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r023-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:51:33.724968-05:00",
+          "started_at": "2026-12-16T05:51:33.725066-05:00",
+          "completed_at": "2026-12-16T05:51:36.627049-05:00",
+          "real_seconds": 2.901978125,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0022"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r024-n01",
+          "sha": "7e816b8e41fe0523a4f136517b331ca4d0e792e0",
+          "base_sha": "407000855dbbfc1b97a5de4b9376775e5c985f7e",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:51:37.135301-05:00",
+        "result": {
+          "run_id": "local-serial-r024-n01",
+          "sha": "7e816b8e41fe0523a4f136517b331ca4d0e792e0",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r024-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:51:37.135301-05:00",
+          "started_at": "2026-12-16T05:51:37.135394-05:00",
+          "completed_at": "2026-12-16T05:51:40.045816-05:00",
+          "real_seconds": 2.910417709,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0023"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r025-n01",
+          "sha": "5c7fcd601cc8a449b06c18d6907326544a6826b7",
+          "base_sha": "7e816b8e41fe0523a4f136517b331ca4d0e792e0",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:51:40.552799-05:00",
+        "result": {
+          "run_id": "local-serial-r025-n01",
+          "sha": "5c7fcd601cc8a449b06c18d6907326544a6826b7",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r025-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:51:40.552799-05:00",
+          "started_at": "2026-12-16T05:51:40.552849-05:00",
+          "completed_at": "2026-12-16T05:51:43.452357-05:00",
+          "real_seconds": 2.899502875,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0024"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r026-n01",
+          "sha": "12325ed3e3216ce6ace8c8794ac231487a6b089c",
+          "base_sha": "5c7fcd601cc8a449b06c18d6907326544a6826b7",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:51:43.961255-05:00",
+        "result": {
+          "run_id": "local-serial-r026-n01",
+          "sha": "12325ed3e3216ce6ace8c8794ac231487a6b089c",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r026-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:51:43.961255-05:00",
+          "started_at": "2026-12-16T05:51:43.961385-05:00",
+          "completed_at": "2026-12-16T05:51:46.908021-05:00",
+          "real_seconds": 2.946630792,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0025"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r027-n01",
+          "sha": "8f0c6728ffd81e807519b5efd5382531d378b51e",
+          "base_sha": "12325ed3e3216ce6ace8c8794ac231487a6b089c",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:51:47.417912-05:00",
+        "result": {
+          "run_id": "local-serial-r027-n01",
+          "sha": "8f0c6728ffd81e807519b5efd5382531d378b51e",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r027-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:51:47.417912-05:00",
+          "started_at": "2026-12-16T05:51:47.418101-05:00",
+          "completed_at": "2026-12-16T05:51:50.360099-05:00",
+          "real_seconds": 2.941992167,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0026"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r028-n01",
+          "sha": "1bb7cd68e2e43ed8047d3f73ebb2421324593c56",
+          "base_sha": "8f0c6728ffd81e807519b5efd5382531d378b51e",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:51:50.868237-05:00",
+        "result": {
+          "run_id": "local-serial-r028-n01",
+          "sha": "1bb7cd68e2e43ed8047d3f73ebb2421324593c56",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r028-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:51:50.868237-05:00",
+          "started_at": "2026-12-16T05:51:50.868297-05:00",
+          "completed_at": "2026-12-16T05:51:53.77522-05:00",
+          "real_seconds": 2.906917708,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0027"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r029-n01",
+          "sha": "8d3e9f4ac6541e632da12faa121e0dae0cd0b87c",
+          "base_sha": "1bb7cd68e2e43ed8047d3f73ebb2421324593c56",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:51:54.286244-05:00",
+        "result": {
+          "run_id": "local-serial-r029-n01",
+          "sha": "8d3e9f4ac6541e632da12faa121e0dae0cd0b87c",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r029-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:51:54.286244-05:00",
+          "started_at": "2026-12-16T05:51:54.286484-05:00",
+          "completed_at": "2026-12-16T05:51:57.233069-05:00",
+          "real_seconds": 2.9465795420000003,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0028"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r030-n01",
+          "sha": "1b4381f0bbb7cc81527b5030cb10b799015de1e0",
+          "base_sha": "8d3e9f4ac6541e632da12faa121e0dae0cd0b87c",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:51:57.743511-05:00",
+        "result": {
+          "run_id": "local-serial-r030-n01",
+          "sha": "1b4381f0bbb7cc81527b5030cb10b799015de1e0",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r030-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:51:57.743511-05:00",
+          "started_at": "2026-12-16T05:51:57.743657-05:00",
+          "completed_at": "2026-12-16T05:52:00.667414-05:00",
+          "real_seconds": 2.923752125,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0029"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r031-n01",
+          "sha": "0eaab9921db286f0c72a0a203d79b6ad73d2ae86",
+          "base_sha": "1b4381f0bbb7cc81527b5030cb10b799015de1e0",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:52:01.176598-05:00",
+        "result": {
+          "run_id": "local-serial-r031-n01",
+          "sha": "0eaab9921db286f0c72a0a203d79b6ad73d2ae86",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r031-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:52:01.176598-05:00",
+          "started_at": "2026-12-16T05:52:01.176718-05:00",
+          "completed_at": "2026-12-16T05:52:04.098983-05:00",
+          "real_seconds": 2.922259875,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0030"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r032-n01",
+          "sha": "afa02d1aad14c9d91ef2e8dcab62bd902032988d",
+          "base_sha": "0eaab9921db286f0c72a0a203d79b6ad73d2ae86",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:52:04.608645-05:00",
+        "result": {
+          "run_id": "local-serial-r032-n01",
+          "sha": "afa02d1aad14c9d91ef2e8dcab62bd902032988d",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r032-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:52:04.608645-05:00",
+          "started_at": "2026-12-16T05:52:04.608825-05:00",
+          "completed_at": "2026-12-16T05:52:07.533715-05:00",
+          "real_seconds": 2.924884417,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0031"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-serial-r033-n01",
+          "sha": "99511f9a088b0c42e154ce433ac14280d6b812bf",
+          "base_sha": "afa02d1aad14c9d91ef2e8dcab62bd902032988d",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53206/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:52:08.042473-05:00",
+        "result": {
+          "run_id": "local-serial-r033-n01",
+          "sha": "99511f9a088b0c42e154ce433ac14280d6b812bf",
+          "status": "passed",
+          "url": "$WORK/runs/local-serial-r033-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:52:08.042473-05:00",
+          "started_at": "2026-12-16T05:52:08.042527-05:00",
+          "completed_at": "2026-12-16T05:52:10.954877-05:00",
+          "real_seconds": 2.912345,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0032"
+          ]
+        },
+        "delivered": true
+      }
+    ]
+  }
+}
