@@ -1,0 +1,1877 @@
+{
+  "config": {
+    "name": "gh-serial",
+    "mode": "github",
+    "strategy": "serial",
+    "branch": "lab/gh-serial",
+    "commits": 16,
+    "interval_seconds": 10,
+    "flake_rate": 0.08,
+    "flake_seed": "lab",
+    "time_scale": 0.005,
+    "concurrency": 4,
+    "max_batch": 16,
+    "github_repo": "walkerrandolphsmith/ci-orchestration-lab"
+  },
+  "base": "65550072e55d97e971364fe18564641fdaec2a2c",
+  "started_at": "2026-12-16T11:59:20.127545Z",
+  "finished_at": "2026-12-16T12:09:07.844173Z",
+  "outcome": "all verified",
+  "pushed": [
+    {
+      "seq": 1,
+      "sha": "e8a3b328c86c1c41542f7a40a698f79abb6b8744",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:59:25.181823Z"
+    },
+    {
+      "seq": 2,
+      "sha": "de6f85a54fcf698cccf48ef9c44981d23140cf59",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:59:36.731135Z"
+    },
+    {
+      "seq": 3,
+      "sha": "3d1e1f245bdf05058dd554f05b186e2b53a0acfb",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:59:48.258221Z"
+    },
+    {
+      "seq": 4,
+      "sha": "549b5ca38cf2e6025958b32787c8ddd6a2354a27",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T11:59:59.777006Z"
+    },
+    {
+      "seq": 5,
+      "sha": "81c77b30bb03d272c76eb5e7218a866cdd346f7d",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T12:00:11.297817Z"
+    },
+    {
+      "seq": 6,
+      "sha": "41fde216d7fb0f762574b358c594b93649a453a3",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T12:00:22.873854Z"
+    },
+    {
+      "seq": 7,
+      "sha": "3f49eab0da7f5333d943fd07fefc76733e56998a",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T12:00:34.753836Z"
+    },
+    {
+      "seq": 8,
+      "sha": "e01a8a6faefbdf73025e7cd6b903e669775443ee",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T12:00:46.321054Z"
+    },
+    {
+      "seq": 9,
+      "sha": "ab2534aac3e61dea3aedead447f7b71f22e7f093",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T12:00:57.828792Z"
+    },
+    {
+      "seq": 10,
+      "sha": "5135a4e08705a5a8a1b0d6342dd99d8e672959f2",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T12:01:09.255933Z"
+    },
+    {
+      "seq": 11,
+      "sha": "ffa839d11643677162f173ad06ed7aec7e3184a1",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T12:01:20.798513Z"
+    },
+    {
+      "seq": 12,
+      "sha": "702502a2c4306c8380c0685165eaed9379b768d2",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T12:01:32.258469Z"
+    },
+    {
+      "seq": 13,
+      "sha": "0d4a9e8c39b7ed8c77792d79ed26e536cd14a47f",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T12:01:43.697201Z"
+    },
+    {
+      "seq": 14,
+      "sha": "9088b68815b37e6b1d6042e73a683d1efdd7440c",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T12:01:55.339309Z"
+    },
+    {
+      "seq": 15,
+      "sha": "e875568103c99c420d5356eea06bbfad547b3ccc",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T12:02:06.854671Z"
+    },
+    {
+      "seq": 16,
+      "sha": "6c5ffc2219d5c8f85b94b5a774571e0fad4b8c98",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T12:02:18.263882Z"
+    }
+  ],
+  "summary": {
+    "commits": 16,
+    "verified": 16,
+    "rounds": 17,
+    "runs": 17,
+    "runs_passed": 16,
+    "runs_failed": 1,
+    "runs_error": 0,
+    "fallbacks": 0,
+    "rounds_none_passed": 1,
+    "peak_running": 1,
+    "push_span_seconds": 173.082059,
+    "time_to_verify_seconds": 582.563362,
+    "latency_mean_seconds": 214.8461019375,
+    "latency_p50_seconds": 212.572895,
+    "latency_max_seconds": 409.481303,
+    "runner_real_seconds": 491,
+    "runner_modeled_seconds": 8670,
+    "modeled_time_to_verify_seconds": 35126.411799999994,
+    "modeled_push_span_seconds": 34616.411799999994
+  },
+  "state": {
+    "branch": "lab/gh-serial",
+    "strategy": "serial",
+    "green": "6c5ffc2219d5c8f85b94b5a774571e0fad4b8c98",
+    "commits": [
+      {
+        "seq": 1,
+        "sha": "e8a3b328c86c1c41542f7a40a698f79abb6b8744",
+        "message": "change c0001",
+        "received_at": "2026-12-16T06:59:26.548266-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T07:00:01.174164-05:00",
+        "verified_by": "gh-serial-r001-n01",
+        "round": 1
+      },
+      {
+        "seq": 2,
+        "sha": "de6f85a54fcf698cccf48ef9c44981d23140cf59",
+        "message": "change c0002",
+        "received_at": "2026-12-16T06:59:37.904388-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T07:00:41.182616-05:00",
+        "verified_by": "gh-serial-r002-n01",
+        "round": 2
+      },
+      {
+        "seq": 3,
+        "sha": "3d1e1f245bdf05058dd554f05b186e2b53a0acfb",
+        "message": "change c0003",
+        "received_at": "2026-12-16T06:59:49.591013-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T07:01:16.226522-05:00",
+        "verified_by": "gh-serial-r003-n01",
+        "round": 3
+      },
+      {
+        "seq": 4,
+        "sha": "549b5ca38cf2e6025958b32787c8ddd6a2354a27",
+        "message": "change c0004",
+        "received_at": "2026-12-16T07:00:00.993811-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T07:01:45.799329-05:00",
+        "verified_by": "gh-serial-r004-n01",
+        "round": 4
+      },
+      {
+        "seq": 5,
+        "sha": "81c77b30bb03d272c76eb5e7218a866cdd346f7d",
+        "message": "change c0005",
+        "received_at": "2026-12-16T07:00:12.573839-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T07:02:20.277165-05:00",
+        "verified_by": "gh-serial-r005-n01",
+        "round": 5
+      },
+      {
+        "seq": 6,
+        "sha": "41fde216d7fb0f762574b358c594b93649a453a3",
+        "message": "change c0006",
+        "received_at": "2026-12-16T07:00:24.204864-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T07:02:51.728375-05:00",
+        "verified_by": "gh-serial-r006-n01",
+        "round": 6
+      },
+      {
+        "seq": 7,
+        "sha": "3f49eab0da7f5333d943fd07fefc76733e56998a",
+        "message": "change c0007",
+        "received_at": "2026-12-16T07:00:36.075607-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T07:03:26.155047-05:00",
+        "verified_by": "gh-serial-r007-n01",
+        "round": 7
+      },
+      {
+        "seq": 8,
+        "sha": "e01a8a6faefbdf73025e7cd6b903e669775443ee",
+        "message": "change c0008",
+        "received_at": "2026-12-16T07:00:47.488931-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T07:03:55.672471-05:00",
+        "verified_by": "gh-serial-r008-n01",
+        "round": 8
+      },
+      {
+        "seq": 9,
+        "sha": "ab2534aac3e61dea3aedead447f7b71f22e7f093",
+        "message": "change c0009",
+        "received_at": "2026-12-16T07:00:59.022636-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T07:04:30.401687-05:00",
+        "verified_by": "gh-serial-r009-n01",
+        "round": 9
+      },
+      {
+        "seq": 10,
+        "sha": "5135a4e08705a5a8a1b0d6342dd99d8e672959f2",
+        "message": "change c0010",
+        "received_at": "2026-12-16T07:01:10.593454-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T07:05:10.103556-05:00",
+        "verified_by": "gh-serial-r010-n01",
+        "round": 10
+      },
+      {
+        "seq": 11,
+        "sha": "ffa839d11643677162f173ad06ed7aec7e3184a1",
+        "message": "change c0011",
+        "received_at": "2026-12-16T07:01:21.973527-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T07:05:50.102428-05:00",
+        "verified_by": "gh-serial-r011-n01",
+        "round": 11
+      },
+      {
+        "seq": 12,
+        "sha": "702502a2c4306c8380c0685165eaed9379b768d2",
+        "message": "change c0012",
+        "received_at": "2026-12-16T07:01:33.438567-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T07:06:24.905406-05:00",
+        "verified_by": "gh-serial-r012-n01",
+        "round": 12
+      },
+      {
+        "seq": 13,
+        "sha": "0d4a9e8c39b7ed8c77792d79ed26e536cd14a47f",
+        "message": "change c0013",
+        "received_at": "2026-12-16T07:01:45.613623-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T07:06:56.401205-05:00",
+        "verified_by": "gh-serial-r013-n01",
+        "round": 13
+      },
+      {
+        "seq": 14,
+        "sha": "9088b68815b37e6b1d6042e73a683d1efdd7440c",
+        "message": "change c0014",
+        "received_at": "2026-12-16T07:01:56.404732-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T07:08:10.139208-05:00",
+        "verified_by": "gh-serial-r015-n01",
+        "round": 15
+      },
+      {
+        "seq": 15,
+        "sha": "e875568103c99c420d5356eea06bbfad547b3ccc",
+        "message": "change c0015",
+        "received_at": "2026-12-16T07:02:07.917028-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T07:08:39.014783-05:00",
+        "verified_by": "gh-serial-r016-n01",
+        "round": 16
+      },
+      {
+        "seq": 16,
+        "sha": "6c5ffc2219d5c8f85b94b5a774571e0fad4b8c98",
+        "message": "change c0016",
+        "received_at": "2026-12-16T07:02:19.708347-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T07:09:07.745185-05:00",
+        "verified_by": "gh-serial-r017-n01",
+        "round": 17
+      }
+    ],
+    "rounds": [
+      {
+        "id": 1,
+        "base": "65550072e55d97e971364fe18564641fdaec2a2c",
+        "pending": 1,
+        "planned_at": "2026-12-16T06:59:27.058937-05:00",
+        "decided_at": "2026-12-16T07:00:01.174164-05:00",
+        "shards": [
+          {
+            "run_id": "gh-serial-r001-n01",
+            "size": 1,
+            "target": "e8a3b328c86c1c41542f7a40a698f79abb6b8744",
+            "commits": [
+              "e8a3b328c86c1c41542f7a40a698f79abb6b8744"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-serial-r001-n01",
+              "sha": "e8a3b328c86c1c41542f7a40a698f79abb6b8744",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791375250",
+              "executor": "github",
+              "queued_at": "2026-12-16T06:59:27.066762-05:00",
+              "started_at": "2026-12-16T11:59:28Z",
+              "completed_at": "2026-12-16T11:59:58Z",
+              "real_seconds": 30,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0001"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r001-n01)"
+      },
+      {
+        "id": 2,
+        "base": "e8a3b328c86c1c41542f7a40a698f79abb6b8744",
+        "pending": 3,
+        "planned_at": "2026-12-16T07:00:01.504023-05:00",
+        "decided_at": "2026-12-16T07:00:41.182616-05:00",
+        "shards": [
+          {
+            "run_id": "gh-serial-r002-n01",
+            "size": 1,
+            "target": "de6f85a54fcf698cccf48ef9c44981d23140cf59",
+            "commits": [
+              "de6f85a54fcf698cccf48ef9c44981d23140cf59"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-serial-r002-n01",
+              "sha": "de6f85a54fcf698cccf48ef9c44981d23140cf59",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791468234",
+              "executor": "github",
+              "queued_at": "2026-12-16T07:00:01.50974-05:00",
+              "started_at": "2026-12-16T12:00:02Z",
+              "completed_at": "2026-12-16T12:00:38Z",
+              "real_seconds": 36,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0002"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r002-n01)"
+      },
+      {
+        "id": 3,
+        "base": "de6f85a54fcf698cccf48ef9c44981d23140cf59",
+        "pending": 5,
+        "planned_at": "2026-12-16T07:00:41.684755-05:00",
+        "decided_at": "2026-12-16T07:01:16.226522-05:00",
+        "shards": [
+          {
+            "run_id": "gh-serial-r003-n01",
+            "size": 1,
+            "target": "3d1e1f245bdf05058dd554f05b186e2b53a0acfb",
+            "commits": [
+              "3d1e1f245bdf05058dd554f05b186e2b53a0acfb"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-serial-r003-n01",
+              "sha": "3d1e1f245bdf05058dd554f05b186e2b53a0acfb",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791602368",
+              "executor": "github",
+              "queued_at": "2026-12-16T07:00:41.693287-05:00",
+              "started_at": "2026-12-16T12:00:43Z",
+              "completed_at": "2026-12-16T12:01:12Z",
+              "real_seconds": 29,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0003"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r003-n01)"
+      },
+      {
+        "id": 4,
+        "base": "3d1e1f245bdf05058dd554f05b186e2b53a0acfb",
+        "pending": 7,
+        "planned_at": "2026-12-16T07:01:16.728604-05:00",
+        "decided_at": "2026-12-16T07:01:45.799329-05:00",
+        "shards": [
+          {
+            "run_id": "gh-serial-r004-n01",
+            "size": 1,
+            "target": "549b5ca38cf2e6025958b32787c8ddd6a2354a27",
+            "commits": [
+              "549b5ca38cf2e6025958b32787c8ddd6a2354a27"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-serial-r004-n01",
+              "sha": "549b5ca38cf2e6025958b32787c8ddd6a2354a27",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791712348",
+              "executor": "github",
+              "queued_at": "2026-12-16T07:01:16.733988-05:00",
+              "started_at": "2026-12-16T12:01:17Z",
+              "completed_at": "2026-12-16T12:01:42Z",
+              "real_seconds": 25,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0004"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r004-n01)"
+      },
+      {
+        "id": 5,
+        "base": "549b5ca38cf2e6025958b32787c8ddd6a2354a27",
+        "pending": 9,
+        "planned_at": "2026-12-16T07:01:46.121664-05:00",
+        "decided_at": "2026-12-16T07:02:20.277165-05:00",
+        "shards": [
+          {
+            "run_id": "gh-serial-r005-n01",
+            "size": 1,
+            "target": "81c77b30bb03d272c76eb5e7218a866cdd346f7d",
+            "commits": [
+              "81c77b30bb03d272c76eb5e7218a866cdd346f7d"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-serial-r005-n01",
+              "sha": "81c77b30bb03d272c76eb5e7218a866cdd346f7d",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791799205",
+              "executor": "github",
+              "queued_at": "2026-12-16T07:01:46.129465-05:00",
+              "started_at": "2026-12-16T12:01:47Z",
+              "completed_at": "2026-12-16T12:02:15Z",
+              "real_seconds": 28,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0005"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r005-n01)"
+      },
+      {
+        "id": 6,
+        "base": "81c77b30bb03d272c76eb5e7218a866cdd346f7d",
+        "pending": 11,
+        "planned_at": "2026-12-16T07:02:20.777664-05:00",
+        "decided_at": "2026-12-16T07:02:51.728375-05:00",
+        "shards": [
+          {
+            "run_id": "gh-serial-r006-n01",
+            "size": 1,
+            "target": "41fde216d7fb0f762574b358c594b93649a453a3",
+            "commits": [
+              "41fde216d7fb0f762574b358c594b93649a453a3"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-serial-r006-n01",
+              "sha": "41fde216d7fb0f762574b358c594b93649a453a3",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791900534",
+              "executor": "github",
+              "queued_at": "2026-12-16T07:02:20.784944-05:00",
+              "started_at": "2026-12-16T12:02:21Z",
+              "completed_at": "2026-12-16T12:02:45Z",
+              "real_seconds": 24,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0006"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r006-n01)"
+      },
+      {
+        "id": 7,
+        "base": "41fde216d7fb0f762574b358c594b93649a453a3",
+        "pending": 10,
+        "planned_at": "2026-12-16T07:02:52.230541-05:00",
+        "decided_at": "2026-12-16T07:03:26.155047-05:00",
+        "shards": [
+          {
+            "run_id": "gh-serial-r007-n01",
+            "size": 1,
+            "target": "3f49eab0da7f5333d943fd07fefc76733e56998a",
+            "commits": [
+              "3f49eab0da7f5333d943fd07fefc76733e56998a"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-serial-r007-n01",
+              "sha": "3f49eab0da7f5333d943fd07fefc76733e56998a",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791992864",
+              "executor": "github",
+              "queued_at": "2026-12-16T07:02:52.23905-05:00",
+              "started_at": "2026-12-16T12:02:53Z",
+              "completed_at": "2026-12-16T12:03:21Z",
+              "real_seconds": 28,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0007"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r007-n01)"
+      },
+      {
+        "id": 8,
+        "base": "3f49eab0da7f5333d943fd07fefc76733e56998a",
+        "pending": 9,
+        "planned_at": "2026-12-16T07:03:26.65599-05:00",
+        "decided_at": "2026-12-16T07:03:55.672471-05:00",
+        "shards": [
+          {
+            "run_id": "gh-serial-r008-n01",
+            "size": 1,
+            "target": "e01a8a6faefbdf73025e7cd6b903e669775443ee",
+            "commits": [
+              "e01a8a6faefbdf73025e7cd6b903e669775443ee"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-serial-r008-n01",
+              "sha": "e01a8a6faefbdf73025e7cd6b903e669775443ee",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792094739",
+              "executor": "github",
+              "queued_at": "2026-12-16T07:03:26.66254-05:00",
+              "started_at": "2026-12-16T12:03:27Z",
+              "completed_at": "2026-12-16T12:03:52Z",
+              "real_seconds": 25,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0008"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r008-n01)"
+      },
+      {
+        "id": 9,
+        "base": "e01a8a6faefbdf73025e7cd6b903e669775443ee",
+        "pending": 8,
+        "planned_at": "2026-12-16T07:03:56.173164-05:00",
+        "decided_at": "2026-12-16T07:04:30.401687-05:00",
+        "shards": [
+          {
+            "run_id": "gh-serial-r009-n01",
+            "size": 1,
+            "target": "ab2534aac3e61dea3aedead447f7b71f22e7f093",
+            "commits": [
+              "ab2534aac3e61dea3aedead447f7b71f22e7f093"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-serial-r009-n01",
+              "sha": "ab2534aac3e61dea3aedead447f7b71f22e7f093",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792180875",
+              "executor": "github",
+              "queued_at": "2026-12-16T07:03:56.179719-05:00",
+              "started_at": "2026-12-16T12:03:57Z",
+              "completed_at": "2026-12-16T12:04:28Z",
+              "real_seconds": 31,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0009"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r009-n01)"
+      },
+      {
+        "id": 10,
+        "base": "ab2534aac3e61dea3aedead447f7b71f22e7f093",
+        "pending": 7,
+        "planned_at": "2026-12-16T07:04:30.902652-05:00",
+        "decided_at": "2026-12-16T07:05:10.103556-05:00",
+        "shards": [
+          {
+            "run_id": "gh-serial-r010-n01",
+            "size": 1,
+            "target": "5135a4e08705a5a8a1b0d6342dd99d8e672959f2",
+            "commits": [
+              "5135a4e08705a5a8a1b0d6342dd99d8e672959f2"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-serial-r010-n01",
+              "sha": "5135a4e08705a5a8a1b0d6342dd99d8e672959f2",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792286502",
+              "executor": "github",
+              "queued_at": "2026-12-16T07:04:30.908406-05:00",
+              "started_at": "2026-12-16T12:04:32Z",
+              "completed_at": "2026-12-16T12:05:04Z",
+              "real_seconds": 32,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0010"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r010-n01)"
+      },
+      {
+        "id": 11,
+        "base": "5135a4e08705a5a8a1b0d6342dd99d8e672959f2",
+        "pending": 6,
+        "planned_at": "2026-12-16T07:05:10.605643-05:00",
+        "decided_at": "2026-12-16T07:05:50.102428-05:00",
+        "shards": [
+          {
+            "run_id": "gh-serial-r011-n01",
+            "size": 1,
+            "target": "ffa839d11643677162f173ad06ed7aec7e3184a1",
+            "commits": [
+              "ffa839d11643677162f173ad06ed7aec7e3184a1"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-serial-r011-n01",
+              "sha": "ffa839d11643677162f173ad06ed7aec7e3184a1",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792406271",
+              "executor": "github",
+              "queued_at": "2026-12-16T07:05:10.611073-05:00",
+              "started_at": "2026-12-16T12:05:11Z",
+              "completed_at": "2026-12-16T12:05:44Z",
+              "real_seconds": 33,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0011"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r011-n01)"
+      },
+      {
+        "id": 12,
+        "base": "ffa839d11643677162f173ad06ed7aec7e3184a1",
+        "pending": 5,
+        "planned_at": "2026-12-16T07:05:50.603012-05:00",
+        "decided_at": "2026-12-16T07:06:24.905406-05:00",
+        "shards": [
+          {
+            "run_id": "gh-serial-r012-n01",
+            "size": 1,
+            "target": "702502a2c4306c8380c0685165eaed9379b768d2",
+            "commits": [
+              "702502a2c4306c8380c0685165eaed9379b768d2"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-serial-r012-n01",
+              "sha": "702502a2c4306c8380c0685165eaed9379b768d2",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792529933",
+              "executor": "github",
+              "queued_at": "2026-12-16T07:05:50.609483-05:00",
+              "started_at": "2026-12-16T12:05:51Z",
+              "completed_at": "2026-12-16T12:06:22Z",
+              "real_seconds": 31,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0012"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r012-n01)"
+      },
+      {
+        "id": 13,
+        "base": "702502a2c4306c8380c0685165eaed9379b768d2",
+        "pending": 4,
+        "planned_at": "2026-12-16T07:06:25.40691-05:00",
+        "decided_at": "2026-12-16T07:06:56.401205-05:00",
+        "shards": [
+          {
+            "run_id": "gh-serial-r013-n01",
+            "size": 1,
+            "target": "0d4a9e8c39b7ed8c77792d79ed26e536cd14a47f",
+            "commits": [
+              "0d4a9e8c39b7ed8c77792d79ed26e536cd14a47f"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-serial-r013-n01",
+              "sha": "0d4a9e8c39b7ed8c77792d79ed26e536cd14a47f",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792641981",
+              "executor": "github",
+              "queued_at": "2026-12-16T07:06:25.41365-05:00",
+              "started_at": "2026-12-16T12:06:28Z",
+              "completed_at": "2026-12-16T12:06:55Z",
+              "real_seconds": 27,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0013"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r013-n01)"
+      },
+      {
+        "id": 14,
+        "base": "0d4a9e8c39b7ed8c77792d79ed26e536cd14a47f",
+        "pending": 3,
+        "planned_at": "2026-12-16T07:06:56.902922-05:00",
+        "decided_at": "2026-12-16T07:07:30.655982-05:00",
+        "shards": [
+          {
+            "run_id": "gh-serial-r014-n01",
+            "size": 1,
+            "target": "9088b68815b37e6b1d6042e73a683d1efdd7440c",
+            "commits": [
+              "9088b68815b37e6b1d6042e73a683d1efdd7440c"
+            ],
+            "status": "failed",
+            "result": {
+              "run_id": "gh-serial-r014-n01",
+              "sha": "9088b68815b37e6b1d6042e73a683d1efdd7440c",
+              "status": "failed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792725914",
+              "executor": "github",
+              "queued_at": "2026-12-16T07:06:56.909843-05:00",
+              "started_at": "2026-12-16T12:06:57Z",
+              "completed_at": "2026-12-16T12:07:28Z",
+              "real_seconds": 31,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0014"
+              ],
+              "failed_tests": [
+                "TestChangeVerification",
+                "TestChangeVerification/c0014"
+              ]
+            }
+          }
+        ],
+        "verified": 0,
+        "fallback": false,
+        "reason": "every shard failed (1 commit), so no commit is verified and all are requeued"
+      },
+      {
+        "id": 15,
+        "base": "0d4a9e8c39b7ed8c77792d79ed26e536cd14a47f",
+        "pending": 3,
+        "planned_at": "2026-12-16T07:07:31.158126-05:00",
+        "decided_at": "2026-12-16T07:08:10.139208-05:00",
+        "shards": [
+          {
+            "run_id": "gh-serial-r015-n01",
+            "size": 1,
+            "target": "9088b68815b37e6b1d6042e73a683d1efdd7440c",
+            "commits": [
+              "9088b68815b37e6b1d6042e73a683d1efdd7440c"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-serial-r015-n01",
+              "sha": "9088b68815b37e6b1d6042e73a683d1efdd7440c",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792830785",
+              "executor": "github",
+              "queued_at": "2026-12-16T07:07:31.166828-05:00",
+              "started_at": "2026-12-16T12:07:32Z",
+              "completed_at": "2026-12-16T12:08:04Z",
+              "real_seconds": 32,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0014"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r015-n01)"
+      },
+      {
+        "id": 16,
+        "base": "9088b68815b37e6b1d6042e73a683d1efdd7440c",
+        "pending": 2,
+        "planned_at": "2026-12-16T07:08:10.641421-05:00",
+        "decided_at": "2026-12-16T07:08:39.014783-05:00",
+        "shards": [
+          {
+            "run_id": "gh-serial-r016-n01",
+            "size": 1,
+            "target": "e875568103c99c420d5356eea06bbfad547b3ccc",
+            "commits": [
+              "e875568103c99c420d5356eea06bbfad547b3ccc"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-serial-r016-n01",
+              "sha": "e875568103c99c420d5356eea06bbfad547b3ccc",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792948818",
+              "executor": "github",
+              "queued_at": "2026-12-16T07:08:10.649195-05:00",
+              "started_at": "2026-12-16T12:08:11Z",
+              "completed_at": "2026-12-16T12:08:34Z",
+              "real_seconds": 23,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0015"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r016-n01)"
+      },
+      {
+        "id": 17,
+        "base": "e875568103c99c420d5356eea06bbfad547b3ccc",
+        "pending": 1,
+        "planned_at": "2026-12-16T07:08:39.516369-05:00",
+        "decided_at": "2026-12-16T07:09:07.745185-05:00",
+        "shards": [
+          {
+            "run_id": "gh-serial-r017-n01",
+            "size": 1,
+            "target": "6c5ffc2219d5c8f85b94b5a774571e0fad4b8c98",
+            "commits": [
+              "6c5ffc2219d5c8f85b94b5a774571e0fad4b8c98"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "gh-serial-r017-n01",
+              "sha": "6c5ffc2219d5c8f85b94b5a774571e0fad4b8c98",
+              "status": "passed",
+              "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49793031484",
+              "executor": "github",
+              "queued_at": "2026-12-16T07:08:39.523924-05:00",
+              "started_at": "2026-12-16T12:08:40Z",
+              "completed_at": "2026-12-16T12:09:06Z",
+              "real_seconds": 26,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0016"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r017-n01)"
+      }
+    ],
+    "decisions": [
+      {
+        "at": "2026-12-16T06:59:22.974527-05:00",
+        "kind": "baseline",
+        "reason": "first push seen: 6555007 is the starting verified-green point",
+        "commits": [
+          "65550072e55d97e971364fe18564641fdaec2a2c"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:59:26.548269-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-serial queued 1 commit(s); 1 pending",
+        "commits": [
+          "e8a3b328c86c1c41542f7a40a698f79abb6b8744"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:59:27.058981-05:00",
+        "round": 1,
+        "kind": "plan",
+        "reason": "1 pending on top of 6555007, serial strategy: run shards of 1 (e8a3b32..e8a3b32) commits"
+      },
+      {
+        "at": "2026-12-16T06:59:37.904396-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-serial queued 1 commit(s); 2 pending",
+        "commits": [
+          "de6f85a54fcf698cccf48ef9c44981d23140cf59"
+        ]
+      },
+      {
+        "at": "2026-12-16T06:59:49.591051-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-serial queued 1 commit(s); 3 pending",
+        "commits": [
+          "3d1e1f245bdf05058dd554f05b186e2b53a0acfb"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:00:00.993816-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-serial queued 1 commit(s); 4 pending",
+        "commits": [
+          "549b5ca38cf2e6025958b32787c8ddd6a2354a27"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:00:01.174164-05:00",
+        "round": 1,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r001-n01); verified-green moves to e8a3b32",
+        "commits": [
+          "e8a3b328c86c1c41542f7a40a698f79abb6b8744"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:00:01.174171-05:00",
+        "round": 1,
+        "kind": "requeue",
+        "reason": "3 commit(s) after e8a3b32 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T07:00:01.50403-05:00",
+        "round": 2,
+        "kind": "plan",
+        "reason": "3 pending on top of e8a3b32, serial strategy: run shards of 1 (de6f85a..de6f85a) commits"
+      },
+      {
+        "at": "2026-12-16T07:00:12.573842-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-serial queued 1 commit(s); 4 pending",
+        "commits": [
+          "81c77b30bb03d272c76eb5e7218a866cdd346f7d"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:00:24.204876-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-serial queued 1 commit(s); 5 pending",
+        "commits": [
+          "41fde216d7fb0f762574b358c594b93649a453a3"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:00:36.075611-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-serial queued 1 commit(s); 6 pending",
+        "commits": [
+          "3f49eab0da7f5333d943fd07fefc76733e56998a"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:00:41.182617-05:00",
+        "round": 2,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r002-n01); verified-green moves to de6f85a",
+        "commits": [
+          "de6f85a54fcf698cccf48ef9c44981d23140cf59"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:00:41.182633-05:00",
+        "round": 2,
+        "kind": "requeue",
+        "reason": "5 commit(s) after de6f85a stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T07:00:41.684778-05:00",
+        "round": 3,
+        "kind": "plan",
+        "reason": "5 pending on top of de6f85a, serial strategy: run shards of 1 (3d1e1f2..3d1e1f2) commits"
+      },
+      {
+        "at": "2026-12-16T07:00:47.488934-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-serial queued 1 commit(s); 6 pending",
+        "commits": [
+          "e01a8a6faefbdf73025e7cd6b903e669775443ee"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:00:59.022639-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-serial queued 1 commit(s); 7 pending",
+        "commits": [
+          "ab2534aac3e61dea3aedead447f7b71f22e7f093"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:01:10.593457-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-serial queued 1 commit(s); 8 pending",
+        "commits": [
+          "5135a4e08705a5a8a1b0d6342dd99d8e672959f2"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:01:16.226523-05:00",
+        "round": 3,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r003-n01); verified-green moves to 3d1e1f2",
+        "commits": [
+          "3d1e1f245bdf05058dd554f05b186e2b53a0acfb"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:01:16.226531-05:00",
+        "round": 3,
+        "kind": "requeue",
+        "reason": "7 commit(s) after 3d1e1f2 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T07:01:16.728611-05:00",
+        "round": 4,
+        "kind": "plan",
+        "reason": "7 pending on top of 3d1e1f2, serial strategy: run shards of 1 (549b5ca..549b5ca) commits"
+      },
+      {
+        "at": "2026-12-16T07:01:21.97353-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-serial queued 1 commit(s); 8 pending",
+        "commits": [
+          "ffa839d11643677162f173ad06ed7aec7e3184a1"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:01:33.43857-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-serial queued 1 commit(s); 9 pending",
+        "commits": [
+          "702502a2c4306c8380c0685165eaed9379b768d2"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:01:45.613634-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-serial queued 1 commit(s); 10 pending",
+        "commits": [
+          "0d4a9e8c39b7ed8c77792d79ed26e536cd14a47f"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:01:45.79933-05:00",
+        "round": 4,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r004-n01); verified-green moves to 549b5ca",
+        "commits": [
+          "549b5ca38cf2e6025958b32787c8ddd6a2354a27"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:01:45.799337-05:00",
+        "round": 4,
+        "kind": "requeue",
+        "reason": "9 commit(s) after 549b5ca stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T07:01:46.1217-05:00",
+        "round": 5,
+        "kind": "plan",
+        "reason": "9 pending on top of 549b5ca, serial strategy: run shards of 1 (81c77b3..81c77b3) commits"
+      },
+      {
+        "at": "2026-12-16T07:01:56.404735-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-serial queued 1 commit(s); 10 pending",
+        "commits": [
+          "9088b68815b37e6b1d6042e73a683d1efdd7440c"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:02:07.91703-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-serial queued 1 commit(s); 11 pending",
+        "commits": [
+          "e875568103c99c420d5356eea06bbfad547b3ccc"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:02:19.708351-05:00",
+        "kind": "queued",
+        "reason": "push to lab/gh-serial queued 1 commit(s); 12 pending",
+        "commits": [
+          "6c5ffc2219d5c8f85b94b5a774571e0fad4b8c98"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:02:20.277166-05:00",
+        "round": 5,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r005-n01); verified-green moves to 81c77b3",
+        "commits": [
+          "81c77b30bb03d272c76eb5e7218a866cdd346f7d"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:02:20.277179-05:00",
+        "round": 5,
+        "kind": "requeue",
+        "reason": "11 commit(s) after 81c77b3 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T07:02:20.777673-05:00",
+        "round": 6,
+        "kind": "plan",
+        "reason": "11 pending on top of 81c77b3, serial strategy: run shards of 1 (41fde21..41fde21) commits"
+      },
+      {
+        "at": "2026-12-16T07:02:51.728376-05:00",
+        "round": 6,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r006-n01); verified-green moves to 41fde21",
+        "commits": [
+          "41fde216d7fb0f762574b358c594b93649a453a3"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:02:51.728394-05:00",
+        "round": 6,
+        "kind": "requeue",
+        "reason": "10 commit(s) after 41fde21 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T07:02:52.230562-05:00",
+        "round": 7,
+        "kind": "plan",
+        "reason": "10 pending on top of 41fde21, serial strategy: run shards of 1 (3f49eab..3f49eab) commits"
+      },
+      {
+        "at": "2026-12-16T07:03:26.155048-05:00",
+        "round": 7,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r007-n01); verified-green moves to 3f49eab",
+        "commits": [
+          "3f49eab0da7f5333d943fd07fefc76733e56998a"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:03:26.155057-05:00",
+        "round": 7,
+        "kind": "requeue",
+        "reason": "9 commit(s) after 3f49eab stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T07:03:26.656-05:00",
+        "round": 8,
+        "kind": "plan",
+        "reason": "9 pending on top of 3f49eab, serial strategy: run shards of 1 (e01a8a6..e01a8a6) commits"
+      },
+      {
+        "at": "2026-12-16T07:03:55.672471-05:00",
+        "round": 8,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r008-n01); verified-green moves to e01a8a6",
+        "commits": [
+          "e01a8a6faefbdf73025e7cd6b903e669775443ee"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:03:55.672487-05:00",
+        "round": 8,
+        "kind": "requeue",
+        "reason": "8 commit(s) after e01a8a6 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T07:03:56.173174-05:00",
+        "round": 9,
+        "kind": "plan",
+        "reason": "8 pending on top of e01a8a6, serial strategy: run shards of 1 (ab2534a..ab2534a) commits"
+      },
+      {
+        "at": "2026-12-16T07:04:30.401688-05:00",
+        "round": 9,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r009-n01); verified-green moves to ab2534a",
+        "commits": [
+          "ab2534aac3e61dea3aedead447f7b71f22e7f093"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:04:30.401702-05:00",
+        "round": 9,
+        "kind": "requeue",
+        "reason": "7 commit(s) after ab2534a stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T07:04:30.902662-05:00",
+        "round": 10,
+        "kind": "plan",
+        "reason": "7 pending on top of ab2534a, serial strategy: run shards of 1 (5135a4e..5135a4e) commits"
+      },
+      {
+        "at": "2026-12-16T07:05:10.103557-05:00",
+        "round": 10,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r010-n01); verified-green moves to 5135a4e",
+        "commits": [
+          "5135a4e08705a5a8a1b0d6342dd99d8e672959f2"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:05:10.103565-05:00",
+        "round": 10,
+        "kind": "requeue",
+        "reason": "6 commit(s) after 5135a4e stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T07:05:10.605652-05:00",
+        "round": 11,
+        "kind": "plan",
+        "reason": "6 pending on top of 5135a4e, serial strategy: run shards of 1 (ffa839d..ffa839d) commits"
+      },
+      {
+        "at": "2026-12-16T07:05:50.102429-05:00",
+        "round": 11,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r011-n01); verified-green moves to ffa839d",
+        "commits": [
+          "ffa839d11643677162f173ad06ed7aec7e3184a1"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:05:50.102441-05:00",
+        "round": 11,
+        "kind": "requeue",
+        "reason": "5 commit(s) after ffa839d stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T07:05:50.60305-05:00",
+        "round": 12,
+        "kind": "plan",
+        "reason": "5 pending on top of ffa839d, serial strategy: run shards of 1 (702502a..702502a) commits"
+      },
+      {
+        "at": "2026-12-16T07:06:24.905407-05:00",
+        "round": 12,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r012-n01); verified-green moves to 702502a",
+        "commits": [
+          "702502a2c4306c8380c0685165eaed9379b768d2"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:06:24.905419-05:00",
+        "round": 12,
+        "kind": "requeue",
+        "reason": "4 commit(s) after 702502a stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T07:06:25.406919-05:00",
+        "round": 13,
+        "kind": "plan",
+        "reason": "4 pending on top of 702502a, serial strategy: run shards of 1 (0d4a9e8..0d4a9e8) commits"
+      },
+      {
+        "at": "2026-12-16T07:06:56.401206-05:00",
+        "round": 13,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r013-n01); verified-green moves to 0d4a9e8",
+        "commits": [
+          "0d4a9e8c39b7ed8c77792d79ed26e536cd14a47f"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:06:56.401224-05:00",
+        "round": 13,
+        "kind": "requeue",
+        "reason": "3 commit(s) after 0d4a9e8 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T07:06:56.902945-05:00",
+        "round": 14,
+        "kind": "plan",
+        "reason": "3 pending on top of 0d4a9e8, serial strategy: run shards of 1 (9088b68..9088b68) commits"
+      },
+      {
+        "at": "2026-12-16T07:07:30.655983-05:00",
+        "round": 14,
+        "kind": "requeue",
+        "reason": "every shard failed (1 commit), so no commit is verified and all are requeued (1 round(s) in a row)"
+      },
+      {
+        "at": "2026-12-16T07:07:31.158156-05:00",
+        "round": 15,
+        "kind": "plan",
+        "reason": "3 pending on top of 0d4a9e8, serial strategy: run shards of 1 (9088b68..9088b68) commits"
+      },
+      {
+        "at": "2026-12-16T07:08:10.139211-05:00",
+        "round": 15,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r015-n01); verified-green moves to 9088b68",
+        "commits": [
+          "9088b68815b37e6b1d6042e73a683d1efdd7440c"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:08:10.139257-05:00",
+        "round": 15,
+        "kind": "requeue",
+        "reason": "2 commit(s) after 9088b68 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T07:08:10.641447-05:00",
+        "round": 16,
+        "kind": "plan",
+        "reason": "2 pending on top of 9088b68, serial strategy: run shards of 1 (e875568..e875568) commits"
+      },
+      {
+        "at": "2026-12-16T07:08:39.014786-05:00",
+        "round": 16,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r016-n01); verified-green moves to e875568",
+        "commits": [
+          "e875568103c99c420d5356eea06bbfad547b3ccc"
+        ]
+      },
+      {
+        "at": "2026-12-16T07:08:39.014818-05:00",
+        "round": 16,
+        "kind": "requeue",
+        "reason": "1 commit(s) after e875568 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T07:08:39.516403-05:00",
+        "round": 17,
+        "kind": "plan",
+        "reason": "1 pending on top of e875568, serial strategy: run shards of 1 (6c5ffc2..6c5ffc2) commits"
+      },
+      {
+        "at": "2026-12-16T07:09:07.745186-05:00",
+        "round": 17,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run gh-serial-r017-n01); verified-green moves to 6c5ffc2",
+        "commits": [
+          "6c5ffc2219d5c8f85b94b5a774571e0fad4b8c98"
+        ]
+      }
+    ],
+    "attempts": 0,
+    "stalled": false
+  },
+  "runs": {
+    "executor": "github",
+    "concurrency": 4,
+    "running": 0,
+    "peak_running": 1,
+    "runs": [
+      {
+        "request": {
+          "run_id": "gh-serial-r001-n01",
+          "sha": "e8a3b328c86c1c41542f7a40a698f79abb6b8744",
+          "base_sha": "65550072e55d97e971364fe18564641fdaec2a2c",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:55193/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T06:59:27.066762-05:00",
+        "result": {
+          "run_id": "gh-serial-r001-n01",
+          "sha": "e8a3b328c86c1c41542f7a40a698f79abb6b8744",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791375250",
+          "executor": "github",
+          "queued_at": "2026-12-16T06:59:27.066762-05:00",
+          "started_at": "2026-12-16T11:59:28Z",
+          "completed_at": "2026-12-16T11:59:58Z",
+          "real_seconds": 30,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0001"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-serial-r002-n01",
+          "sha": "de6f85a54fcf698cccf48ef9c44981d23140cf59",
+          "base_sha": "e8a3b328c86c1c41542f7a40a698f79abb6b8744",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:55193/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T07:00:01.50974-05:00",
+        "result": {
+          "run_id": "gh-serial-r002-n01",
+          "sha": "de6f85a54fcf698cccf48ef9c44981d23140cf59",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791468234",
+          "executor": "github",
+          "queued_at": "2026-12-16T07:00:01.50974-05:00",
+          "started_at": "2026-12-16T12:00:02Z",
+          "completed_at": "2026-12-16T12:00:38Z",
+          "real_seconds": 36,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0002"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-serial-r003-n01",
+          "sha": "3d1e1f245bdf05058dd554f05b186e2b53a0acfb",
+          "base_sha": "de6f85a54fcf698cccf48ef9c44981d23140cf59",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:55193/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T07:00:41.693287-05:00",
+        "result": {
+          "run_id": "gh-serial-r003-n01",
+          "sha": "3d1e1f245bdf05058dd554f05b186e2b53a0acfb",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791602368",
+          "executor": "github",
+          "queued_at": "2026-12-16T07:00:41.693287-05:00",
+          "started_at": "2026-12-16T12:00:43Z",
+          "completed_at": "2026-12-16T12:01:12Z",
+          "real_seconds": 29,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0003"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-serial-r004-n01",
+          "sha": "549b5ca38cf2e6025958b32787c8ddd6a2354a27",
+          "base_sha": "3d1e1f245bdf05058dd554f05b186e2b53a0acfb",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:55193/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T07:01:16.733988-05:00",
+        "result": {
+          "run_id": "gh-serial-r004-n01",
+          "sha": "549b5ca38cf2e6025958b32787c8ddd6a2354a27",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791712348",
+          "executor": "github",
+          "queued_at": "2026-12-16T07:01:16.733988-05:00",
+          "started_at": "2026-12-16T12:01:17Z",
+          "completed_at": "2026-12-16T12:01:42Z",
+          "real_seconds": 25,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0004"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-serial-r005-n01",
+          "sha": "81c77b30bb03d272c76eb5e7218a866cdd346f7d",
+          "base_sha": "549b5ca38cf2e6025958b32787c8ddd6a2354a27",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:55193/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T07:01:46.129465-05:00",
+        "result": {
+          "run_id": "gh-serial-r005-n01",
+          "sha": "81c77b30bb03d272c76eb5e7218a866cdd346f7d",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791799205",
+          "executor": "github",
+          "queued_at": "2026-12-16T07:01:46.129465-05:00",
+          "started_at": "2026-12-16T12:01:47Z",
+          "completed_at": "2026-12-16T12:02:15Z",
+          "real_seconds": 28,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0005"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-serial-r006-n01",
+          "sha": "41fde216d7fb0f762574b358c594b93649a453a3",
+          "base_sha": "81c77b30bb03d272c76eb5e7218a866cdd346f7d",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:55193/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T07:02:20.784944-05:00",
+        "result": {
+          "run_id": "gh-serial-r006-n01",
+          "sha": "41fde216d7fb0f762574b358c594b93649a453a3",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791900534",
+          "executor": "github",
+          "queued_at": "2026-12-16T07:02:20.784944-05:00",
+          "started_at": "2026-12-16T12:02:21Z",
+          "completed_at": "2026-12-16T12:02:45Z",
+          "real_seconds": 24,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0006"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-serial-r007-n01",
+          "sha": "3f49eab0da7f5333d943fd07fefc76733e56998a",
+          "base_sha": "41fde216d7fb0f762574b358c594b93649a453a3",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:55193/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T07:02:52.23905-05:00",
+        "result": {
+          "run_id": "gh-serial-r007-n01",
+          "sha": "3f49eab0da7f5333d943fd07fefc76733e56998a",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791992864",
+          "executor": "github",
+          "queued_at": "2026-12-16T07:02:52.23905-05:00",
+          "started_at": "2026-12-16T12:02:53Z",
+          "completed_at": "2026-12-16T12:03:21Z",
+          "real_seconds": 28,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0007"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-serial-r008-n01",
+          "sha": "e01a8a6faefbdf73025e7cd6b903e669775443ee",
+          "base_sha": "3f49eab0da7f5333d943fd07fefc76733e56998a",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:55193/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T07:03:26.66254-05:00",
+        "result": {
+          "run_id": "gh-serial-r008-n01",
+          "sha": "e01a8a6faefbdf73025e7cd6b903e669775443ee",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792094739",
+          "executor": "github",
+          "queued_at": "2026-12-16T07:03:26.66254-05:00",
+          "started_at": "2026-12-16T12:03:27Z",
+          "completed_at": "2026-12-16T12:03:52Z",
+          "real_seconds": 25,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0008"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-serial-r009-n01",
+          "sha": "ab2534aac3e61dea3aedead447f7b71f22e7f093",
+          "base_sha": "e01a8a6faefbdf73025e7cd6b903e669775443ee",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:55193/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T07:03:56.179719-05:00",
+        "result": {
+          "run_id": "gh-serial-r009-n01",
+          "sha": "ab2534aac3e61dea3aedead447f7b71f22e7f093",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792180875",
+          "executor": "github",
+          "queued_at": "2026-12-16T07:03:56.179719-05:00",
+          "started_at": "2026-12-16T12:03:57Z",
+          "completed_at": "2026-12-16T12:04:28Z",
+          "real_seconds": 31,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0009"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-serial-r010-n01",
+          "sha": "5135a4e08705a5a8a1b0d6342dd99d8e672959f2",
+          "base_sha": "ab2534aac3e61dea3aedead447f7b71f22e7f093",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:55193/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T07:04:30.908406-05:00",
+        "result": {
+          "run_id": "gh-serial-r010-n01",
+          "sha": "5135a4e08705a5a8a1b0d6342dd99d8e672959f2",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792286502",
+          "executor": "github",
+          "queued_at": "2026-12-16T07:04:30.908406-05:00",
+          "started_at": "2026-12-16T12:04:32Z",
+          "completed_at": "2026-12-16T12:05:04Z",
+          "real_seconds": 32,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0010"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-serial-r011-n01",
+          "sha": "ffa839d11643677162f173ad06ed7aec7e3184a1",
+          "base_sha": "5135a4e08705a5a8a1b0d6342dd99d8e672959f2",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:55193/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T07:05:10.611073-05:00",
+        "result": {
+          "run_id": "gh-serial-r011-n01",
+          "sha": "ffa839d11643677162f173ad06ed7aec7e3184a1",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792406271",
+          "executor": "github",
+          "queued_at": "2026-12-16T07:05:10.611073-05:00",
+          "started_at": "2026-12-16T12:05:11Z",
+          "completed_at": "2026-12-16T12:05:44Z",
+          "real_seconds": 33,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0011"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-serial-r012-n01",
+          "sha": "702502a2c4306c8380c0685165eaed9379b768d2",
+          "base_sha": "ffa839d11643677162f173ad06ed7aec7e3184a1",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:55193/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T07:05:50.609483-05:00",
+        "result": {
+          "run_id": "gh-serial-r012-n01",
+          "sha": "702502a2c4306c8380c0685165eaed9379b768d2",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792529933",
+          "executor": "github",
+          "queued_at": "2026-12-16T07:05:50.609483-05:00",
+          "started_at": "2026-12-16T12:05:51Z",
+          "completed_at": "2026-12-16T12:06:22Z",
+          "real_seconds": 31,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0012"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-serial-r013-n01",
+          "sha": "0d4a9e8c39b7ed8c77792d79ed26e536cd14a47f",
+          "base_sha": "702502a2c4306c8380c0685165eaed9379b768d2",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:55193/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T07:06:25.41365-05:00",
+        "result": {
+          "run_id": "gh-serial-r013-n01",
+          "sha": "0d4a9e8c39b7ed8c77792d79ed26e536cd14a47f",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792641981",
+          "executor": "github",
+          "queued_at": "2026-12-16T07:06:25.41365-05:00",
+          "started_at": "2026-12-16T12:06:28Z",
+          "completed_at": "2026-12-16T12:06:55Z",
+          "real_seconds": 27,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0013"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-serial-r014-n01",
+          "sha": "9088b68815b37e6b1d6042e73a683d1efdd7440c",
+          "base_sha": "0d4a9e8c39b7ed8c77792d79ed26e536cd14a47f",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:55193/results"
+        },
+        "status": "failed",
+        "queued_at": "2026-12-16T07:06:56.909843-05:00",
+        "result": {
+          "run_id": "gh-serial-r014-n01",
+          "sha": "9088b68815b37e6b1d6042e73a683d1efdd7440c",
+          "status": "failed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792725914",
+          "executor": "github",
+          "queued_at": "2026-12-16T07:06:56.909843-05:00",
+          "started_at": "2026-12-16T12:06:57Z",
+          "completed_at": "2026-12-16T12:07:28Z",
+          "real_seconds": 31,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0014"
+          ],
+          "failed_tests": [
+            "TestChangeVerification",
+            "TestChangeVerification/c0014"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-serial-r015-n01",
+          "sha": "9088b68815b37e6b1d6042e73a683d1efdd7440c",
+          "base_sha": "0d4a9e8c39b7ed8c77792d79ed26e536cd14a47f",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:55193/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T07:07:31.166828-05:00",
+        "result": {
+          "run_id": "gh-serial-r015-n01",
+          "sha": "9088b68815b37e6b1d6042e73a683d1efdd7440c",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792830785",
+          "executor": "github",
+          "queued_at": "2026-12-16T07:07:31.166828-05:00",
+          "started_at": "2026-12-16T12:07:32Z",
+          "completed_at": "2026-12-16T12:08:04Z",
+          "real_seconds": 32,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0014"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-serial-r016-n01",
+          "sha": "e875568103c99c420d5356eea06bbfad547b3ccc",
+          "base_sha": "9088b68815b37e6b1d6042e73a683d1efdd7440c",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:55193/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T07:08:10.649195-05:00",
+        "result": {
+          "run_id": "gh-serial-r016-n01",
+          "sha": "e875568103c99c420d5356eea06bbfad547b3ccc",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792948818",
+          "executor": "github",
+          "queued_at": "2026-12-16T07:08:10.649195-05:00",
+          "started_at": "2026-12-16T12:08:11Z",
+          "completed_at": "2026-12-16T12:08:34Z",
+          "real_seconds": 23,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0015"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "gh-serial-r017-n01",
+          "sha": "6c5ffc2219d5c8f85b94b5a774571e0fad4b8c98",
+          "base_sha": "e875568103c99c420d5356eea06bbfad547b3ccc",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:55193/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T07:08:39.523924-05:00",
+        "result": {
+          "run_id": "gh-serial-r017-n01",
+          "sha": "6c5ffc2219d5c8f85b94b5a774571e0fad4b8c98",
+          "status": "passed",
+          "url": "https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49793031484",
+          "executor": "github",
+          "queued_at": "2026-12-16T07:08:39.523924-05:00",
+          "started_at": "2026-12-16T12:08:40Z",
+          "completed_at": "2026-12-16T12:09:06Z",
+          "real_seconds": 26,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0016"
+          ]
+        },
+        "delivered": true
+      }
+    ]
+  }
+}

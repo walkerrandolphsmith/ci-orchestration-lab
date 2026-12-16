@@ -1,0 +1,103 @@
+==> receiver.log <==
+receiver: 2026/12/16 06:55:34.345574 listening on 127.0.0.1:54984 for pushes to lab/gh-nested, strategy nested, scheduler http://127.0.0.1:54985
+receiver: 2026/12/16 06:55:40.936197 baseline: first push seen: 6555007 is the starting verified-green point
+receiver: 2026/12/16 06:55:44.442872 queued: push to lab/gh-nested queued 1 commit(s); 1 pending
+receiver: 2026/12/16 06:55:44.952483 round 1: plan: 1 pending on top of 6555007, nested strategy: run shards of 1 (d07d78a..d07d78a) commits
+receiver: 2026/12/16 06:55:56.215481 queued: push to lab/gh-nested queued 1 commit(s); 2 pending
+receiver: 2026/12/16 06:56:07.696258 queued: push to lab/gh-nested queued 1 commit(s); 3 pending
+receiver: 2026/12/16 06:56:13.608940 round 1: run gh-nested-r001-n01 (1 commits at d07d78a) passed in 24.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790755226
+receiver: 2026/12/16 06:56:13.608994 round 1: advance: the only shard, 1 commit, passed (run gh-nested-r001-n01); verified-green moves to d07d78a
+receiver: 2026/12/16 06:56:13.609003 round 1: requeue: 2 commit(s) after d07d78a stay pending for the next round
+receiver: 2026/12/16 06:56:14.110851 round 2: plan: 2 pending on top of d07d78a, nested strategy: run shards of 2 (42a6c63..cf0545b), 1 (42a6c63..42a6c63) commits
+receiver: 2026/12/16 06:56:19.259048 queued: push to lab/gh-nested queued 1 commit(s); 3 pending
+receiver: 2026/12/16 06:56:30.517150 queued: push to lab/gh-nested queued 1 commit(s); 4 pending
+receiver: 2026/12/16 06:56:42.011464 queued: push to lab/gh-nested queued 1 commit(s); 5 pending
+receiver: 2026/12/16 06:56:42.508345 round 2: run gh-nested-r002-n01 (1 commits at 42a6c63) passed in 24.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790839612
+receiver: 2026/12/16 06:56:47.723645 round 2: run gh-nested-r002-n02 (2 commits at cf0545b) passed in 26.0s real, 9m0s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790839629
+receiver: 2026/12/16 06:56:47.723687 round 2: advance: the largest shard, 2 commits, passed (run gh-nested-r002-n02); verified-green moves to cf0545b
+receiver: 2026/12/16 06:56:47.723699 round 2: requeue: 3 commit(s) after cf0545b stay pending for the next round
+receiver: 2026/12/16 06:56:48.225832 round 3: plan: 3 pending on top of cf0545b, nested strategy: run shards of 3 (73761d0..0d62227), 2 (73761d0..1842dd6), 1 (73761d0..73761d0) commits
+receiver: 2026/12/16 06:56:53.404312 queued: push to lab/gh-nested queued 1 commit(s); 4 pending
+receiver: 2026/12/16 06:57:05.114425 queued: push to lab/gh-nested queued 1 commit(s); 5 pending
+receiver: 2026/12/16 06:57:16.524405 queued: push to lab/gh-nested queued 1 commit(s); 6 pending
+receiver: 2026/12/16 06:57:21.659371 round 3: run gh-nested-r003-n03 (3 commits at 0d62227) failed in 30.0s real, 9m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790936617
+receiver: 2026/12/16 06:57:21.706910 round 3: run gh-nested-r003-n02 (2 commits at 1842dd6) passed in 29.0s real, 9m0s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790936626
+receiver: 2026/12/16 06:57:26.951872 round 3: run gh-nested-r003-n01 (1 commits at 73761d0) passed in 32.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790936587
+receiver: 2026/12/16 06:57:26.951904 round 3: fallback: shard of 3 commits failed, so fall back to the largest passing shard, 2 commits (run gh-nested-r003-n02); verified-green moves to 1842dd6
+receiver: 2026/12/16 06:57:26.951911 round 3: requeue: 4 commit(s) after 1842dd6 stay pending for the next round
+receiver: 2026/12/16 06:57:27.454059 round 4: plan: 4 pending on top of 1842dd6, nested strategy: run shards of 4 (0d62227..38fa469), 2 (0d62227..7585d42), 1 (0d62227..0d62227) commits
+receiver: 2026/12/16 06:57:27.937152 queued: push to lab/gh-nested queued 1 commit(s); 5 pending
+receiver: 2026/12/16 06:57:39.316118 queued: push to lab/gh-nested queued 1 commit(s); 6 pending
+receiver: 2026/12/16 06:57:50.869689 queued: push to lab/gh-nested queued 1 commit(s); 7 pending
+receiver: 2026/12/16 06:57:55.747125 round 4: run gh-nested-r004-n02 (2 commits at 7585d42) passed in 26.0s real, 9m0s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791048126
+receiver: 2026/12/16 06:57:56.290886 round 4: run gh-nested-r004-n01 (1 commits at 0d62227) passed in 26.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791048158
+receiver: 2026/12/16 06:58:02.194475 queued: push to lab/gh-nested queued 1 commit(s); 8 pending
+receiver: 2026/12/16 06:58:06.135087 round 4: run gh-nested-r004-n04 (4 commits at 38fa469) passed in 32.0s real, 10m0s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791048269
+receiver: 2026/12/16 06:58:06.135111 round 4: advance: the largest shard, 4 commits, passed (run gh-nested-r004-n04); verified-green moves to 38fa469
+receiver: 2026/12/16 06:58:06.135119 round 4: requeue: 4 commit(s) after 38fa469 stay pending for the next round
+receiver: 2026/12/16 06:58:06.635618 round 5: plan: 4 pending on top of 38fa469, nested strategy: run shards of 4 (dd83008..ccb45ed), 2 (dd83008..cfbed3c), 1 (dd83008..dd83008) commits
+receiver: 2026/12/16 06:58:13.744111 queued: push to lab/gh-nested queued 1 commit(s); 5 pending
+receiver: 2026/12/16 06:58:25.091773 queued: push to lab/gh-nested queued 1 commit(s); 6 pending
+receiver: 2026/12/16 06:58:36.777442 queued: push to lab/gh-nested queued 1 commit(s); 7 pending
+receiver: 2026/12/16 06:58:40.087938 round 5: run gh-nested-r005-n04 (4 commits at ccb45ed) passed in 27.0s real, 10m0s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791155303
+receiver: 2026/12/16 06:58:40.102448 round 5: run gh-nested-r005-n02 (2 commits at cfbed3c) passed in 27.0s real, 9m0s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791155306
+receiver: 2026/12/16 06:58:40.266498 round 5: run gh-nested-r005-n01 (1 commits at dd83008) passed in 27.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791155170
+receiver: 2026/12/16 06:58:40.266524 round 5: advance: the largest shard, 4 commits, passed (run gh-nested-r005-n04); verified-green moves to ccb45ed
+receiver: 2026/12/16 06:58:40.266533 round 5: requeue: 3 commit(s) after ccb45ed stay pending for the next round
+receiver: 2026/12/16 06:58:40.768610 round 6: plan: 3 pending on top of ccb45ed, nested strategy: run shards of 3 (13230c8..7dd433a), 2 (13230c8..cc0178a), 1 (13230c8..13230c8) commits
+receiver: 2026/12/16 06:59:09.450389 round 6: run gh-nested-r006-n01 (1 commits at 13230c8) passed in 22.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791248992
+receiver: 2026/12/16 06:59:14.362005 round 6: run gh-nested-r006-n02 (2 commits at cc0178a) passed in 28.0s real, 9m0s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791248567
+receiver: 2026/12/16 06:59:14.503728 round 6: run gh-nested-r006-n03 (3 commits at 7dd433a) passed in 27.0s real, 9m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791248629
+receiver: 2026/12/16 06:59:14.503756 round 6: advance: the largest shard, 3 commits, passed (run gh-nested-r006-n03); verified-green moves to 7dd433a
+
+==> scheduler.log <==
+scheduler: 2026/12/16 06:55:34.388283 listening on 127.0.0.1:54985, executor github, concurrency 4
+scheduler: 2026/12/16 06:55:44.960007 queued gh-nested-r001-n01: 1 commit(s) at d07d78a on 6555007
+scheduler: 2026/12/16 06:55:44.960058 start gh-nested-r001-n01 on github (1 running)
+scheduler: 2026/12/16 06:56:13.608311 done gh-nested-r001-n01: passed in 24.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790755226
+scheduler: 2026/12/16 06:56:14.118765 queued gh-nested-r002-n02: 2 commit(s) at cf0545b on d07d78a
+scheduler: 2026/12/16 06:56:14.118885 start gh-nested-r002-n02 on github (1 running)
+scheduler: 2026/12/16 06:56:14.119433 queued gh-nested-r002-n01: 1 commit(s) at 42a6c63 on d07d78a
+scheduler: 2026/12/16 06:56:14.119475 start gh-nested-r002-n01 on github (2 running)
+scheduler: 2026/12/16 06:56:42.508134 done gh-nested-r002-n01: passed in 24.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790839612
+scheduler: 2026/12/16 06:56:47.723373 done gh-nested-r002-n02: passed in 26.0s real, 540s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790839629
+scheduler: 2026/12/16 06:56:48.232790 queued gh-nested-r003-n02: 2 commit(s) at 1842dd6 on cf0545b
+scheduler: 2026/12/16 06:56:48.232821 queued gh-nested-r003-n01: 1 commit(s) at 73761d0 on cf0545b
+scheduler: 2026/12/16 06:56:48.232846 start gh-nested-r003-n02 on github (1 running)
+scheduler: 2026/12/16 06:56:48.232848 start gh-nested-r003-n01 on github (2 running)
+scheduler: 2026/12/16 06:56:48.233054 queued gh-nested-r003-n03: 3 commit(s) at 0d62227 on cf0545b
+scheduler: 2026/12/16 06:56:48.233076 start gh-nested-r003-n03 on github (3 running)
+scheduler: 2026/12/16 06:57:21.659145 done gh-nested-r003-n03: failed in 30.0s real, 570s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790936617
+scheduler: 2026/12/16 06:57:21.706700 done gh-nested-r003-n02: passed in 29.0s real, 540s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790936626
+scheduler: 2026/12/16 06:57:26.951670 done gh-nested-r003-n01: passed in 32.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49790936587
+scheduler: 2026/12/16 06:57:27.461050 queued gh-nested-r004-n02: 2 commit(s) at 7585d42 on 1842dd6
+scheduler: 2026/12/16 06:57:27.461118 queued gh-nested-r004-n01: 1 commit(s) at 0d62227 on 1842dd6
+scheduler: 2026/12/16 06:57:27.461159 start gh-nested-r004-n02 on github (1 running)
+scheduler: 2026/12/16 06:57:27.461192 start gh-nested-r004-n01 on github (2 running)
+scheduler: 2026/12/16 06:57:27.461544 queued gh-nested-r004-n04: 4 commit(s) at 38fa469 on 1842dd6
+scheduler: 2026/12/16 06:57:27.461630 start gh-nested-r004-n04 on github (3 running)
+scheduler: 2026/12/16 06:57:55.746845 done gh-nested-r004-n02: passed in 26.0s real, 540s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791048126
+scheduler: 2026/12/16 06:57:56.290641 done gh-nested-r004-n01: passed in 26.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791048158
+scheduler: 2026/12/16 06:58:06.134855 done gh-nested-r004-n04: passed in 32.0s real, 600s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791048269
+scheduler: 2026/12/16 06:58:06.641953 queued gh-nested-r005-n04: 4 commit(s) at ccb45ed on 38fa469
+scheduler: 2026/12/16 06:58:06.641992 queued gh-nested-r005-n01: 1 commit(s) at dd83008 on 38fa469
+scheduler: 2026/12/16 06:58:06.642053 start gh-nested-r005-n01 on github (1 running)
+scheduler: 2026/12/16 06:58:06.642061 queued gh-nested-r005-n02: 2 commit(s) at cfbed3c on 38fa469
+scheduler: 2026/12/16 06:58:06.642119 start gh-nested-r005-n04 on github (2 running)
+scheduler: 2026/12/16 06:58:06.642145 start gh-nested-r005-n02 on github (3 running)
+scheduler: 2026/12/16 06:58:40.087723 done gh-nested-r005-n04: passed in 27.0s real, 600s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791155303
+scheduler: 2026/12/16 06:58:40.102302 done gh-nested-r005-n02: passed in 27.0s real, 540s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791155306
+scheduler: 2026/12/16 06:58:40.266283 done gh-nested-r005-n01: passed in 27.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791155170
+scheduler: 2026/12/16 06:58:40.774710 queued gh-nested-r006-n01: 1 commit(s) at 13230c8 on ccb45ed
+scheduler: 2026/12/16 06:58:40.774742 queued gh-nested-r006-n02: 2 commit(s) at cc0178a on ccb45ed
+scheduler: 2026/12/16 06:58:40.774795 start gh-nested-r006-n01 on github (1 running)
+scheduler: 2026/12/16 06:58:40.774804 start gh-nested-r006-n02 on github (2 running)
+scheduler: 2026/12/16 06:58:40.774847 queued gh-nested-r006-n03: 3 commit(s) at 7dd433a on ccb45ed
+scheduler: 2026/12/16 06:58:40.774872 start gh-nested-r006-n03 on github (3 running)
+scheduler: 2026/12/16 06:59:09.450191 done gh-nested-r006-n01: passed in 22.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791248992
+scheduler: 2026/12/16 06:59:14.361670 done gh-nested-r006-n02: passed in 28.0s real, 540s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791248567
+scheduler: 2026/12/16 06:59:14.503506 done gh-nested-r006-n03: passed in 27.0s real, 570s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791248629
+
+==> forward.log <==
+Forwarding Webhook events from GitHub...
+

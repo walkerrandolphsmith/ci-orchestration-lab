@@ -1,0 +1,1124 @@
+==> local-serial-r001-n01 (round 1, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r001-n01 f6ef58e3264f254887b114b04e884f254292a881
+Preparing worktree (detached HEAD f6ef58e)
+HEAD is now at f6ef58e change c0001
+pipeline: f6ef58e against base 7efb008: changes c0001
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0001
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0001 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r001-n01 verified 1 change(s): modeled 8m30s, real 2.565s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.666s
+$ git worktree remove --force $WORK/worktrees/local-serial-r001-n01
+
+==> local-serial-r002-n01 (round 2, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r002-n01 64e42dc533592d987b384f37da086c9ffbd5449b
+Preparing worktree (detached HEAD 64e42dc)
+HEAD is now at 64e42dc change c0002
+pipeline: 64e42dc against base f6ef58e: changes c0002
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0002
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0002 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r002-n01 verified 1 change(s): modeled 8m30s, real 2.564s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.658s
+$ git worktree remove --force $WORK/worktrees/local-serial-r002-n01
+
+==> local-serial-r003-n01 (round 3, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r003-n01 4a1f2dfb970643027d99d72931e166e25506d653
+Preparing worktree (detached HEAD 4a1f2df)
+HEAD is now at 4a1f2df change c0003
+pipeline: 4a1f2df against base 64e42dc: changes c0003
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0003
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0003 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r003-n01 verified 1 change(s): modeled 8m30s, real 2.567s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.672s
+$ git worktree remove --force $WORK/worktrees/local-serial-r003-n01
+
+==> local-serial-r004-n01 (round 4, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r004-n01 b12404cf7e5a3310a36e51b094d224430ef15e87
+Preparing worktree (detached HEAD b12404c)
+HEAD is now at b12404c change c0004
+pipeline: b12404c against base 4a1f2df: changes c0004
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0004
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0004 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r004-n01 verified 1 change(s): modeled 8m30s, real 2.568s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.670s
+$ git worktree remove --force $WORK/worktrees/local-serial-r004-n01
+
+==> local-serial-r005-n01 (round 5, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r005-n01 589f24b126863308c7cd6f6459e71eead9bf2539
+Preparing worktree (detached HEAD 589f24b)
+HEAD is now at 589f24b change c0005
+pipeline: 589f24b against base b12404c: changes c0005
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0005
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0005 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r005-n01 verified 1 change(s): modeled 8m30s, real 2.565s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.681s
+$ git worktree remove --force $WORK/worktrees/local-serial-r005-n01
+
+==> local-serial-r006-n01 (round 6, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r006-n01 82d63dfe7dd7e234da9d2d33154b59fa36e1ebd3
+Preparing worktree (detached HEAD 82d63df)
+HEAD is now at 82d63df change c0006
+pipeline: 82d63df against base 589f24b: changes c0006
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0006
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0006 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r006-n01 verified 1 change(s): modeled 8m30s, real 2.569s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.666s
+$ git worktree remove --force $WORK/worktrees/local-serial-r006-n01
+
+==> local-serial-r007-n01 (round 7, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r007-n01 4f178bda1fcdf8d51de69a7cc0fe80672dac09ac
+Preparing worktree (detached HEAD 4f178bd)
+HEAD is now at 4f178bd change c0007
+pipeline: 4f178bd against base 82d63df: changes c0007
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0007
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0007 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r007-n01 verified 1 change(s): modeled 8m30s, real 2.565s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.667s
+$ git worktree remove --force $WORK/worktrees/local-serial-r007-n01
+
+==> local-serial-r008-n01 (round 8, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r008-n01 0338139a1b614d6e300be980c8cee7c986e4aa27
+Preparing worktree (detached HEAD 0338139)
+HEAD is now at 0338139 change c0008
+pipeline: 0338139 against base 4f178bd: changes c0008
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0008
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0008 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r008-n01 verified 1 change(s): modeled 8m30s, real 2.565s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.641s
+$ git worktree remove --force $WORK/worktrees/local-serial-r008-n01
+
+==> local-serial-r009-n01 (round 9, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r009-n01 40e0e6466629c8635da07f618ebc45aebbba61d0
+Preparing worktree (detached HEAD 40e0e64)
+HEAD is now at 40e0e64 change c0009
+pipeline: 40e0e64 against base 0338139: changes c0009
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0009
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0009 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.91s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r009-n01 verified 1 change(s): modeled 8m30s, real 2.57s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.670s
+$ git worktree remove --force $WORK/worktrees/local-serial-r009-n01
+
+==> local-serial-r010-n01 (round 10, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r010-n01 ac74d6bd220eb8fc9b64de0de3839d1d5789894c
+Preparing worktree (detached HEAD ac74d6b)
+HEAD is now at ac74d6b change c0010
+pipeline: ac74d6b against base 40e0e64: changes c0010
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0010
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0010 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.91s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.61s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r010-n01 verified 1 change(s): modeled 8m30s, real 2.571s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.681s
+$ git worktree remove --force $WORK/worktrees/local-serial-r010-n01
+
+==> local-serial-r011-n01 (round 11, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r011-n01 2e913289578987e22be7984625bcff5bcc5af622
+Preparing worktree (detached HEAD 2e91328)
+HEAD is now at 2e91328 change c0011
+pipeline: 2e91328 against base ac74d6b: changes c0011
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0011
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0011 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.61s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r011-n01 verified 1 change(s): modeled 8m30s, real 2.573s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.681s
+$ git worktree remove --force $WORK/worktrees/local-serial-r011-n01
+
+==> local-serial-r012-n01 (round 12, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r012-n01 ffdf54878161b34ff3f8971d73bada7c0cf62577
+Preparing worktree (detached HEAD ffdf548)
+HEAD is now at ffdf548 change c0012
+pipeline: ffdf548 against base 2e91328: changes c0012
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0012
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0012 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r012-n01 verified 1 change(s): modeled 8m30s, real 2.57s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.664s
+$ git worktree remove --force $WORK/worktrees/local-serial-r012-n01
+
+==> local-serial-r013-n01 (round 13, 1 commit, failed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r013-n01 a2e37b5117249a24cc622cfbcdf22ff0706b5058
+Preparing worktree (detached HEAD a2e37b5)
+HEAD is now at a2e37b5 change c0013
+pipeline: a2e37b5 against base ffdf548: changes c0013
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0013
+    changes_test.go:150: settlement for c0013 not confirmed within 50ms (flaky: the worker was busy)
+--- FAIL: TestChangeVerification (0.20s)
+    --- FAIL: TestChangeVerification/c0013 (0.20s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+FAIL
+lab: run local-serial-r013-n01 verified 1 change(s): modeled 8m30s, real 2.614s (scale 0.005)
+FAIL	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.715s
+FAIL
+$ git worktree remove --force $WORK/worktrees/local-serial-r013-n01
+
+==> local-serial-r014-n01 (round 14, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r014-n01 a2e37b5117249a24cc622cfbcdf22ff0706b5058
+Preparing worktree (detached HEAD a2e37b5)
+HEAD is now at a2e37b5 change c0013
+pipeline: a2e37b5 against base ffdf548: changes c0013
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0013
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0013 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.61s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r014-n01 verified 1 change(s): modeled 8m30s, real 2.571s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.672s
+$ git worktree remove --force $WORK/worktrees/local-serial-r014-n01
+
+==> local-serial-r015-n01 (round 15, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r015-n01 3ba029d8a82bc9576407037c056ba2a1d47a75c9
+Preparing worktree (detached HEAD 3ba029d)
+HEAD is now at 3ba029d change c0014
+pipeline: 3ba029d against base a2e37b5: changes c0014
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0014
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0014 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r015-n01 verified 1 change(s): modeled 8m30s, real 2.568s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.672s
+$ git worktree remove --force $WORK/worktrees/local-serial-r015-n01
+
+==> local-serial-r016-n01 (round 16, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r016-n01 ce8f308977f25e78b80d7a336d2a628f1ad2d4d5
+Preparing worktree (detached HEAD ce8f308)
+HEAD is now at ce8f308 change c0015
+pipeline: ce8f308 against base 3ba029d: changes c0015
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0015
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0015 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r016-n01 verified 1 change(s): modeled 8m30s, real 2.572s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.671s
+$ git worktree remove --force $WORK/worktrees/local-serial-r016-n01
+
+==> local-serial-r017-n01 (round 17, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r017-n01 a765cedd7c9912b14ceaa51fc2741ff59a1b3589
+Preparing worktree (detached HEAD a765ced)
+HEAD is now at a765ced change c0016
+pipeline: a765ced against base ce8f308: changes c0016
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0016
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0016 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.91s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.61s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r017-n01 verified 1 change(s): modeled 8m30s, real 2.582s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.685s
+$ git worktree remove --force $WORK/worktrees/local-serial-r017-n01
+
+==> local-serial-r018-n01 (round 18, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r018-n01 0f5c7d37b180497504ea0a0cd4828f56d4634406
+Preparing worktree (detached HEAD 0f5c7d3)
+HEAD is now at 0f5c7d3 change c0017
+pipeline: 0f5c7d3 against base a765ced: changes c0017
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0017
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0017 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r018-n01 verified 1 change(s): modeled 8m30s, real 2.567s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.661s
+$ git worktree remove --force $WORK/worktrees/local-serial-r018-n01
+
+==> local-serial-r019-n01 (round 19, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r019-n01 33fbca43c5765e01345734c67e14bc628755811d
+Preparing worktree (detached HEAD 33fbca4)
+HEAD is now at 33fbca4 change c0018
+pipeline: 33fbca4 against base 0f5c7d3: changes c0018
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0018
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0018 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.91s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.61s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r019-n01 verified 1 change(s): modeled 8m30s, real 2.573s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.687s
+$ git worktree remove --force $WORK/worktrees/local-serial-r019-n01
+
+==> local-serial-r020-n01 (round 20, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r020-n01 fea451fc78bb7bf67bb299350c5f443363f7c43b
+Preparing worktree (detached HEAD fea451f)
+HEAD is now at fea451f change c0019
+pipeline: fea451f against base 33fbca4: changes c0019
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0019
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0019 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.61s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r020-n01 verified 1 change(s): modeled 8m30s, real 2.573s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.672s
+$ git worktree remove --force $WORK/worktrees/local-serial-r020-n01
+
+==> local-serial-r021-n01 (round 21, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r021-n01 ba794832302ebc78aefde0b3ae424ab595e29670
+Preparing worktree (detached HEAD ba79483)
+HEAD is now at ba79483 change c0020
+pipeline: ba79483 against base fea451f: changes c0020
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0020
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0020 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.61s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r021-n01 verified 1 change(s): modeled 8m30s, real 2.572s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.675s
+$ git worktree remove --force $WORK/worktrees/local-serial-r021-n01
+
+==> local-serial-r022-n01 (round 22, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r022-n01 34bf72de193c0ce7b31d466ee2f0241ff1f45f64
+Preparing worktree (detached HEAD 34bf72d)
+HEAD is now at 34bf72d change c0021
+pipeline: 34bf72d against base ba79483: changes c0021
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0021
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0021 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r022-n01 verified 1 change(s): modeled 8m30s, real 2.571s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.668s
+$ git worktree remove --force $WORK/worktrees/local-serial-r022-n01
+
+==> local-serial-r023-n01 (round 23, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r023-n01 407000855dbbfc1b97a5de4b9376775e5c985f7e
+Preparing worktree (detached HEAD 4070008)
+HEAD is now at 4070008 change c0022
+pipeline: 4070008 against base 34bf72d: changes c0022
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0022
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0022 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r023-n01 verified 1 change(s): modeled 8m30s, real 2.568s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.646s
+$ git worktree remove --force $WORK/worktrees/local-serial-r023-n01
+
+==> local-serial-r024-n01 (round 24, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r024-n01 7e816b8e41fe0523a4f136517b331ca4d0e792e0
+Preparing worktree (detached HEAD 7e816b8)
+HEAD is now at 7e816b8 change c0023
+pipeline: 7e816b8 against base 4070008: changes c0023
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0023
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0023 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r024-n01 verified 1 change(s): modeled 8m30s, real 2.57s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.663s
+$ git worktree remove --force $WORK/worktrees/local-serial-r024-n01
+
+==> local-serial-r025-n01 (round 25, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r025-n01 5c7fcd601cc8a449b06c18d6907326544a6826b7
+Preparing worktree (detached HEAD 5c7fcd6)
+HEAD is now at 5c7fcd6 change c0024
+pipeline: 5c7fcd6 against base 7e816b8: changes c0024
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0024
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0024 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.91s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r025-n01 verified 1 change(s): modeled 8m30s, real 2.575s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.665s
+$ git worktree remove --force $WORK/worktrees/local-serial-r025-n01
+
+==> local-serial-r026-n01 (round 26, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r026-n01 12325ed3e3216ce6ace8c8794ac231487a6b089c
+Preparing worktree (detached HEAD 12325ed)
+HEAD is now at 12325ed change c0025
+pipeline: 12325ed against base 5c7fcd6: changes c0025
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0025
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0025 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r026-n01 verified 1 change(s): modeled 8m30s, real 2.571s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.676s
+$ git worktree remove --force $WORK/worktrees/local-serial-r026-n01
+
+==> local-serial-r027-n01 (round 27, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r027-n01 8f0c6728ffd81e807519b5efd5382531d378b51e
+Preparing worktree (detached HEAD 8f0c672)
+HEAD is now at 8f0c672 change c0026
+pipeline: 8f0c672 against base 12325ed: changes c0026
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0026
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0026 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.91s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r027-n01 verified 1 change(s): modeled 8m30s, real 2.569s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.668s
+$ git worktree remove --force $WORK/worktrees/local-serial-r027-n01
+
+==> local-serial-r028-n01 (round 28, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r028-n01 1bb7cd68e2e43ed8047d3f73ebb2421324593c56
+Preparing worktree (detached HEAD 1bb7cd6)
+HEAD is now at 1bb7cd6 change c0027
+pipeline: 1bb7cd6 against base 8f0c672: changes c0027
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0027
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0027 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r028-n01 verified 1 change(s): modeled 8m30s, real 2.566s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.645s
+$ git worktree remove --force $WORK/worktrees/local-serial-r028-n01
+
+==> local-serial-r029-n01 (round 29, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r029-n01 8d3e9f4ac6541e632da12faa121e0dae0cd0b87c
+Preparing worktree (detached HEAD 8d3e9f4)
+HEAD is now at 8d3e9f4 change c0028
+pipeline: 8d3e9f4 against base 1bb7cd6: changes c0028
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0028
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0028 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r029-n01 verified 1 change(s): modeled 8m30s, real 2.565s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.669s
+$ git worktree remove --force $WORK/worktrees/local-serial-r029-n01
+
+==> local-serial-r030-n01 (round 30, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r030-n01 1b4381f0bbb7cc81527b5030cb10b799015de1e0
+Preparing worktree (detached HEAD 1b4381f)
+HEAD is now at 1b4381f change c0029
+pipeline: 1b4381f against base 8d3e9f4: changes c0029
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0029
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0029 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r030-n01 verified 1 change(s): modeled 8m30s, real 2.568s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.660s
+$ git worktree remove --force $WORK/worktrees/local-serial-r030-n01
+
+==> local-serial-r031-n01 (round 31, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r031-n01 0eaab9921db286f0c72a0a203d79b6ad73d2ae86
+Preparing worktree (detached HEAD 0eaab99)
+HEAD is now at 0eaab99 change c0030
+pipeline: 0eaab99 against base 1b4381f: changes c0030
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0030
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0030 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r031-n01 verified 1 change(s): modeled 8m30s, real 2.574s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.654s
+$ git worktree remove --force $WORK/worktrees/local-serial-r031-n01
+
+==> local-serial-r032-n01 (round 32, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r032-n01 afa02d1aad14c9d91ef2e8dcab62bd902032988d
+Preparing worktree (detached HEAD afa02d1)
+HEAD is now at afa02d1 change c0031
+pipeline: afa02d1 against base 0eaab99: changes c0031
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0031
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0031 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.91s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r032-n01 verified 1 change(s): modeled 8m30s, real 2.571s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.669s
+$ git worktree remove --force $WORK/worktrees/local-serial-r032-n01
+
+==> local-serial-r033-n01 (round 33, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-serial-r033-n01 99511f9a088b0c42e154ce433ac14280d6b812bf
+Preparing worktree (detached HEAD 99511f9)
+HEAD is now at 99511f9 change c0032
+pipeline: 99511f9 against base afa02d1: changes c0032
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0032
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0032 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-serial-r033-n01 verified 1 change(s): modeled 8m30s, real 2.571s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.655s
+$ git worktree remove --force $WORK/worktrees/local-serial-r033-n01
+

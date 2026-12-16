@@ -1,0 +1,74 @@
+# The pipeline under orchestration. Nothing triggers it but the scheduler,
+# which dispatches it with workflow_dispatch: one run per shard, at the
+# shard's last commit, against the last verified-green commit. It runs the
+# same script as the local executor and uploads the subject's report.
+name: orchestrated
+run-name: "${{ inputs.run_id }} at ${{ inputs.sha }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      sha:
+        description: Commit to test (the last commit of the shard)
+        required: true
+        type: string
+      base_sha:
+        description: Last verified-green commit; the run verifies the changes after it
+        required: false
+        type: string
+        default: ""
+      run_id:
+        description: Run id from the receiver; names the run and its artifact
+        required: true
+        type: string
+      time_scale:
+        description: Real seconds per modeled second (LAB_TIME_SCALE)
+        required: false
+        type: string
+        default: "0.005"
+      flake_rate:
+        description: Chance that one change's test flakes (LAB_FLAKE_RATE)
+        required: false
+        type: string
+        default: "0"
+      flake_seed:
+        description: Seed for the flake draws (LAB_FLAKE_SEED)
+        required: false
+        type: string
+        default: lab
+
+permissions:
+  contents: read
+
+jobs:
+  pipeline:
+    name: pipeline
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: subject/go.mod
+          cache: false
+      - name: Run the subject's pipeline
+        env:
+          BASE_SHA: ${{ inputs.base_sha }}
+          LAB_RUN_ID: ${{ inputs.run_id }}
+          LAB_TIME_SCALE: ${{ inputs.time_scale }}
+          LAB_FLAKE_RATE: ${{ inputs.flake_rate }}
+          LAB_FLAKE_SEED: ${{ inputs.flake_seed }}
+          LAB_REPORT: ${{ github.workspace }}/dist/report.json
+        run: subject/ci/pipeline.sh "$BASE_SHA"
+      - name: Upload the report
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: report-${{ inputs.run_id }}
+          path: dist/report.json
+          retention-days: 30
+          if-no-files-found: warn

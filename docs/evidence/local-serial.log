@@ -1,0 +1,268 @@
+==> receiver.log <==
+receiver: 2026/12/16 05:50:19.815201 listening on 127.0.0.1:53206 for pushes to lab/local-serial, strategy serial, scheduler http://127.0.0.1:53207
+receiver: 2026/12/16 05:50:19.964084 baseline: first push seen: 7efb008 is the starting verified-green point
+receiver: 2026/12/16 05:50:19.964102 queued: push to lab/local-serial queued 1 commit(s); 1 pending
+receiver: 2026/12/16 05:50:20.315342 round 1: plan: 1 pending on top of 7efb008, serial strategy: run shards of 1 (f6ef58e..f6ef58e) commits
+receiver: 2026/12/16 05:50:20.559543 queued: push to lab/local-serial queued 1 commit(s); 2 pending
+receiver: 2026/12/16 05:50:21.159550 queued: push to lab/local-serial queued 1 commit(s); 3 pending
+receiver: 2026/12/16 05:50:21.763665 queued: push to lab/local-serial queued 1 commit(s); 4 pending
+receiver: 2026/12/16 05:50:22.351313 queued: push to lab/local-serial queued 1 commit(s); 5 pending
+receiver: 2026/12/16 05:50:22.939676 queued: push to lab/local-serial queued 1 commit(s); 6 pending
+receiver: 2026/12/16 05:50:23.243630 round 1: run local-serial-r001-n01 (1 commits at f6ef58e) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r001-n01.log
+receiver: 2026/12/16 05:50:23.243655 round 1: advance: the only shard, 1 commit, passed (run local-serial-r001-n01); verified-green moves to f6ef58e
+receiver: 2026/12/16 05:50:23.243662 round 1: requeue: 5 commit(s) after f6ef58e stay pending for the next round
+receiver: 2026/12/16 05:50:23.445837 round 2: plan: 5 pending on top of f6ef58e, serial strategy: run shards of 1 (64e42dc..64e42dc) commits
+receiver: 2026/12/16 05:50:23.532041 queued: push to lab/local-serial queued 1 commit(s); 6 pending
+receiver: 2026/12/16 05:50:24.118269 queued: push to lab/local-serial queued 1 commit(s); 7 pending
+receiver: 2026/12/16 05:50:24.727430 queued: push to lab/local-serial queued 1 commit(s); 8 pending
+receiver: 2026/12/16 05:50:25.343510 queued: push to lab/local-serial queued 1 commit(s); 9 pending
+receiver: 2026/12/16 05:50:25.944632 queued: push to lab/local-serial queued 1 commit(s); 10 pending
+receiver: 2026/12/16 05:50:26.366897 round 2: run local-serial-r002-n01 (1 commits at 64e42dc) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r002-n01.log
+receiver: 2026/12/16 05:50:26.366933 round 2: advance: the only shard, 1 commit, passed (run local-serial-r002-n01); verified-green moves to 64e42dc
+receiver: 2026/12/16 05:50:26.366946 round 2: requeue: 9 commit(s) after 64e42dc stay pending for the next round
+receiver: 2026/12/16 05:50:26.459458 round 3: plan: 9 pending on top of 64e42dc, serial strategy: run shards of 1 (4a1f2df..4a1f2df) commits
+receiver: 2026/12/16 05:50:26.547507 queued: push to lab/local-serial queued 1 commit(s); 10 pending
+receiver: 2026/12/16 05:50:27.139337 queued: push to lab/local-serial queued 1 commit(s); 11 pending
+receiver: 2026/12/16 05:50:27.733860 queued: push to lab/local-serial queued 1 commit(s); 12 pending
+receiver: 2026/12/16 05:50:28.338522 queued: push to lab/local-serial queued 1 commit(s); 13 pending
+receiver: 2026/12/16 05:50:28.941409 queued: push to lab/local-serial queued 1 commit(s); 14 pending
+receiver: 2026/12/16 05:50:29.378297 round 3: run local-serial-r003-n01 (1 commits at 4a1f2df) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r003-n01.log
+receiver: 2026/12/16 05:50:29.378326 round 3: advance: the only shard, 1 commit, passed (run local-serial-r003-n01); verified-green moves to 4a1f2df
+receiver: 2026/12/16 05:50:29.378333 round 3: requeue: 13 commit(s) after 4a1f2df stay pending for the next round
+receiver: 2026/12/16 05:50:29.476741 round 4: plan: 13 pending on top of 4a1f2df, serial strategy: run shards of 1 (b12404c..b12404c) commits
+receiver: 2026/12/16 05:50:29.538325 queued: push to lab/local-serial queued 1 commit(s); 14 pending
+receiver: 2026/12/16 05:50:30.148837 queued: push to lab/local-serial queued 1 commit(s); 15 pending
+receiver: 2026/12/16 05:50:30.770588 queued: push to lab/local-serial queued 1 commit(s); 16 pending
+receiver: 2026/12/16 05:50:31.392906 queued: push to lab/local-serial queued 1 commit(s); 17 pending
+receiver: 2026/12/16 05:50:31.991680 queued: push to lab/local-serial queued 1 commit(s); 18 pending
+receiver: 2026/12/16 05:50:32.393302 round 4: run local-serial-r004-n01 (1 commits at b12404c) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r004-n01.log
+receiver: 2026/12/16 05:50:32.393318 round 4: advance: the only shard, 1 commit, passed (run local-serial-r004-n01); verified-green moves to b12404c
+receiver: 2026/12/16 05:50:32.393324 round 4: requeue: 17 commit(s) after b12404c stay pending for the next round
+receiver: 2026/12/16 05:50:32.499205 round 5: plan: 17 pending on top of b12404c, serial strategy: run shards of 1 (589f24b..589f24b) commits
+receiver: 2026/12/16 05:50:32.588994 queued: push to lab/local-serial queued 1 commit(s); 18 pending
+receiver: 2026/12/16 05:50:33.189892 queued: push to lab/local-serial queued 1 commit(s); 19 pending
+receiver: 2026/12/16 05:50:33.796246 queued: push to lab/local-serial queued 1 commit(s); 20 pending
+receiver: 2026/12/16 05:50:34.395473 queued: push to lab/local-serial queued 1 commit(s); 21 pending
+receiver: 2026/12/16 05:50:34.985527 queued: push to lab/local-serial queued 1 commit(s); 22 pending
+receiver: 2026/12/16 05:50:35.422937 round 5: run local-serial-r005-n01 (1 commits at 589f24b) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r005-n01.log
+receiver: 2026/12/16 05:50:35.422952 round 5: advance: the only shard, 1 commit, passed (run local-serial-r005-n01); verified-green moves to 589f24b
+receiver: 2026/12/16 05:50:35.422962 round 5: requeue: 21 commit(s) after 589f24b stay pending for the next round
+receiver: 2026/12/16 05:50:35.515638 round 6: plan: 21 pending on top of 589f24b, serial strategy: run shards of 1 (82d63df..82d63df) commits
+receiver: 2026/12/16 05:50:35.575368 queued: push to lab/local-serial queued 1 commit(s); 22 pending
+receiver: 2026/12/16 05:50:36.171292 queued: push to lab/local-serial queued 1 commit(s); 23 pending
+receiver: 2026/12/16 05:50:36.774944 queued: push to lab/local-serial queued 1 commit(s); 24 pending
+receiver: 2026/12/16 05:50:37.380107 queued: push to lab/local-serial queued 1 commit(s); 25 pending
+receiver: 2026/12/16 05:50:37.989429 queued: push to lab/local-serial queued 1 commit(s); 26 pending
+receiver: 2026/12/16 05:50:38.423420 round 6: run local-serial-r006-n01 (1 commits at 82d63df) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r006-n01.log
+receiver: 2026/12/16 05:50:38.423444 round 6: advance: the only shard, 1 commit, passed (run local-serial-r006-n01); verified-green moves to 82d63df
+receiver: 2026/12/16 05:50:38.423454 round 6: requeue: 25 commit(s) after 82d63df stay pending for the next round
+receiver: 2026/12/16 05:50:38.531287 round 7: plan: 25 pending on top of 82d63df, serial strategy: run shards of 1 (4f178bd..4f178bd) commits
+receiver: 2026/12/16 05:50:38.586552 queued: push to lab/local-serial queued 1 commit(s); 26 pending
+receiver: 2026/12/16 05:50:41.429657 round 7: run local-serial-r007-n01 (1 commits at 4f178bd) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r007-n01.log
+receiver: 2026/12/16 05:50:41.429676 round 7: advance: the only shard, 1 commit, passed (run local-serial-r007-n01); verified-green moves to 4f178bd
+receiver: 2026/12/16 05:50:41.429682 round 7: requeue: 25 commit(s) after 4f178bd stay pending for the next round
+receiver: 2026/12/16 05:50:41.931750 round 8: plan: 25 pending on top of 4f178bd, serial strategy: run shards of 1 (0338139..0338139) commits
+receiver: 2026/12/16 05:50:44.815773 round 8: run local-serial-r008-n01 (1 commits at 0338139) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r008-n01.log
+receiver: 2026/12/16 05:50:44.815799 round 8: advance: the only shard, 1 commit, passed (run local-serial-r008-n01); verified-green moves to 0338139
+receiver: 2026/12/16 05:50:44.815805 round 8: requeue: 24 commit(s) after 0338139 stay pending for the next round
+receiver: 2026/12/16 05:50:45.317944 round 9: plan: 24 pending on top of 0338139, serial strategy: run shards of 1 (40e0e64..40e0e64) commits
+receiver: 2026/12/16 05:50:48.260420 round 9: run local-serial-r009-n01 (1 commits at 40e0e64) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r009-n01.log
+receiver: 2026/12/16 05:50:48.260446 round 9: advance: the only shard, 1 commit, passed (run local-serial-r009-n01); verified-green moves to 40e0e64
+receiver: 2026/12/16 05:50:48.260457 round 9: requeue: 23 commit(s) after 40e0e64 stay pending for the next round
+receiver: 2026/12/16 05:50:48.761369 round 10: plan: 23 pending on top of 40e0e64, serial strategy: run shards of 1 (ac74d6b..ac74d6b) commits
+receiver: 2026/12/16 05:50:51.720870 round 10: run local-serial-r010-n01 (1 commits at ac74d6b) passed in 3.0s real, 8m30s modeled $WORK/runs/local-serial-r010-n01.log
+receiver: 2026/12/16 05:50:51.720894 round 10: advance: the only shard, 1 commit, passed (run local-serial-r010-n01); verified-green moves to ac74d6b
+receiver: 2026/12/16 05:50:51.720905 round 10: requeue: 22 commit(s) after ac74d6b stay pending for the next round
+receiver: 2026/12/16 05:50:52.223046 round 11: plan: 22 pending on top of ac74d6b, serial strategy: run shards of 1 (2e91328..2e91328) commits
+receiver: 2026/12/16 05:50:55.190707 round 11: run local-serial-r011-n01 (1 commits at 2e91328) passed in 3.0s real, 8m30s modeled $WORK/runs/local-serial-r011-n01.log
+receiver: 2026/12/16 05:50:55.190732 round 11: advance: the only shard, 1 commit, passed (run local-serial-r011-n01); verified-green moves to 2e91328
+receiver: 2026/12/16 05:50:55.190742 round 11: requeue: 21 commit(s) after 2e91328 stay pending for the next round
+receiver: 2026/12/16 05:50:55.691284 round 12: plan: 21 pending on top of 2e91328, serial strategy: run shards of 1 (ffdf548..ffdf548) commits
+receiver: 2026/12/16 05:50:58.633465 round 12: run local-serial-r012-n01 (1 commits at ffdf548) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r012-n01.log
+receiver: 2026/12/16 05:50:58.633493 round 12: advance: the only shard, 1 commit, passed (run local-serial-r012-n01); verified-green moves to ffdf548
+receiver: 2026/12/16 05:50:58.633503 round 12: requeue: 20 commit(s) after ffdf548 stay pending for the next round
+receiver: 2026/12/16 05:50:59.135002 round 13: plan: 20 pending on top of ffdf548, serial strategy: run shards of 1 (a2e37b5..a2e37b5) commits
+receiver: 2026/12/16 05:51:02.123045 round 13: run local-serial-r013-n01 (1 commits at a2e37b5) failed in 3.0s real, 8m30s modeled $WORK/runs/local-serial-r013-n01.log
+receiver: 2026/12/16 05:51:02.123062 round 13: requeue: every shard failed (1 commit), so no commit is verified and all are requeued (1 round(s) in a row)
+receiver: 2026/12/16 05:51:02.623996 round 14: plan: 20 pending on top of ffdf548, serial strategy: run shards of 1 (a2e37b5..a2e37b5) commits
+receiver: 2026/12/16 05:51:05.561819 round 14: run local-serial-r014-n01 (1 commits at a2e37b5) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r014-n01.log
+receiver: 2026/12/16 05:51:05.561834 round 14: advance: the only shard, 1 commit, passed (run local-serial-r014-n01); verified-green moves to a2e37b5
+receiver: 2026/12/16 05:51:05.561847 round 14: requeue: 19 commit(s) after a2e37b5 stay pending for the next round
+receiver: 2026/12/16 05:51:06.064035 round 15: plan: 19 pending on top of a2e37b5, serial strategy: run shards of 1 (3ba029d..3ba029d) commits
+receiver: 2026/12/16 05:51:09.016596 round 15: run local-serial-r015-n01 (1 commits at 3ba029d) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r015-n01.log
+receiver: 2026/12/16 05:51:09.016622 round 15: advance: the only shard, 1 commit, passed (run local-serial-r015-n01); verified-green moves to 3ba029d
+receiver: 2026/12/16 05:51:09.016635 round 15: requeue: 18 commit(s) after 3ba029d stay pending for the next round
+receiver: 2026/12/16 05:51:09.518812 round 16: plan: 18 pending on top of 3ba029d, serial strategy: run shards of 1 (ce8f308..ce8f308) commits
+receiver: 2026/12/16 05:51:12.478369 round 16: run local-serial-r016-n01 (1 commits at ce8f308) passed in 3.0s real, 8m30s modeled $WORK/runs/local-serial-r016-n01.log
+receiver: 2026/12/16 05:51:12.478394 round 16: advance: the only shard, 1 commit, passed (run local-serial-r016-n01); verified-green moves to ce8f308
+receiver: 2026/12/16 05:51:12.478406 round 16: requeue: 17 commit(s) after ce8f308 stay pending for the next round
+receiver: 2026/12/16 05:51:12.978856 round 17: plan: 17 pending on top of ce8f308, serial strategy: run shards of 1 (a765ced..a765ced) commits
+receiver: 2026/12/16 05:51:15.950213 round 17: run local-serial-r017-n01 (1 commits at a765ced) passed in 3.0s real, 8m30s modeled $WORK/runs/local-serial-r017-n01.log
+receiver: 2026/12/16 05:51:15.950234 round 17: advance: the only shard, 1 commit, passed (run local-serial-r017-n01); verified-green moves to a765ced
+receiver: 2026/12/16 05:51:15.950242 round 17: requeue: 16 commit(s) after a765ced stay pending for the next round
+receiver: 2026/12/16 05:51:16.452370 round 18: plan: 16 pending on top of a765ced, serial strategy: run shards of 1 (0f5c7d3..0f5c7d3) commits
+receiver: 2026/12/16 05:51:19.389497 round 18: run local-serial-r018-n01 (1 commits at 0f5c7d3) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r018-n01.log
+receiver: 2026/12/16 05:51:19.389515 round 18: advance: the only shard, 1 commit, passed (run local-serial-r018-n01); verified-green moves to 0f5c7d3
+receiver: 2026/12/16 05:51:19.389522 round 18: requeue: 15 commit(s) after 0f5c7d3 stay pending for the next round
+receiver: 2026/12/16 05:51:19.891663 round 19: plan: 15 pending on top of 0f5c7d3, serial strategy: run shards of 1 (33fbca4..33fbca4) commits
+receiver: 2026/12/16 05:51:22.858465 round 19: run local-serial-r019-n01 (1 commits at 33fbca4) passed in 3.0s real, 8m30s modeled $WORK/runs/local-serial-r019-n01.log
+receiver: 2026/12/16 05:51:22.858491 round 19: advance: the only shard, 1 commit, passed (run local-serial-r019-n01); verified-green moves to 33fbca4
+receiver: 2026/12/16 05:51:22.858500 round 19: requeue: 14 commit(s) after 33fbca4 stay pending for the next round
+receiver: 2026/12/16 05:51:23.359930 round 20: plan: 14 pending on top of 33fbca4, serial strategy: run shards of 1 (fea451f..fea451f) commits
+receiver: 2026/12/16 05:51:26.319541 round 20: run local-serial-r020-n01 (1 commits at fea451f) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r020-n01.log
+receiver: 2026/12/16 05:51:26.319567 round 20: advance: the only shard, 1 commit, passed (run local-serial-r020-n01); verified-green moves to fea451f
+receiver: 2026/12/16 05:51:26.319579 round 20: requeue: 13 commit(s) after fea451f stay pending for the next round
+receiver: 2026/12/16 05:51:26.821756 round 21: plan: 13 pending on top of fea451f, serial strategy: run shards of 1 (ba79483..ba79483) commits
+receiver: 2026/12/16 05:51:29.771037 round 21: run local-serial-r021-n01 (1 commits at ba79483) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r021-n01.log
+receiver: 2026/12/16 05:51:29.771077 round 21: advance: the only shard, 1 commit, passed (run local-serial-r021-n01); verified-green moves to ba79483
+receiver: 2026/12/16 05:51:29.771089 round 21: requeue: 12 commit(s) after ba79483 stay pending for the next round
+receiver: 2026/12/16 05:51:30.271902 round 22: plan: 12 pending on top of ba79483, serial strategy: run shards of 1 (34bf72d..34bf72d) commits
+receiver: 2026/12/16 05:51:33.217519 round 22: run local-serial-r022-n01 (1 commits at 34bf72d) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r022-n01.log
+receiver: 2026/12/16 05:51:33.217538 round 22: advance: the only shard, 1 commit, passed (run local-serial-r022-n01); verified-green moves to 34bf72d
+receiver: 2026/12/16 05:51:33.217548 round 22: requeue: 11 commit(s) after 34bf72d stay pending for the next round
+receiver: 2026/12/16 05:51:33.719621 round 23: plan: 11 pending on top of 34bf72d, serial strategy: run shards of 1 (4070008..4070008) commits
+receiver: 2026/12/16 05:51:36.627309 round 23: run local-serial-r023-n01 (1 commits at 4070008) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r023-n01.log
+receiver: 2026/12/16 05:51:36.627332 round 23: advance: the only shard, 1 commit, passed (run local-serial-r023-n01); verified-green moves to 4070008
+receiver: 2026/12/16 05:51:36.627340 round 23: requeue: 10 commit(s) after 4070008 stay pending for the next round
+receiver: 2026/12/16 05:51:37.127969 round 24: plan: 10 pending on top of 4070008, serial strategy: run shards of 1 (7e816b8..7e816b8) commits
+receiver: 2026/12/16 05:51:40.046013 round 24: run local-serial-r024-n01 (1 commits at 7e816b8) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r024-n01.log
+receiver: 2026/12/16 05:51:40.046027 round 24: advance: the only shard, 1 commit, passed (run local-serial-r024-n01); verified-green moves to 7e816b8
+receiver: 2026/12/16 05:51:40.046032 round 24: requeue: 9 commit(s) after 7e816b8 stay pending for the next round
+receiver: 2026/12/16 05:51:40.547377 round 25: plan: 9 pending on top of 7e816b8, serial strategy: run shards of 1 (5c7fcd6..5c7fcd6) commits
+receiver: 2026/12/16 05:51:43.452576 round 25: run local-serial-r025-n01 (1 commits at 5c7fcd6) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r025-n01.log
+receiver: 2026/12/16 05:51:43.452594 round 25: advance: the only shard, 1 commit, passed (run local-serial-r025-n01); verified-green moves to 5c7fcd6
+receiver: 2026/12/16 05:51:43.452602 round 25: requeue: 8 commit(s) after 5c7fcd6 stay pending for the next round
+receiver: 2026/12/16 05:51:43.952790 round 26: plan: 8 pending on top of 5c7fcd6, serial strategy: run shards of 1 (12325ed..12325ed) commits
+receiver: 2026/12/16 05:51:46.908314 round 26: run local-serial-r026-n01 (1 commits at 12325ed) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r026-n01.log
+receiver: 2026/12/16 05:51:46.908344 round 26: advance: the only shard, 1 commit, passed (run local-serial-r026-n01); verified-green moves to 12325ed
+receiver: 2026/12/16 05:51:46.908354 round 26: requeue: 7 commit(s) after 12325ed stay pending for the next round
+receiver: 2026/12/16 05:51:47.409280 round 27: plan: 7 pending on top of 12325ed, serial strategy: run shards of 1 (8f0c672..8f0c672) commits
+receiver: 2026/12/16 05:51:50.360429 round 27: run local-serial-r027-n01 (1 commits at 8f0c672) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r027-n01.log
+receiver: 2026/12/16 05:51:50.360467 round 27: advance: the only shard, 1 commit, passed (run local-serial-r027-n01); verified-green moves to 8f0c672
+receiver: 2026/12/16 05:51:50.360492 round 27: requeue: 6 commit(s) after 8f0c672 stay pending for the next round
+receiver: 2026/12/16 05:51:50.862566 round 28: plan: 6 pending on top of 8f0c672, serial strategy: run shards of 1 (1bb7cd6..1bb7cd6) commits
+receiver: 2026/12/16 05:51:53.775483 round 28: run local-serial-r028-n01 (1 commits at 1bb7cd6) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r028-n01.log
+receiver: 2026/12/16 05:51:53.775507 round 28: advance: the only shard, 1 commit, passed (run local-serial-r028-n01); verified-green moves to 1bb7cd6
+receiver: 2026/12/16 05:51:53.775514 round 28: requeue: 5 commit(s) after 1bb7cd6 stay pending for the next round
+receiver: 2026/12/16 05:51:54.276505 round 29: plan: 5 pending on top of 1bb7cd6, serial strategy: run shards of 1 (8d3e9f4..8d3e9f4) commits
+receiver: 2026/12/16 05:51:57.233305 round 29: run local-serial-r029-n01 (1 commits at 8d3e9f4) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r029-n01.log
+receiver: 2026/12/16 05:51:57.233331 round 29: advance: the only shard, 1 commit, passed (run local-serial-r029-n01); verified-green moves to 8d3e9f4
+receiver: 2026/12/16 05:51:57.233342 round 29: requeue: 4 commit(s) after 8d3e9f4 stay pending for the next round
+receiver: 2026/12/16 05:51:57.735502 round 30: plan: 4 pending on top of 8d3e9f4, serial strategy: run shards of 1 (1b4381f..1b4381f) commits
+receiver: 2026/12/16 05:52:00.667643 round 30: run local-serial-r030-n01 (1 commits at 1b4381f) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r030-n01.log
+receiver: 2026/12/16 05:52:00.667661 round 30: advance: the only shard, 1 commit, passed (run local-serial-r030-n01); verified-green moves to 1b4381f
+receiver: 2026/12/16 05:52:00.667667 round 30: requeue: 3 commit(s) after 1b4381f stay pending for the next round
+receiver: 2026/12/16 05:52:01.169815 round 31: plan: 3 pending on top of 1b4381f, serial strategy: run shards of 1 (0eaab99..0eaab99) commits
+receiver: 2026/12/16 05:52:04.099250 round 31: run local-serial-r031-n01 (1 commits at 0eaab99) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r031-n01.log
+receiver: 2026/12/16 05:52:04.099271 round 31: advance: the only shard, 1 commit, passed (run local-serial-r031-n01); verified-green moves to 0eaab99
+receiver: 2026/12/16 05:52:04.099278 round 31: requeue: 2 commit(s) after 0eaab99 stay pending for the next round
+receiver: 2026/12/16 05:52:04.601177 round 32: plan: 2 pending on top of 0eaab99, serial strategy: run shards of 1 (afa02d1..afa02d1) commits
+receiver: 2026/12/16 05:52:07.533922 round 32: run local-serial-r032-n01 (1 commits at afa02d1) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r032-n01.log
+receiver: 2026/12/16 05:52:07.533939 round 32: advance: the only shard, 1 commit, passed (run local-serial-r032-n01); verified-green moves to afa02d1
+receiver: 2026/12/16 05:52:07.533944 round 32: requeue: 1 commit(s) after afa02d1 stay pending for the next round
+receiver: 2026/12/16 05:52:08.035994 round 33: plan: 1 pending on top of afa02d1, serial strategy: run shards of 1 (99511f9..99511f9) commits
+receiver: 2026/12/16 05:52:10.955165 round 33: run local-serial-r033-n01 (1 commits at 99511f9) passed in 2.9s real, 8m30s modeled $WORK/runs/local-serial-r033-n01.log
+receiver: 2026/12/16 05:52:10.955185 round 33: advance: the only shard, 1 commit, passed (run local-serial-r033-n01); verified-green moves to 99511f9
+
+==> scheduler.log <==
+scheduler: 2026/12/16 05:50:19.818462 listening on 127.0.0.1:53207, executor local, concurrency 4
+scheduler: 2026/12/16 05:50:20.325073 queued local-serial-r001-n01: 1 commit(s) at f6ef58e on 7efb008
+scheduler: 2026/12/16 05:50:20.325128 start local-serial-r001-n01 on local (1 running)
+scheduler: 2026/12/16 05:50:23.243107 done local-serial-r001-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r001-n01.log
+scheduler: 2026/12/16 05:50:23.451737 queued local-serial-r002-n01: 1 commit(s) at 64e42dc on f6ef58e
+scheduler: 2026/12/16 05:50:23.451767 start local-serial-r002-n01 on local (1 running)
+scheduler: 2026/12/16 05:50:26.366662 done local-serial-r002-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r002-n01.log
+scheduler: 2026/12/16 05:50:26.465210 queued local-serial-r003-n01: 1 commit(s) at 4a1f2df on 64e42dc
+scheduler: 2026/12/16 05:50:26.465227 start local-serial-r003-n01 on local (1 running)
+scheduler: 2026/12/16 05:50:29.378056 done local-serial-r003-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r003-n01.log
+scheduler: 2026/12/16 05:50:29.481840 queued local-serial-r004-n01: 1 commit(s) at b12404c on 4a1f2df
+scheduler: 2026/12/16 05:50:29.481970 start local-serial-r004-n01 on local (1 running)
+scheduler: 2026/12/16 05:50:32.393035 done local-serial-r004-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r004-n01.log
+scheduler: 2026/12/16 05:50:32.505303 queued local-serial-r005-n01: 1 commit(s) at 589f24b on b12404c
+scheduler: 2026/12/16 05:50:32.505340 start local-serial-r005-n01 on local (1 running)
+scheduler: 2026/12/16 05:50:35.422698 done local-serial-r005-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r005-n01.log
+scheduler: 2026/12/16 05:50:35.521682 queued local-serial-r006-n01: 1 commit(s) at 82d63df on 589f24b
+scheduler: 2026/12/16 05:50:35.521706 start local-serial-r006-n01 on local (1 running)
+scheduler: 2026/12/16 05:50:38.423149 done local-serial-r006-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r006-n01.log
+scheduler: 2026/12/16 05:50:38.536822 queued local-serial-r007-n01: 1 commit(s) at 4f178bd on 82d63df
+scheduler: 2026/12/16 05:50:38.536843 start local-serial-r007-n01 on local (1 running)
+scheduler: 2026/12/16 05:50:41.429443 done local-serial-r007-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r007-n01.log
+scheduler: 2026/12/16 05:50:41.937742 queued local-serial-r008-n01: 1 commit(s) at 0338139 on 4f178bd
+scheduler: 2026/12/16 05:50:41.937780 start local-serial-r008-n01 on local (1 running)
+scheduler: 2026/12/16 05:50:44.815574 done local-serial-r008-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r008-n01.log
+scheduler: 2026/12/16 05:50:45.326025 queued local-serial-r009-n01: 1 commit(s) at 40e0e64 on 0338139
+scheduler: 2026/12/16 05:50:45.326132 start local-serial-r009-n01 on local (1 running)
+scheduler: 2026/12/16 05:50:48.260170 done local-serial-r009-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r009-n01.log
+scheduler: 2026/12/16 05:50:48.769802 queued local-serial-r010-n01: 1 commit(s) at ac74d6b on 40e0e64
+scheduler: 2026/12/16 05:50:48.769954 start local-serial-r010-n01 on local (1 running)
+scheduler: 2026/12/16 05:50:51.720599 done local-serial-r010-n01: passed in 3.0s real, 510s modeled $WORK/runs/local-serial-r010-n01.log
+scheduler: 2026/12/16 05:50:52.231484 queued local-serial-r011-n01: 1 commit(s) at 2e91328 on ac74d6b
+scheduler: 2026/12/16 05:50:52.231625 start local-serial-r011-n01 on local (1 running)
+scheduler: 2026/12/16 05:50:55.190498 done local-serial-r011-n01: passed in 3.0s real, 510s modeled $WORK/runs/local-serial-r011-n01.log
+scheduler: 2026/12/16 05:50:55.697916 queued local-serial-r012-n01: 1 commit(s) at ffdf548 on 2e91328
+scheduler: 2026/12/16 05:50:55.697977 start local-serial-r012-n01 on local (1 running)
+scheduler: 2026/12/16 05:50:58.633210 done local-serial-r012-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r012-n01.log
+scheduler: 2026/12/16 05:50:59.143681 queued local-serial-r013-n01: 1 commit(s) at a2e37b5 on ffdf548
+scheduler: 2026/12/16 05:50:59.143753 start local-serial-r013-n01 on local (1 running)
+scheduler: 2026/12/16 05:51:02.122793 done local-serial-r013-n01: failed in 3.0s real, 510s modeled $WORK/runs/local-serial-r013-n01.log
+scheduler: 2026/12/16 05:51:02.632528 queued local-serial-r014-n01: 1 commit(s) at a2e37b5 on ffdf548
+scheduler: 2026/12/16 05:51:02.632623 start local-serial-r014-n01 on local (1 running)
+scheduler: 2026/12/16 05:51:05.561561 done local-serial-r014-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r014-n01.log
+scheduler: 2026/12/16 05:51:06.072997 queued local-serial-r015-n01: 1 commit(s) at 3ba029d on a2e37b5
+scheduler: 2026/12/16 05:51:06.073070 start local-serial-r015-n01 on local (1 running)
+scheduler: 2026/12/16 05:51:09.016351 done local-serial-r015-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r015-n01.log
+scheduler: 2026/12/16 05:51:09.527765 queued local-serial-r016-n01: 1 commit(s) at ce8f308 on 3ba029d
+scheduler: 2026/12/16 05:51:09.527903 start local-serial-r016-n01 on local (1 running)
+scheduler: 2026/12/16 05:51:12.478099 done local-serial-r016-n01: passed in 3.0s real, 510s modeled $WORK/runs/local-serial-r016-n01.log
+scheduler: 2026/12/16 05:51:12.986939 queued local-serial-r017-n01: 1 commit(s) at a765ced on ce8f308
+scheduler: 2026/12/16 05:51:12.987025 start local-serial-r017-n01 on local (1 running)
+scheduler: 2026/12/16 05:51:15.949971 done local-serial-r017-n01: passed in 3.0s real, 510s modeled $WORK/runs/local-serial-r017-n01.log
+scheduler: 2026/12/16 05:51:16.459114 queued local-serial-r018-n01: 1 commit(s) at 0f5c7d3 on a765ced
+scheduler: 2026/12/16 05:51:16.459196 start local-serial-r018-n01 on local (1 running)
+scheduler: 2026/12/16 05:51:19.389235 done local-serial-r018-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r018-n01.log
+scheduler: 2026/12/16 05:51:19.899809 queued local-serial-r019-n01: 1 commit(s) at 33fbca4 on 0f5c7d3
+scheduler: 2026/12/16 05:51:19.899896 start local-serial-r019-n01 on local (1 running)
+scheduler: 2026/12/16 05:51:22.858222 done local-serial-r019-n01: passed in 3.0s real, 510s modeled $WORK/runs/local-serial-r019-n01.log
+scheduler: 2026/12/16 05:51:23.369634 queued local-serial-r020-n01: 1 commit(s) at fea451f on 33fbca4
+scheduler: 2026/12/16 05:51:23.369819 start local-serial-r020-n01 on local (1 running)
+scheduler: 2026/12/16 05:51:26.319264 done local-serial-r020-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r020-n01.log
+scheduler: 2026/12/16 05:51:26.828220 queued local-serial-r021-n01: 1 commit(s) at ba79483 on fea451f
+scheduler: 2026/12/16 05:51:26.828254 start local-serial-r021-n01 on local (1 running)
+scheduler: 2026/12/16 05:51:29.770769 done local-serial-r021-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r021-n01.log
+scheduler: 2026/12/16 05:51:30.281095 queued local-serial-r022-n01: 1 commit(s) at 34bf72d on ba79483
+scheduler: 2026/12/16 05:51:30.281179 start local-serial-r022-n01 on local (1 running)
+scheduler: 2026/12/16 05:51:33.217246 done local-serial-r022-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r022-n01.log
+scheduler: 2026/12/16 05:51:33.724972 queued local-serial-r023-n01: 1 commit(s) at 4070008 on 34bf72d
+scheduler: 2026/12/16 05:51:33.725056 start local-serial-r023-n01 on local (1 running)
+scheduler: 2026/12/16 05:51:36.627058 done local-serial-r023-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r023-n01.log
+scheduler: 2026/12/16 05:51:37.135315 queued local-serial-r024-n01: 1 commit(s) at 7e816b8 on 4070008
+scheduler: 2026/12/16 05:51:37.135371 start local-serial-r024-n01 on local (1 running)
+scheduler: 2026/12/16 05:51:40.045821 done local-serial-r024-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r024-n01.log
+scheduler: 2026/12/16 05:51:40.552804 queued local-serial-r025-n01: 1 commit(s) at 5c7fcd6 on 7e816b8
+scheduler: 2026/12/16 05:51:40.552827 start local-serial-r025-n01 on local (1 running)
+scheduler: 2026/12/16 05:51:43.452361 done local-serial-r025-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r025-n01.log
+scheduler: 2026/12/16 05:51:43.961266 queued local-serial-r026-n01: 1 commit(s) at 12325ed on 5c7fcd6
+scheduler: 2026/12/16 05:51:43.961337 start local-serial-r026-n01 on local (1 running)
+scheduler: 2026/12/16 05:51:46.908029 done local-serial-r026-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r026-n01.log
+scheduler: 2026/12/16 05:51:47.417937 queued local-serial-r027-n01: 1 commit(s) at 8f0c672 on 12325ed
+scheduler: 2026/12/16 05:51:47.418016 start local-serial-r027-n01 on local (1 running)
+scheduler: 2026/12/16 05:51:50.360109 done local-serial-r027-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r027-n01.log
+scheduler: 2026/12/16 05:51:50.868242 queued local-serial-r028-n01: 1 commit(s) at 1bb7cd6 on 8f0c672
+scheduler: 2026/12/16 05:51:50.868285 start local-serial-r028-n01 on local (1 running)
+scheduler: 2026/12/16 05:51:53.775226 done local-serial-r028-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r028-n01.log
+scheduler: 2026/12/16 05:51:54.286301 queued local-serial-r029-n01: 1 commit(s) at 8d3e9f4 on 1bb7cd6
+scheduler: 2026/12/16 05:51:54.286410 start local-serial-r029-n01 on local (1 running)
+scheduler: 2026/12/16 05:51:57.233074 done local-serial-r029-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r029-n01.log
+scheduler: 2026/12/16 05:51:57.743526 queued local-serial-r030-n01: 1 commit(s) at 1b4381f on 8d3e9f4
+scheduler: 2026/12/16 05:51:57.743627 start local-serial-r030-n01 on local (1 running)
+scheduler: 2026/12/16 05:52:00.667419 done local-serial-r030-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r030-n01.log
+scheduler: 2026/12/16 05:52:01.176604 queued local-serial-r031-n01: 1 commit(s) at 0eaab99 on 1b4381f
+scheduler: 2026/12/16 05:52:01.176670 start local-serial-r031-n01 on local (1 running)
+scheduler: 2026/12/16 05:52:04.098989 done local-serial-r031-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r031-n01.log
+scheduler: 2026/12/16 05:52:04.608663 queued local-serial-r032-n01: 1 commit(s) at afa02d1 on 0eaab99
+scheduler: 2026/12/16 05:52:04.608775 start local-serial-r032-n01 on local (1 running)
+scheduler: 2026/12/16 05:52:07.533719 done local-serial-r032-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r032-n01.log
+scheduler: 2026/12/16 05:52:08.042476 queued local-serial-r033-n01: 1 commit(s) at 99511f9 on afa02d1
+scheduler: 2026/12/16 05:52:08.042514 start local-serial-r033-n01 on local (1 running)
+scheduler: 2026/12/16 05:52:10.954882 done local-serial-r033-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-serial-r033-n01.log
+

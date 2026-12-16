@@ -1,0 +1,2373 @@
+{
+  "config": {
+    "name": "local-nested",
+    "mode": "local",
+    "strategy": "nested",
+    "branch": "lab/local-nested",
+    "commits": 32,
+    "interval_seconds": 0.5,
+    "flake_rate": 0.06,
+    "flake_seed": "lab",
+    "time_scale": 0.005,
+    "concurrency": 4,
+    "max_batch": 16,
+    "github_repo": "walkerrandolphsmith/ci-orchestration-lab"
+  },
+  "base": "7efb008f0cf597953c87c62b9025cce04c6d4f58",
+  "started_at": "2026-12-16T10:49:52.637558Z",
+  "finished_at": "2026-12-16T10:50:18.977942Z",
+  "outcome": "all verified",
+  "pushed": [
+    {
+      "seq": 1,
+      "sha": "b04e1ea12f6501817fafd84de7431359259efac8",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:49:52.733155Z"
+    },
+    {
+      "seq": 2,
+      "sha": "8b8182a9a62925401e4a532f245ec7ea058b59ff",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:49:53.330417Z"
+    },
+    {
+      "seq": 3,
+      "sha": "5244345b2639d02fdb4256d9667244869380fa60",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:49:53.934318Z"
+    },
+    {
+      "seq": 4,
+      "sha": "35fb18d0a8ada7405366b3505d8fcfe309ef2b28",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:49:54.546204Z"
+    },
+    {
+      "seq": 5,
+      "sha": "bffefac4e719cbf715130f5fa38145adcb72a854",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:49:55.167301Z"
+    },
+    {
+      "seq": 6,
+      "sha": "8a6a4faee028acbfe61ccfa1e06d62f60af1b3b3",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:49:55.778632Z"
+    },
+    {
+      "seq": 7,
+      "sha": "ca24156821b1a563bc676e1f583ad3a2429528ea",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:49:56.385571Z"
+    },
+    {
+      "seq": 8,
+      "sha": "7dceaaf9a5250269a39b294b14b69f4ac33af2f0",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:49:56.987764Z"
+    },
+    {
+      "seq": 9,
+      "sha": "20a34997f804ba4956604c09713979d1bf5ddbb8",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:49:57.579094Z"
+    },
+    {
+      "seq": 10,
+      "sha": "18cb1df502c2b2a672c70ed6db37f951b88cc169",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:49:58.179502Z"
+    },
+    {
+      "seq": 11,
+      "sha": "1cef9eddc3b717deb567297242a45293747dbccb",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:49:58.7734Z"
+    },
+    {
+      "seq": 12,
+      "sha": "9d984876ebcff8275ce6b13063b8dabdb1c5b0aa",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:49:59.376311Z"
+    },
+    {
+      "seq": 13,
+      "sha": "6dfd4fce5936b529bf9262802e9f5965f42463c0",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:49:59.974893Z"
+    },
+    {
+      "seq": 14,
+      "sha": "c56f594cf8c6b0e51bb8c1332a14dfc452ba0b6c",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:00.589827Z"
+    },
+    {
+      "seq": 15,
+      "sha": "a5693f9bd510840f5cdd74d89273a04e9414bbaa",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:01.206223Z"
+    },
+    {
+      "seq": 16,
+      "sha": "37f4639b7a1d3a2851712b81cc8ef2e5daa3f594",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:01.818468Z"
+    },
+    {
+      "seq": 17,
+      "sha": "48ee5ed2e4348b9acd9da9e8148c15d155cb44e9",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:02.419628Z"
+    },
+    {
+      "seq": 18,
+      "sha": "f233875b346954d7d9a89637e82762b8e0cd6402",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:03.013652Z"
+    },
+    {
+      "seq": 19,
+      "sha": "e8a9ab04d818c31aa244e573ee588bf9ec969e6b",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:03.611762Z"
+    },
+    {
+      "seq": 20,
+      "sha": "905b235efd046deb62cb36775d48c4bc9ff73adc",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:04.226Z"
+    },
+    {
+      "seq": 21,
+      "sha": "91cf5a48c71a685f50c0c51828be22124d844b11",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:04.833052Z"
+    },
+    {
+      "seq": 22,
+      "sha": "f7546ea6c3a1a43f4efa6654cfc8180c705929a5",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:05.446543Z"
+    },
+    {
+      "seq": 23,
+      "sha": "5b2480381de3017a136a1b63a153ec8e948d0791",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:06.032224Z"
+    },
+    {
+      "seq": 24,
+      "sha": "3e10cae6921c53aa9634e75dd2d9a06df8ed816b",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:06.625895Z"
+    },
+    {
+      "seq": 25,
+      "sha": "8e05910e368fb605aa497daeb0163f0da5cd4b3a",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:07.215832Z"
+    },
+    {
+      "seq": 26,
+      "sha": "fde0032b4980f67d3622b502962c66f6c1b96e59",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:07.833596Z"
+    },
+    {
+      "seq": 27,
+      "sha": "6610e84367b616d2922e5ed0615d5bd209933905",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:08.426387Z"
+    },
+    {
+      "seq": 28,
+      "sha": "f8d4ee4701fdbe9be6911a6ccabafd6240a87bd4",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:09.027735Z"
+    },
+    {
+      "seq": 29,
+      "sha": "705c0485ef962dfba15138cfdc45714665e89f25",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:09.623196Z"
+    },
+    {
+      "seq": 30,
+      "sha": "f39ca5ebf9794edf879c64630e875f36fcd00e56",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:10.218908Z"
+    },
+    {
+      "seq": 31,
+      "sha": "07a9b85e665e0301dc9489723197470f8fa5d753",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:10.823535Z"
+    },
+    {
+      "seq": 32,
+      "sha": "97b35a7e8f68f2d6ff777cf5592024bb88483adb",
+      "kind": "ok",
+      "pushed_at": "2026-12-16T10:50:11.429634Z"
+    }
+  ],
+  "summary": {
+    "commits": 32,
+    "verified": 32,
+    "rounds": 6,
+    "runs": 21,
+    "runs_passed": 16,
+    "runs_failed": 5,
+    "runs_error": 0,
+    "fallbacks": 3,
+    "rounds_none_passed": 0,
+    "peak_running": 4,
+    "push_span_seconds": 18.696479,
+    "time_to_verify_seconds": 26.136142,
+    "latency_mean_seconds": 8.949040875,
+    "latency_p50_seconds": 9.246101,
+    "latency_max_seconds": 13.422754,
+    "runner_real_seconds": 73.09873454200002,
+    "runner_modeled_seconds": 12750,
+    "modeled_time_to_verify_seconds": 4818.6464,
+    "modeled_push_span_seconds": 3739.2958
+  },
+  "state": {
+    "branch": "lab/local-nested",
+    "strategy": "nested",
+    "green": "97b35a7e8f68f2d6ff777cf5592024bb88483adb",
+    "commits": [
+      {
+        "seq": 1,
+        "sha": "b04e1ea12f6501817fafd84de7431359259efac8",
+        "message": "change c0001",
+        "received_at": "2026-12-16T05:49:52.727056-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:49:56.027702-05:00",
+        "verified_by": "local-nested-r001-n01",
+        "round": 1
+      },
+      {
+        "seq": 2,
+        "sha": "8b8182a9a62925401e4a532f245ec7ea058b59ff",
+        "message": "change c0002",
+        "received_at": "2026-12-16T05:49:53.320629-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:49:59.844318-05:00",
+        "verified_by": "local-nested-r002-n05",
+        "round": 2
+      },
+      {
+        "seq": 3,
+        "sha": "5244345b2639d02fdb4256d9667244869380fa60",
+        "message": "change c0003",
+        "received_at": "2026-12-16T05:49:53.928016-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:49:59.844318-05:00",
+        "verified_by": "local-nested-r002-n05",
+        "round": 2
+      },
+      {
+        "seq": 4,
+        "sha": "35fb18d0a8ada7405366b3505d8fcfe309ef2b28",
+        "message": "change c0004",
+        "received_at": "2026-12-16T05:49:54.540954-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:49:59.844318-05:00",
+        "verified_by": "local-nested-r002-n05",
+        "round": 2
+      },
+      {
+        "seq": 5,
+        "sha": "bffefac4e719cbf715130f5fa38145adcb72a854",
+        "message": "change c0005",
+        "received_at": "2026-12-16T05:49:55.161507-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:49:59.844318-05:00",
+        "verified_by": "local-nested-r002-n05",
+        "round": 2
+      },
+      {
+        "seq": 6,
+        "sha": "8a6a4faee028acbfe61ccfa1e06d62f60af1b3b3",
+        "message": "change c0006",
+        "received_at": "2026-12-16T05:49:55.772942-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:49:59.844318-05:00",
+        "verified_by": "local-nested-r002-n05",
+        "round": 2
+      },
+      {
+        "seq": 7,
+        "sha": "ca24156821b1a563bc676e1f583ad3a2429528ea",
+        "message": "change c0007",
+        "received_at": "2026-12-16T05:49:56.375611-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:03.71154-05:00",
+        "verified_by": "local-nested-r003-n03",
+        "round": 3
+      },
+      {
+        "seq": 8,
+        "sha": "7dceaaf9a5250269a39b294b14b69f4ac33af2f0",
+        "message": "change c0008",
+        "received_at": "2026-12-16T05:49:56.976638-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:03.71154-05:00",
+        "verified_by": "local-nested-r003-n03",
+        "round": 3
+      },
+      {
+        "seq": 9,
+        "sha": "20a34997f804ba4956604c09713979d1bf5ddbb8",
+        "message": "change c0009",
+        "received_at": "2026-12-16T05:49:57.573758-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:03.71154-05:00",
+        "verified_by": "local-nested-r003-n03",
+        "round": 3
+      },
+      {
+        "seq": 10,
+        "sha": "18cb1df502c2b2a672c70ed6db37f951b88cc169",
+        "message": "change c0010",
+        "received_at": "2026-12-16T05:49:58.173894-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:08.529381-05:00",
+        "verified_by": "local-nested-r004-n05",
+        "round": 4
+      },
+      {
+        "seq": 11,
+        "sha": "1cef9eddc3b717deb567297242a45293747dbccb",
+        "message": "change c0011",
+        "received_at": "2026-12-16T05:49:58.768144-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:08.529381-05:00",
+        "verified_by": "local-nested-r004-n05",
+        "round": 4
+      },
+      {
+        "seq": 12,
+        "sha": "9d984876ebcff8275ce6b13063b8dabdb1c5b0aa",
+        "message": "change c0012",
+        "received_at": "2026-12-16T05:49:59.371022-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:08.529381-05:00",
+        "verified_by": "local-nested-r004-n05",
+        "round": 4
+      },
+      {
+        "seq": 13,
+        "sha": "6dfd4fce5936b529bf9262802e9f5965f42463c0",
+        "message": "change c0013",
+        "received_at": "2026-12-16T05:49:59.969342-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:08.529381-05:00",
+        "verified_by": "local-nested-r004-n05",
+        "round": 4
+      },
+      {
+        "seq": 14,
+        "sha": "c56f594cf8c6b0e51bb8c1332a14dfc452ba0b6c",
+        "message": "change c0014",
+        "received_at": "2026-12-16T05:50:00.580403-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:08.529381-05:00",
+        "verified_by": "local-nested-r004-n05",
+        "round": 4
+      },
+      {
+        "seq": 15,
+        "sha": "a5693f9bd510840f5cdd74d89273a04e9414bbaa",
+        "message": "change c0015",
+        "received_at": "2026-12-16T05:50:01.200478-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:13.849269-05:00",
+        "verified_by": "local-nested-r005-n07",
+        "round": 5
+      },
+      {
+        "seq": 16,
+        "sha": "37f4639b7a1d3a2851712b81cc8ef2e5daa3f594",
+        "message": "change c0016",
+        "received_at": "2026-12-16T05:50:01.811439-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:13.849269-05:00",
+        "verified_by": "local-nested-r005-n07",
+        "round": 5
+      },
+      {
+        "seq": 17,
+        "sha": "48ee5ed2e4348b9acd9da9e8148c15d155cb44e9",
+        "message": "change c0017",
+        "received_at": "2026-12-16T05:50:02.413231-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:13.849269-05:00",
+        "verified_by": "local-nested-r005-n07",
+        "round": 5
+      },
+      {
+        "seq": 18,
+        "sha": "f233875b346954d7d9a89637e82762b8e0cd6402",
+        "message": "change c0018",
+        "received_at": "2026-12-16T05:50:03.009118-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:13.849269-05:00",
+        "verified_by": "local-nested-r005-n07",
+        "round": 5
+      },
+      {
+        "seq": 19,
+        "sha": "e8a9ab04d818c31aa244e573ee588bf9ec969e6b",
+        "message": "change c0019",
+        "received_at": "2026-12-16T05:50:03.606128-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:13.849269-05:00",
+        "verified_by": "local-nested-r005-n07",
+        "round": 5
+      },
+      {
+        "seq": 20,
+        "sha": "905b235efd046deb62cb36775d48c4bc9ff73adc",
+        "message": "change c0020",
+        "received_at": "2026-12-16T05:50:04.215536-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:13.849269-05:00",
+        "verified_by": "local-nested-r005-n07",
+        "round": 5
+      },
+      {
+        "seq": 21,
+        "sha": "91cf5a48c71a685f50c0c51828be22124d844b11",
+        "message": "change c0021",
+        "received_at": "2026-12-16T05:50:04.824504-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:13.849269-05:00",
+        "verified_by": "local-nested-r005-n07",
+        "round": 5
+      },
+      {
+        "seq": 22,
+        "sha": "f7546ea6c3a1a43f4efa6654cfc8180c705929a5",
+        "message": "change c0022",
+        "received_at": "2026-12-16T05:50:05.440743-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:18.869297-05:00",
+        "verified_by": "local-nested-r006-n11",
+        "round": 6
+      },
+      {
+        "seq": 23,
+        "sha": "5b2480381de3017a136a1b63a153ec8e948d0791",
+        "message": "change c0023",
+        "received_at": "2026-12-16T05:50:06.026206-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:18.869297-05:00",
+        "verified_by": "local-nested-r006-n11",
+        "round": 6
+      },
+      {
+        "seq": 24,
+        "sha": "3e10cae6921c53aa9634e75dd2d9a06df8ed816b",
+        "message": "change c0024",
+        "received_at": "2026-12-16T05:50:06.620228-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:18.869297-05:00",
+        "verified_by": "local-nested-r006-n11",
+        "round": 6
+      },
+      {
+        "seq": 25,
+        "sha": "8e05910e368fb605aa497daeb0163f0da5cd4b3a",
+        "message": "change c0025",
+        "received_at": "2026-12-16T05:50:07.210082-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:18.869297-05:00",
+        "verified_by": "local-nested-r006-n11",
+        "round": 6
+      },
+      {
+        "seq": 26,
+        "sha": "fde0032b4980f67d3622b502962c66f6c1b96e59",
+        "message": "change c0026",
+        "received_at": "2026-12-16T05:50:07.828838-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:18.869297-05:00",
+        "verified_by": "local-nested-r006-n11",
+        "round": 6
+      },
+      {
+        "seq": 27,
+        "sha": "6610e84367b616d2922e5ed0615d5bd209933905",
+        "message": "change c0027",
+        "received_at": "2026-12-16T05:50:08.420871-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:18.869297-05:00",
+        "verified_by": "local-nested-r006-n11",
+        "round": 6
+      },
+      {
+        "seq": 28,
+        "sha": "f8d4ee4701fdbe9be6911a6ccabafd6240a87bd4",
+        "message": "change c0028",
+        "received_at": "2026-12-16T05:50:09.020991-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:18.869297-05:00",
+        "verified_by": "local-nested-r006-n11",
+        "round": 6
+      },
+      {
+        "seq": 29,
+        "sha": "705c0485ef962dfba15138cfdc45714665e89f25",
+        "message": "change c0029",
+        "received_at": "2026-12-16T05:50:09.615032-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:18.869297-05:00",
+        "verified_by": "local-nested-r006-n11",
+        "round": 6
+      },
+      {
+        "seq": 30,
+        "sha": "f39ca5ebf9794edf879c64630e875f36fcd00e56",
+        "message": "change c0030",
+        "received_at": "2026-12-16T05:50:10.213147-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:18.869297-05:00",
+        "verified_by": "local-nested-r006-n11",
+        "round": 6
+      },
+      {
+        "seq": 31,
+        "sha": "07a9b85e665e0301dc9489723197470f8fa5d753",
+        "message": "change c0031",
+        "received_at": "2026-12-16T05:50:10.818189-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:18.869297-05:00",
+        "verified_by": "local-nested-r006-n11",
+        "round": 6
+      },
+      {
+        "seq": 32,
+        "sha": "97b35a7e8f68f2d6ff777cf5592024bb88483adb",
+        "message": "change c0032",
+        "received_at": "2026-12-16T05:50:11.42395-05:00",
+        "status": "verified",
+        "verified_at": "2026-12-16T05:50:18.869297-05:00",
+        "verified_by": "local-nested-r006-n11",
+        "round": 6
+      }
+    ],
+    "rounds": [
+      {
+        "id": 1,
+        "base": "7efb008f0cf597953c87c62b9025cce04c6d4f58",
+        "pending": 1,
+        "planned_at": "2026-12-16T05:49:53.074605-05:00",
+        "decided_at": "2026-12-16T05:49:56.027702-05:00",
+        "shards": [
+          {
+            "run_id": "local-nested-r001-n01",
+            "size": 1,
+            "target": "b04e1ea12f6501817fafd84de7431359259efac8",
+            "commits": [
+              "b04e1ea12f6501817fafd84de7431359259efac8"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-nested-r001-n01",
+              "sha": "b04e1ea12f6501817fafd84de7431359259efac8",
+              "status": "passed",
+              "url": "$WORK/runs/local-nested-r001-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:49:53.08331-05:00",
+              "started_at": "2026-12-16T05:49:53.083448-05:00",
+              "completed_at": "2026-12-16T05:49:56.026805-05:00",
+              "real_seconds": 2.943351125,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0001"
+              ]
+            }
+          }
+        ],
+        "verified": 1,
+        "fallback": false,
+        "reason": "the only shard, 1 commit, passed (run local-nested-r001-n01)"
+      },
+      {
+        "id": 2,
+        "base": "b04e1ea12f6501817fafd84de7431359259efac8",
+        "pending": 5,
+        "planned_at": "2026-12-16T05:49:56.28062-05:00",
+        "decided_at": "2026-12-16T05:49:59.844318-05:00",
+        "shards": [
+          {
+            "run_id": "local-nested-r002-n05",
+            "size": 5,
+            "target": "8a6a4faee028acbfe61ccfa1e06d62f60af1b3b3",
+            "commits": [
+              "8b8182a9a62925401e4a532f245ec7ea058b59ff",
+              "5244345b2639d02fdb4256d9667244869380fa60",
+              "35fb18d0a8ada7405366b3505d8fcfe309ef2b28",
+              "bffefac4e719cbf715130f5fa38145adcb72a854",
+              "8a6a4faee028acbfe61ccfa1e06d62f60af1b3b3"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-nested-r002-n05",
+              "sha": "8a6a4faee028acbfe61ccfa1e06d62f60af1b3b3",
+              "status": "passed",
+              "url": "$WORK/runs/local-nested-r002-n05.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:49:56.287302-05:00",
+              "started_at": "2026-12-16T05:49:56.287344-05:00",
+              "completed_at": "2026-12-16T05:49:59.844058-05:00",
+              "real_seconds": 3.556707167,
+              "modeled_seconds": 630,
+              "changes": [
+                "c0002",
+                "c0003",
+                "c0004",
+                "c0005",
+                "c0006"
+              ]
+            }
+          },
+          {
+            "run_id": "local-nested-r002-n03",
+            "size": 3,
+            "target": "35fb18d0a8ada7405366b3505d8fcfe309ef2b28",
+            "commits": [
+              "8b8182a9a62925401e4a532f245ec7ea058b59ff",
+              "5244345b2639d02fdb4256d9667244869380fa60",
+              "35fb18d0a8ada7405366b3505d8fcfe309ef2b28"
+            ],
+            "status": "failed",
+            "result": {
+              "run_id": "local-nested-r002-n03",
+              "sha": "35fb18d0a8ada7405366b3505d8fcfe309ef2b28",
+              "status": "failed",
+              "url": "$WORK/runs/local-nested-r002-n03.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:49:56.287052-05:00",
+              "started_at": "2026-12-16T05:49:56.287109-05:00",
+              "completed_at": "2026-12-16T05:49:59.586578-05:00",
+              "real_seconds": 3.299463791,
+              "modeled_seconds": 570,
+              "changes": [
+                "c0002",
+                "c0003",
+                "c0004"
+              ],
+              "failed_tests": [
+                "TestChangeVerification",
+                "TestChangeVerification/c0003"
+              ]
+            }
+          },
+          {
+            "run_id": "local-nested-r002-n02",
+            "size": 2,
+            "target": "5244345b2639d02fdb4256d9667244869380fa60",
+            "commits": [
+              "8b8182a9a62925401e4a532f245ec7ea058b59ff",
+              "5244345b2639d02fdb4256d9667244869380fa60"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-nested-r002-n02",
+              "sha": "5244345b2639d02fdb4256d9667244869380fa60",
+              "status": "passed",
+              "url": "$WORK/runs/local-nested-r002-n02.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:49:56.287351-05:00",
+              "started_at": "2026-12-16T05:49:56.287557-05:00",
+              "completed_at": "2026-12-16T05:49:59.40901-05:00",
+              "real_seconds": 3.121448,
+              "modeled_seconds": 540,
+              "changes": [
+                "c0002",
+                "c0003"
+              ]
+            }
+          },
+          {
+            "run_id": "local-nested-r002-n01",
+            "size": 1,
+            "target": "8b8182a9a62925401e4a532f245ec7ea058b59ff",
+            "commits": [
+              "8b8182a9a62925401e4a532f245ec7ea058b59ff"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-nested-r002-n01",
+              "sha": "8b8182a9a62925401e4a532f245ec7ea058b59ff",
+              "status": "passed",
+              "url": "$WORK/runs/local-nested-r002-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:49:56.287421-05:00",
+              "started_at": "2026-12-16T05:49:56.28766-05:00",
+              "completed_at": "2026-12-16T05:49:59.305084-05:00",
+              "real_seconds": 3.01741875,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0002"
+              ]
+            }
+          }
+        ],
+        "verified": 5,
+        "fallback": false,
+        "reason": "the largest shard, 5 commits, passed (run local-nested-r002-n05)"
+      },
+      {
+        "id": 3,
+        "base": "8a6a4faee028acbfe61ccfa1e06d62f60af1b3b3",
+        "pending": 6,
+        "planned_at": "2026-12-16T05:49:59.878288-05:00",
+        "decided_at": "2026-12-16T05:50:03.71154-05:00",
+        "shards": [
+          {
+            "run_id": "local-nested-r003-n06",
+            "size": 6,
+            "target": "9d984876ebcff8275ce6b13063b8dabdb1c5b0aa",
+            "commits": [
+              "ca24156821b1a563bc676e1f583ad3a2429528ea",
+              "7dceaaf9a5250269a39b294b14b69f4ac33af2f0",
+              "20a34997f804ba4956604c09713979d1bf5ddbb8",
+              "18cb1df502c2b2a672c70ed6db37f951b88cc169",
+              "1cef9eddc3b717deb567297242a45293747dbccb",
+              "9d984876ebcff8275ce6b13063b8dabdb1c5b0aa"
+            ],
+            "status": "failed",
+            "result": {
+              "run_id": "local-nested-r003-n06",
+              "sha": "9d984876ebcff8275ce6b13063b8dabdb1c5b0aa",
+              "status": "failed",
+              "url": "$WORK/runs/local-nested-r003-n06.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:49:59.884626-05:00",
+              "started_at": "2026-12-16T05:49:59.884724-05:00",
+              "completed_at": "2026-12-16T05:50:03.711309-05:00",
+              "real_seconds": 3.826578584,
+              "modeled_seconds": 660,
+              "changes": [
+                "c0007",
+                "c0008",
+                "c0009",
+                "c0010",
+                "c0011",
+                "c0012"
+              ],
+              "failed_tests": [
+                "TestChangeVerification",
+                "TestChangeVerification/c0009"
+              ]
+            }
+          },
+          {
+            "run_id": "local-nested-r003-n03",
+            "size": 3,
+            "target": "20a34997f804ba4956604c09713979d1bf5ddbb8",
+            "commits": [
+              "ca24156821b1a563bc676e1f583ad3a2429528ea",
+              "7dceaaf9a5250269a39b294b14b69f4ac33af2f0",
+              "20a34997f804ba4956604c09713979d1bf5ddbb8"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-nested-r003-n03",
+              "sha": "20a34997f804ba4956604c09713979d1bf5ddbb8",
+              "status": "passed",
+              "url": "$WORK/runs/local-nested-r003-n03.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:49:59.884669-05:00",
+              "started_at": "2026-12-16T05:49:59.884698-05:00",
+              "completed_at": "2026-12-16T05:50:03.152881-05:00",
+              "real_seconds": 3.268177833,
+              "modeled_seconds": 570,
+              "changes": [
+                "c0007",
+                "c0008",
+                "c0009"
+              ]
+            }
+          },
+          {
+            "run_id": "local-nested-r003-n02",
+            "size": 2,
+            "target": "7dceaaf9a5250269a39b294b14b69f4ac33af2f0",
+            "commits": [
+              "ca24156821b1a563bc676e1f583ad3a2429528ea",
+              "7dceaaf9a5250269a39b294b14b69f4ac33af2f0"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-nested-r003-n02",
+              "sha": "7dceaaf9a5250269a39b294b14b69f4ac33af2f0",
+              "status": "passed",
+              "url": "$WORK/runs/local-nested-r003-n02.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:49:59.884583-05:00",
+              "started_at": "2026-12-16T05:49:59.884668-05:00",
+              "completed_at": "2026-12-16T05:50:02.966316-05:00",
+              "real_seconds": 3.081642625,
+              "modeled_seconds": 540,
+              "changes": [
+                "c0007",
+                "c0008"
+              ]
+            }
+          },
+          {
+            "run_id": "local-nested-r003-n01",
+            "size": 1,
+            "target": "ca24156821b1a563bc676e1f583ad3a2429528ea",
+            "commits": [
+              "ca24156821b1a563bc676e1f583ad3a2429528ea"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-nested-r003-n01",
+              "sha": "ca24156821b1a563bc676e1f583ad3a2429528ea",
+              "status": "passed",
+              "url": "$WORK/runs/local-nested-r003-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:49:59.884493-05:00",
+              "started_at": "2026-12-16T05:49:59.884532-05:00",
+              "completed_at": "2026-12-16T05:50:02.806297-05:00",
+              "real_seconds": 2.9217605,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0007"
+              ]
+            }
+          }
+        ],
+        "verified": 3,
+        "fallback": true,
+        "reason": "shard of 6 commits failed, so fall back to the largest passing shard, 3 commits (run local-nested-r003-n03)"
+      },
+      {
+        "id": 4,
+        "base": "20a34997f804ba4956604c09713979d1bf5ddbb8",
+        "pending": 10,
+        "planned_at": "2026-12-16T05:50:04.113809-05:00",
+        "decided_at": "2026-12-16T05:50:08.529381-05:00",
+        "shards": [
+          {
+            "run_id": "local-nested-r004-n10",
+            "size": 10,
+            "target": "e8a9ab04d818c31aa244e573ee588bf9ec969e6b",
+            "commits": [
+              "18cb1df502c2b2a672c70ed6db37f951b88cc169",
+              "1cef9eddc3b717deb567297242a45293747dbccb",
+              "9d984876ebcff8275ce6b13063b8dabdb1c5b0aa",
+              "6dfd4fce5936b529bf9262802e9f5965f42463c0",
+              "c56f594cf8c6b0e51bb8c1332a14dfc452ba0b6c",
+              "a5693f9bd510840f5cdd74d89273a04e9414bbaa",
+              "37f4639b7a1d3a2851712b81cc8ef2e5daa3f594",
+              "48ee5ed2e4348b9acd9da9e8148c15d155cb44e9",
+              "f233875b346954d7d9a89637e82762b8e0cd6402",
+              "e8a9ab04d818c31aa244e573ee588bf9ec969e6b"
+            ],
+            "status": "failed",
+            "result": {
+              "run_id": "local-nested-r004-n10",
+              "sha": "e8a9ab04d818c31aa244e573ee588bf9ec969e6b",
+              "status": "failed",
+              "url": "$WORK/runs/local-nested-r004-n10.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:04.120955-05:00",
+              "started_at": "2026-12-16T05:50:04.12113-05:00",
+              "completed_at": "2026-12-16T05:50:08.529097-05:00",
+              "real_seconds": 4.40795925,
+              "modeled_seconds": 780,
+              "changes": [
+                "c0010",
+                "c0011",
+                "c0012",
+                "c0013",
+                "c0014",
+                "c0015",
+                "c0016",
+                "c0017",
+                "c0018",
+                "c0019"
+              ],
+              "failed_tests": [
+                "TestChangeVerification",
+                "TestChangeVerification/c0018"
+              ]
+            }
+          },
+          {
+            "run_id": "local-nested-r004-n05",
+            "size": 5,
+            "target": "c56f594cf8c6b0e51bb8c1332a14dfc452ba0b6c",
+            "commits": [
+              "18cb1df502c2b2a672c70ed6db37f951b88cc169",
+              "1cef9eddc3b717deb567297242a45293747dbccb",
+              "9d984876ebcff8275ce6b13063b8dabdb1c5b0aa",
+              "6dfd4fce5936b529bf9262802e9f5965f42463c0",
+              "c56f594cf8c6b0e51bb8c1332a14dfc452ba0b6c"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-nested-r004-n05",
+              "sha": "c56f594cf8c6b0e51bb8c1332a14dfc452ba0b6c",
+              "status": "passed",
+              "url": "$WORK/runs/local-nested-r004-n05.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:04.121011-05:00",
+              "started_at": "2026-12-16T05:50:04.121154-05:00",
+              "completed_at": "2026-12-16T05:50:07.763607-05:00",
+              "real_seconds": 3.642446292,
+              "modeled_seconds": 630,
+              "changes": [
+                "c0010",
+                "c0011",
+                "c0012",
+                "c0013",
+                "c0014"
+              ]
+            }
+          },
+          {
+            "run_id": "local-nested-r004-n03",
+            "size": 3,
+            "target": "9d984876ebcff8275ce6b13063b8dabdb1c5b0aa",
+            "commits": [
+              "18cb1df502c2b2a672c70ed6db37f951b88cc169",
+              "1cef9eddc3b717deb567297242a45293747dbccb",
+              "9d984876ebcff8275ce6b13063b8dabdb1c5b0aa"
+            ],
+            "status": "failed",
+            "result": {
+              "run_id": "local-nested-r004-n03",
+              "sha": "9d984876ebcff8275ce6b13063b8dabdb1c5b0aa",
+              "status": "failed",
+              "url": "$WORK/runs/local-nested-r004-n03.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:04.120625-05:00",
+              "started_at": "2026-12-16T05:50:04.120714-05:00",
+              "completed_at": "2026-12-16T05:50:07.430462-05:00",
+              "real_seconds": 3.309741875,
+              "modeled_seconds": 570,
+              "changes": [
+                "c0010",
+                "c0011",
+                "c0012"
+              ],
+              "failed_tests": [
+                "TestChangeVerification",
+                "TestChangeVerification/c0012"
+              ]
+            }
+          },
+          {
+            "run_id": "local-nested-r004-n01",
+            "size": 1,
+            "target": "18cb1df502c2b2a672c70ed6db37f951b88cc169",
+            "commits": [
+              "18cb1df502c2b2a672c70ed6db37f951b88cc169"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-nested-r004-n01",
+              "sha": "18cb1df502c2b2a672c70ed6db37f951b88cc169",
+              "status": "passed",
+              "url": "$WORK/runs/local-nested-r004-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:04.12057-05:00",
+              "started_at": "2026-12-16T05:50:04.120687-05:00",
+              "completed_at": "2026-12-16T05:50:07.046596-05:00",
+              "real_seconds": 2.925904375,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0010"
+              ]
+            }
+          }
+        ],
+        "verified": 5,
+        "fallback": true,
+        "reason": "shard of 10 commits failed, so fall back to the largest passing shard, 5 commits (run local-nested-r004-n05)"
+      },
+      {
+        "id": 5,
+        "base": "c56f594cf8c6b0e51bb8c1332a14dfc452ba0b6c",
+        "pending": 13,
+        "planned_at": "2026-12-16T05:50:08.926658-05:00",
+        "decided_at": "2026-12-16T05:50:13.849269-05:00",
+        "shards": [
+          {
+            "run_id": "local-nested-r005-n13",
+            "size": 13,
+            "target": "6610e84367b616d2922e5ed0615d5bd209933905",
+            "commits": [
+              "a5693f9bd510840f5cdd74d89273a04e9414bbaa",
+              "37f4639b7a1d3a2851712b81cc8ef2e5daa3f594",
+              "48ee5ed2e4348b9acd9da9e8148c15d155cb44e9",
+              "f233875b346954d7d9a89637e82762b8e0cd6402",
+              "e8a9ab04d818c31aa244e573ee588bf9ec969e6b",
+              "905b235efd046deb62cb36775d48c4bc9ff73adc",
+              "91cf5a48c71a685f50c0c51828be22124d844b11",
+              "f7546ea6c3a1a43f4efa6654cfc8180c705929a5",
+              "5b2480381de3017a136a1b63a153ec8e948d0791",
+              "3e10cae6921c53aa9634e75dd2d9a06df8ed816b",
+              "8e05910e368fb605aa497daeb0163f0da5cd4b3a",
+              "fde0032b4980f67d3622b502962c66f6c1b96e59",
+              "6610e84367b616d2922e5ed0615d5bd209933905"
+            ],
+            "status": "failed",
+            "result": {
+              "run_id": "local-nested-r005-n13",
+              "sha": "6610e84367b616d2922e5ed0615d5bd209933905",
+              "status": "failed",
+              "url": "$WORK/runs/local-nested-r005-n13.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:08.933039-05:00",
+              "started_at": "2026-12-16T05:50:08.933094-05:00",
+              "completed_at": "2026-12-16T05:50:13.848988-05:00",
+              "real_seconds": 4.915884584,
+              "modeled_seconds": 870,
+              "changes": [
+                "c0015",
+                "c0016",
+                "c0017",
+                "c0018",
+                "c0019",
+                "c0020",
+                "c0021",
+                "c0022",
+                "c0023",
+                "c0024",
+                "c0025",
+                "c0026",
+                "c0027"
+              ],
+              "failed_tests": [
+                "TestChangeVerification",
+                "TestChangeVerification/c0022"
+              ]
+            }
+          },
+          {
+            "run_id": "local-nested-r005-n07",
+            "size": 7,
+            "target": "91cf5a48c71a685f50c0c51828be22124d844b11",
+            "commits": [
+              "a5693f9bd510840f5cdd74d89273a04e9414bbaa",
+              "37f4639b7a1d3a2851712b81cc8ef2e5daa3f594",
+              "48ee5ed2e4348b9acd9da9e8148c15d155cb44e9",
+              "f233875b346954d7d9a89637e82762b8e0cd6402",
+              "e8a9ab04d818c31aa244e573ee588bf9ec969e6b",
+              "905b235efd046deb62cb36775d48c4bc9ff73adc",
+              "91cf5a48c71a685f50c0c51828be22124d844b11"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-nested-r005-n07",
+              "sha": "91cf5a48c71a685f50c0c51828be22124d844b11",
+              "status": "passed",
+              "url": "$WORK/runs/local-nested-r005-n07.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:08.932749-05:00",
+              "started_at": "2026-12-16T05:50:08.93292-05:00",
+              "completed_at": "2026-12-16T05:50:12.820385-05:00",
+              "real_seconds": 3.887457542,
+              "modeled_seconds": 690,
+              "changes": [
+                "c0015",
+                "c0016",
+                "c0017",
+                "c0018",
+                "c0019",
+                "c0020",
+                "c0021"
+              ]
+            }
+          },
+          {
+            "run_id": "local-nested-r005-n04",
+            "size": 4,
+            "target": "f233875b346954d7d9a89637e82762b8e0cd6402",
+            "commits": [
+              "a5693f9bd510840f5cdd74d89273a04e9414bbaa",
+              "37f4639b7a1d3a2851712b81cc8ef2e5daa3f594",
+              "48ee5ed2e4348b9acd9da9e8148c15d155cb44e9",
+              "f233875b346954d7d9a89637e82762b8e0cd6402"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-nested-r005-n04",
+              "sha": "f233875b346954d7d9a89637e82762b8e0cd6402",
+              "status": "passed",
+              "url": "$WORK/runs/local-nested-r005-n04.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:08.933-05:00",
+              "started_at": "2026-12-16T05:50:08.933086-05:00",
+              "completed_at": "2026-12-16T05:50:12.39028-05:00",
+              "real_seconds": 3.457187167,
+              "modeled_seconds": 600,
+              "changes": [
+                "c0015",
+                "c0016",
+                "c0017",
+                "c0018"
+              ]
+            }
+          },
+          {
+            "run_id": "local-nested-r005-n01",
+            "size": 1,
+            "target": "a5693f9bd510840f5cdd74d89273a04e9414bbaa",
+            "commits": [
+              "a5693f9bd510840f5cdd74d89273a04e9414bbaa"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-nested-r005-n01",
+              "sha": "a5693f9bd510840f5cdd74d89273a04e9414bbaa",
+              "status": "passed",
+              "url": "$WORK/runs/local-nested-r005-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:08.932881-05:00",
+              "started_at": "2026-12-16T05:50:08.932951-05:00",
+              "completed_at": "2026-12-16T05:50:11.873977-05:00",
+              "real_seconds": 2.941020625,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0015"
+              ]
+            }
+          }
+        ],
+        "verified": 7,
+        "fallback": true,
+        "reason": "shard of 13 commits failed, so fall back to the largest passing shard, 7 commits (run local-nested-r005-n07)"
+      },
+      {
+        "id": 6,
+        "base": "91cf5a48c71a685f50c0c51828be22124d844b11",
+        "pending": 11,
+        "planned_at": "2026-12-16T05:50:14.351305-05:00",
+        "decided_at": "2026-12-16T05:50:18.869297-05:00",
+        "shards": [
+          {
+            "run_id": "local-nested-r006-n11",
+            "size": 11,
+            "target": "97b35a7e8f68f2d6ff777cf5592024bb88483adb",
+            "commits": [
+              "f7546ea6c3a1a43f4efa6654cfc8180c705929a5",
+              "5b2480381de3017a136a1b63a153ec8e948d0791",
+              "3e10cae6921c53aa9634e75dd2d9a06df8ed816b",
+              "8e05910e368fb605aa497daeb0163f0da5cd4b3a",
+              "fde0032b4980f67d3622b502962c66f6c1b96e59",
+              "6610e84367b616d2922e5ed0615d5bd209933905",
+              "f8d4ee4701fdbe9be6911a6ccabafd6240a87bd4",
+              "705c0485ef962dfba15138cfdc45714665e89f25",
+              "f39ca5ebf9794edf879c64630e875f36fcd00e56",
+              "07a9b85e665e0301dc9489723197470f8fa5d753",
+              "97b35a7e8f68f2d6ff777cf5592024bb88483adb"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-nested-r006-n11",
+              "sha": "97b35a7e8f68f2d6ff777cf5592024bb88483adb",
+              "status": "passed",
+              "url": "$WORK/runs/local-nested-r006-n11.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:14.361293-05:00",
+              "started_at": "2026-12-16T05:50:14.361424-05:00",
+              "completed_at": "2026-12-16T05:50:18.868978-05:00",
+              "real_seconds": 4.507545958,
+              "modeled_seconds": 810,
+              "changes": [
+                "c0022",
+                "c0023",
+                "c0024",
+                "c0025",
+                "c0026",
+                "c0027",
+                "c0028",
+                "c0029",
+                "c0030",
+                "c0031",
+                "c0032"
+              ]
+            }
+          },
+          {
+            "run_id": "local-nested-r006-n06",
+            "size": 6,
+            "target": "6610e84367b616d2922e5ed0615d5bd209933905",
+            "commits": [
+              "f7546ea6c3a1a43f4efa6654cfc8180c705929a5",
+              "5b2480381de3017a136a1b63a153ec8e948d0791",
+              "3e10cae6921c53aa9634e75dd2d9a06df8ed816b",
+              "8e05910e368fb605aa497daeb0163f0da5cd4b3a",
+              "fde0032b4980f67d3622b502962c66f6c1b96e59",
+              "6610e84367b616d2922e5ed0615d5bd209933905"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-nested-r006-n06",
+              "sha": "6610e84367b616d2922e5ed0615d5bd209933905",
+              "status": "passed",
+              "url": "$WORK/runs/local-nested-r006-n06.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:14.360905-05:00",
+              "started_at": "2026-12-16T05:50:14.361003-05:00",
+              "completed_at": "2026-12-16T05:50:18.167937-05:00",
+              "real_seconds": 3.806926291,
+              "modeled_seconds": 660,
+              "changes": [
+                "c0022",
+                "c0023",
+                "c0024",
+                "c0025",
+                "c0026",
+                "c0027"
+              ]
+            }
+          },
+          {
+            "run_id": "local-nested-r006-n03",
+            "size": 3,
+            "target": "3e10cae6921c53aa9634e75dd2d9a06df8ed816b",
+            "commits": [
+              "f7546ea6c3a1a43f4efa6654cfc8180c705929a5",
+              "5b2480381de3017a136a1b63a153ec8e948d0791",
+              "3e10cae6921c53aa9634e75dd2d9a06df8ed816b"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-nested-r006-n03",
+              "sha": "3e10cae6921c53aa9634e75dd2d9a06df8ed816b",
+              "status": "passed",
+              "url": "$WORK/runs/local-nested-r006-n03.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:14.361435-05:00",
+              "started_at": "2026-12-16T05:50:14.361552-05:00",
+              "completed_at": "2026-12-16T05:50:17.671153-05:00",
+              "real_seconds": 3.3095945,
+              "modeled_seconds": 570,
+              "changes": [
+                "c0022",
+                "c0023",
+                "c0024"
+              ]
+            }
+          },
+          {
+            "run_id": "local-nested-r006-n01",
+            "size": 1,
+            "target": "f7546ea6c3a1a43f4efa6654cfc8180c705929a5",
+            "commits": [
+              "f7546ea6c3a1a43f4efa6654cfc8180c705929a5"
+            ],
+            "status": "passed",
+            "result": {
+              "run_id": "local-nested-r006-n01",
+              "sha": "f7546ea6c3a1a43f4efa6654cfc8180c705929a5",
+              "status": "passed",
+              "url": "$WORK/runs/local-nested-r006-n01.log",
+              "executor": "local",
+              "queued_at": "2026-12-16T05:50:14.360701-05:00",
+              "started_at": "2026-12-16T05:50:14.36088-05:00",
+              "completed_at": "2026-12-16T05:50:17.311403-05:00",
+              "real_seconds": 2.950517708,
+              "modeled_seconds": 510,
+              "changes": [
+                "c0022"
+              ]
+            }
+          }
+        ],
+        "verified": 11,
+        "fallback": false,
+        "reason": "the largest shard, 11 commits, passed (run local-nested-r006-n11)"
+      }
+    ],
+    "decisions": [
+      {
+        "at": "2026-12-16T05:49:52.727042-05:00",
+        "kind": "baseline",
+        "reason": "first push seen: 7efb008 is the starting verified-green point",
+        "commits": [
+          "7efb008f0cf597953c87c62b9025cce04c6d4f58"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:49:52.727057-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 1 pending",
+        "commits": [
+          "b04e1ea12f6501817fafd84de7431359259efac8"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:49:53.074625-05:00",
+        "round": 1,
+        "kind": "plan",
+        "reason": "1 pending on top of 7efb008, nested strategy: run shards of 1 (b04e1ea..b04e1ea) commits"
+      },
+      {
+        "at": "2026-12-16T05:49:53.320632-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 2 pending",
+        "commits": [
+          "8b8182a9a62925401e4a532f245ec7ea058b59ff"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:49:53.928023-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 3 pending",
+        "commits": [
+          "5244345b2639d02fdb4256d9667244869380fa60"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:49:54.540958-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 4 pending",
+        "commits": [
+          "35fb18d0a8ada7405366b3505d8fcfe309ef2b28"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:49:55.16151-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 5 pending",
+        "commits": [
+          "bffefac4e719cbf715130f5fa38145adcb72a854"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:49:55.772951-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 6 pending",
+        "commits": [
+          "8a6a4faee028acbfe61ccfa1e06d62f60af1b3b3"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:49:56.027703-05:00",
+        "round": 1,
+        "kind": "advance",
+        "reason": "the only shard, 1 commit, passed (run local-nested-r001-n01); verified-green moves to b04e1ea",
+        "commits": [
+          "b04e1ea12f6501817fafd84de7431359259efac8"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:49:56.027713-05:00",
+        "round": 1,
+        "kind": "requeue",
+        "reason": "5 commit(s) after b04e1ea stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:49:56.280632-05:00",
+        "round": 2,
+        "kind": "plan",
+        "reason": "5 pending on top of b04e1ea, nested strategy: run shards of 5 (8b8182a..8a6a4fa), 3 (8b8182a..35fb18d), 2 (8b8182a..5244345), 1 (8b8182a..8b8182a) commits"
+      },
+      {
+        "at": "2026-12-16T05:49:56.375617-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 6 pending",
+        "commits": [
+          "ca24156821b1a563bc676e1f583ad3a2429528ea"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:49:56.976641-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 7 pending",
+        "commits": [
+          "7dceaaf9a5250269a39b294b14b69f4ac33af2f0"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:49:57.573766-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 8 pending",
+        "commits": [
+          "20a34997f804ba4956604c09713979d1bf5ddbb8"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:49:58.173897-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 9 pending",
+        "commits": [
+          "18cb1df502c2b2a672c70ed6db37f951b88cc169"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:49:58.768151-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 10 pending",
+        "commits": [
+          "1cef9eddc3b717deb567297242a45293747dbccb"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:49:59.371025-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 11 pending",
+        "commits": [
+          "9d984876ebcff8275ce6b13063b8dabdb1c5b0aa"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:49:59.844319-05:00",
+        "round": 2,
+        "kind": "advance",
+        "reason": "the largest shard, 5 commits, passed (run local-nested-r002-n05); verified-green moves to 8a6a4fa",
+        "commits": [
+          "8b8182a9a62925401e4a532f245ec7ea058b59ff",
+          "5244345b2639d02fdb4256d9667244869380fa60",
+          "35fb18d0a8ada7405366b3505d8fcfe309ef2b28",
+          "bffefac4e719cbf715130f5fa38145adcb72a854",
+          "8a6a4faee028acbfe61ccfa1e06d62f60af1b3b3"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:49:59.844328-05:00",
+        "round": 2,
+        "kind": "requeue",
+        "reason": "6 commit(s) after 8a6a4fa stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:49:59.878302-05:00",
+        "round": 3,
+        "kind": "plan",
+        "reason": "6 pending on top of 8a6a4fa, nested strategy: run shards of 6 (ca24156..9d98487), 3 (ca24156..20a3499), 2 (ca24156..7dceaaf), 1 (ca24156..ca24156) commits"
+      },
+      {
+        "at": "2026-12-16T05:49:59.969346-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 7 pending",
+        "commits": [
+          "6dfd4fce5936b529bf9262802e9f5965f42463c0"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:00.580408-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 8 pending",
+        "commits": [
+          "c56f594cf8c6b0e51bb8c1332a14dfc452ba0b6c"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:01.200482-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 9 pending",
+        "commits": [
+          "a5693f9bd510840f5cdd74d89273a04e9414bbaa"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:01.811442-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 10 pending",
+        "commits": [
+          "37f4639b7a1d3a2851712b81cc8ef2e5daa3f594"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:02.413234-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 11 pending",
+        "commits": [
+          "48ee5ed2e4348b9acd9da9e8148c15d155cb44e9"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:03.009128-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 12 pending",
+        "commits": [
+          "f233875b346954d7d9a89637e82762b8e0cd6402"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:03.606134-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 13 pending",
+        "commits": [
+          "e8a9ab04d818c31aa244e573ee588bf9ec969e6b"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:03.711542-05:00",
+        "round": 3,
+        "kind": "fallback",
+        "reason": "shard of 6 commits failed, so fall back to the largest passing shard, 3 commits (run local-nested-r003-n03); verified-green moves to 20a3499",
+        "commits": [
+          "ca24156821b1a563bc676e1f583ad3a2429528ea",
+          "7dceaaf9a5250269a39b294b14b69f4ac33af2f0",
+          "20a34997f804ba4956604c09713979d1bf5ddbb8"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:03.711549-05:00",
+        "round": 3,
+        "kind": "requeue",
+        "reason": "10 commit(s) after 20a3499 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:50:04.113843-05:00",
+        "round": 4,
+        "kind": "plan",
+        "reason": "10 pending on top of 20a3499, nested strategy: run shards of 10 (18cb1df..e8a9ab0), 5 (18cb1df..c56f594), 3 (18cb1df..9d98487), 1 (18cb1df..18cb1df) commits"
+      },
+      {
+        "at": "2026-12-16T05:50:04.21554-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 11 pending",
+        "commits": [
+          "905b235efd046deb62cb36775d48c4bc9ff73adc"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:04.824507-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 12 pending",
+        "commits": [
+          "91cf5a48c71a685f50c0c51828be22124d844b11"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:05.440752-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 13 pending",
+        "commits": [
+          "f7546ea6c3a1a43f4efa6654cfc8180c705929a5"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:06.026211-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 14 pending",
+        "commits": [
+          "5b2480381de3017a136a1b63a153ec8e948d0791"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:06.620233-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 15 pending",
+        "commits": [
+          "3e10cae6921c53aa9634e75dd2d9a06df8ed816b"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:07.210085-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 16 pending",
+        "commits": [
+          "8e05910e368fb605aa497daeb0163f0da5cd4b3a"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:07.828846-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 17 pending",
+        "commits": [
+          "fde0032b4980f67d3622b502962c66f6c1b96e59"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:08.420877-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 18 pending",
+        "commits": [
+          "6610e84367b616d2922e5ed0615d5bd209933905"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:08.529382-05:00",
+        "round": 4,
+        "kind": "fallback",
+        "reason": "shard of 10 commits failed, so fall back to the largest passing shard, 5 commits (run local-nested-r004-n05); verified-green moves to c56f594",
+        "commits": [
+          "18cb1df502c2b2a672c70ed6db37f951b88cc169",
+          "1cef9eddc3b717deb567297242a45293747dbccb",
+          "9d984876ebcff8275ce6b13063b8dabdb1c5b0aa",
+          "6dfd4fce5936b529bf9262802e9f5965f42463c0",
+          "c56f594cf8c6b0e51bb8c1332a14dfc452ba0b6c"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:08.529389-05:00",
+        "round": 4,
+        "kind": "requeue",
+        "reason": "13 commit(s) after c56f594 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:50:08.926689-05:00",
+        "round": 5,
+        "kind": "plan",
+        "reason": "13 pending on top of c56f594, nested strategy: run shards of 13 (a5693f9..6610e84), 7 (a5693f9..91cf5a4), 4 (a5693f9..f233875), 1 (a5693f9..a5693f9) commits"
+      },
+      {
+        "at": "2026-12-16T05:50:09.020995-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 14 pending",
+        "commits": [
+          "f8d4ee4701fdbe9be6911a6ccabafd6240a87bd4"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:09.615035-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 15 pending",
+        "commits": [
+          "705c0485ef962dfba15138cfdc45714665e89f25"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:10.213153-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 16 pending",
+        "commits": [
+          "f39ca5ebf9794edf879c64630e875f36fcd00e56"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:10.818193-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 17 pending",
+        "commits": [
+          "07a9b85e665e0301dc9489723197470f8fa5d753"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:11.423954-05:00",
+        "kind": "queued",
+        "reason": "push to lab/local-nested queued 1 commit(s); 18 pending",
+        "commits": [
+          "97b35a7e8f68f2d6ff777cf5592024bb88483adb"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:13.849271-05:00",
+        "round": 5,
+        "kind": "fallback",
+        "reason": "shard of 13 commits failed, so fall back to the largest passing shard, 7 commits (run local-nested-r005-n07); verified-green moves to 91cf5a4",
+        "commits": [
+          "a5693f9bd510840f5cdd74d89273a04e9414bbaa",
+          "37f4639b7a1d3a2851712b81cc8ef2e5daa3f594",
+          "48ee5ed2e4348b9acd9da9e8148c15d155cb44e9",
+          "f233875b346954d7d9a89637e82762b8e0cd6402",
+          "e8a9ab04d818c31aa244e573ee588bf9ec969e6b",
+          "905b235efd046deb62cb36775d48c4bc9ff73adc",
+          "91cf5a48c71a685f50c0c51828be22124d844b11"
+        ]
+      },
+      {
+        "at": "2026-12-16T05:50:13.849283-05:00",
+        "round": 5,
+        "kind": "requeue",
+        "reason": "11 commit(s) after 91cf5a4 stay pending for the next round"
+      },
+      {
+        "at": "2026-12-16T05:50:14.351347-05:00",
+        "round": 6,
+        "kind": "plan",
+        "reason": "11 pending on top of 91cf5a4, nested strategy: run shards of 11 (f7546ea..97b35a7), 6 (f7546ea..6610e84), 3 (f7546ea..3e10cae), 1 (f7546ea..f7546ea) commits"
+      },
+      {
+        "at": "2026-12-16T05:50:18.869298-05:00",
+        "round": 6,
+        "kind": "advance",
+        "reason": "the largest shard, 11 commits, passed (run local-nested-r006-n11); verified-green moves to 97b35a7",
+        "commits": [
+          "f7546ea6c3a1a43f4efa6654cfc8180c705929a5",
+          "5b2480381de3017a136a1b63a153ec8e948d0791",
+          "3e10cae6921c53aa9634e75dd2d9a06df8ed816b",
+          "8e05910e368fb605aa497daeb0163f0da5cd4b3a",
+          "fde0032b4980f67d3622b502962c66f6c1b96e59",
+          "6610e84367b616d2922e5ed0615d5bd209933905",
+          "f8d4ee4701fdbe9be6911a6ccabafd6240a87bd4",
+          "705c0485ef962dfba15138cfdc45714665e89f25",
+          "f39ca5ebf9794edf879c64630e875f36fcd00e56",
+          "07a9b85e665e0301dc9489723197470f8fa5d753",
+          "97b35a7e8f68f2d6ff777cf5592024bb88483adb"
+        ]
+      }
+    ],
+    "attempts": 0,
+    "stalled": false
+  },
+  "runs": {
+    "executor": "local",
+    "concurrency": 4,
+    "running": 0,
+    "peak_running": 4,
+    "runs": [
+      {
+        "request": {
+          "run_id": "local-nested-r001-n01",
+          "sha": "b04e1ea12f6501817fafd84de7431359259efac8",
+          "base_sha": "7efb008f0cf597953c87c62b9025cce04c6d4f58",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:49:53.08331-05:00",
+        "result": {
+          "run_id": "local-nested-r001-n01",
+          "sha": "b04e1ea12f6501817fafd84de7431359259efac8",
+          "status": "passed",
+          "url": "$WORK/runs/local-nested-r001-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:49:53.08331-05:00",
+          "started_at": "2026-12-16T05:49:53.083448-05:00",
+          "completed_at": "2026-12-16T05:49:56.026805-05:00",
+          "real_seconds": 2.943351125,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0001"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r002-n03",
+          "sha": "35fb18d0a8ada7405366b3505d8fcfe309ef2b28",
+          "base_sha": "b04e1ea12f6501817fafd84de7431359259efac8",
+          "commits": 3,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "failed",
+        "queued_at": "2026-12-16T05:49:56.287052-05:00",
+        "result": {
+          "run_id": "local-nested-r002-n03",
+          "sha": "35fb18d0a8ada7405366b3505d8fcfe309ef2b28",
+          "status": "failed",
+          "url": "$WORK/runs/local-nested-r002-n03.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:49:56.287052-05:00",
+          "started_at": "2026-12-16T05:49:56.287109-05:00",
+          "completed_at": "2026-12-16T05:49:59.586578-05:00",
+          "real_seconds": 3.299463791,
+          "modeled_seconds": 570,
+          "changes": [
+            "c0002",
+            "c0003",
+            "c0004"
+          ],
+          "failed_tests": [
+            "TestChangeVerification",
+            "TestChangeVerification/c0003"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r002-n05",
+          "sha": "8a6a4faee028acbfe61ccfa1e06d62f60af1b3b3",
+          "base_sha": "b04e1ea12f6501817fafd84de7431359259efac8",
+          "commits": 5,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:49:56.287302-05:00",
+        "result": {
+          "run_id": "local-nested-r002-n05",
+          "sha": "8a6a4faee028acbfe61ccfa1e06d62f60af1b3b3",
+          "status": "passed",
+          "url": "$WORK/runs/local-nested-r002-n05.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:49:56.287302-05:00",
+          "started_at": "2026-12-16T05:49:56.287344-05:00",
+          "completed_at": "2026-12-16T05:49:59.844058-05:00",
+          "real_seconds": 3.556707167,
+          "modeled_seconds": 630,
+          "changes": [
+            "c0002",
+            "c0003",
+            "c0004",
+            "c0005",
+            "c0006"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r002-n02",
+          "sha": "5244345b2639d02fdb4256d9667244869380fa60",
+          "base_sha": "b04e1ea12f6501817fafd84de7431359259efac8",
+          "commits": 2,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:49:56.287351-05:00",
+        "result": {
+          "run_id": "local-nested-r002-n02",
+          "sha": "5244345b2639d02fdb4256d9667244869380fa60",
+          "status": "passed",
+          "url": "$WORK/runs/local-nested-r002-n02.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:49:56.287351-05:00",
+          "started_at": "2026-12-16T05:49:56.287557-05:00",
+          "completed_at": "2026-12-16T05:49:59.40901-05:00",
+          "real_seconds": 3.121448,
+          "modeled_seconds": 540,
+          "changes": [
+            "c0002",
+            "c0003"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r002-n01",
+          "sha": "8b8182a9a62925401e4a532f245ec7ea058b59ff",
+          "base_sha": "b04e1ea12f6501817fafd84de7431359259efac8",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:49:56.287421-05:00",
+        "result": {
+          "run_id": "local-nested-r002-n01",
+          "sha": "8b8182a9a62925401e4a532f245ec7ea058b59ff",
+          "status": "passed",
+          "url": "$WORK/runs/local-nested-r002-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:49:56.287421-05:00",
+          "started_at": "2026-12-16T05:49:56.28766-05:00",
+          "completed_at": "2026-12-16T05:49:59.305084-05:00",
+          "real_seconds": 3.01741875,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0002"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r003-n01",
+          "sha": "ca24156821b1a563bc676e1f583ad3a2429528ea",
+          "base_sha": "8a6a4faee028acbfe61ccfa1e06d62f60af1b3b3",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:49:59.884493-05:00",
+        "result": {
+          "run_id": "local-nested-r003-n01",
+          "sha": "ca24156821b1a563bc676e1f583ad3a2429528ea",
+          "status": "passed",
+          "url": "$WORK/runs/local-nested-r003-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:49:59.884493-05:00",
+          "started_at": "2026-12-16T05:49:59.884532-05:00",
+          "completed_at": "2026-12-16T05:50:02.806297-05:00",
+          "real_seconds": 2.9217605,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0007"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r003-n02",
+          "sha": "7dceaaf9a5250269a39b294b14b69f4ac33af2f0",
+          "base_sha": "8a6a4faee028acbfe61ccfa1e06d62f60af1b3b3",
+          "commits": 2,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:49:59.884583-05:00",
+        "result": {
+          "run_id": "local-nested-r003-n02",
+          "sha": "7dceaaf9a5250269a39b294b14b69f4ac33af2f0",
+          "status": "passed",
+          "url": "$WORK/runs/local-nested-r003-n02.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:49:59.884583-05:00",
+          "started_at": "2026-12-16T05:49:59.884668-05:00",
+          "completed_at": "2026-12-16T05:50:02.966316-05:00",
+          "real_seconds": 3.081642625,
+          "modeled_seconds": 540,
+          "changes": [
+            "c0007",
+            "c0008"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r003-n06",
+          "sha": "9d984876ebcff8275ce6b13063b8dabdb1c5b0aa",
+          "base_sha": "8a6a4faee028acbfe61ccfa1e06d62f60af1b3b3",
+          "commits": 6,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "failed",
+        "queued_at": "2026-12-16T05:49:59.884626-05:00",
+        "result": {
+          "run_id": "local-nested-r003-n06",
+          "sha": "9d984876ebcff8275ce6b13063b8dabdb1c5b0aa",
+          "status": "failed",
+          "url": "$WORK/runs/local-nested-r003-n06.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:49:59.884626-05:00",
+          "started_at": "2026-12-16T05:49:59.884724-05:00",
+          "completed_at": "2026-12-16T05:50:03.711309-05:00",
+          "real_seconds": 3.826578584,
+          "modeled_seconds": 660,
+          "changes": [
+            "c0007",
+            "c0008",
+            "c0009",
+            "c0010",
+            "c0011",
+            "c0012"
+          ],
+          "failed_tests": [
+            "TestChangeVerification",
+            "TestChangeVerification/c0009"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r003-n03",
+          "sha": "20a34997f804ba4956604c09713979d1bf5ddbb8",
+          "base_sha": "8a6a4faee028acbfe61ccfa1e06d62f60af1b3b3",
+          "commits": 3,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:49:59.884669-05:00",
+        "result": {
+          "run_id": "local-nested-r003-n03",
+          "sha": "20a34997f804ba4956604c09713979d1bf5ddbb8",
+          "status": "passed",
+          "url": "$WORK/runs/local-nested-r003-n03.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:49:59.884669-05:00",
+          "started_at": "2026-12-16T05:49:59.884698-05:00",
+          "completed_at": "2026-12-16T05:50:03.152881-05:00",
+          "real_seconds": 3.268177833,
+          "modeled_seconds": 570,
+          "changes": [
+            "c0007",
+            "c0008",
+            "c0009"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r004-n01",
+          "sha": "18cb1df502c2b2a672c70ed6db37f951b88cc169",
+          "base_sha": "20a34997f804ba4956604c09713979d1bf5ddbb8",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:04.12057-05:00",
+        "result": {
+          "run_id": "local-nested-r004-n01",
+          "sha": "18cb1df502c2b2a672c70ed6db37f951b88cc169",
+          "status": "passed",
+          "url": "$WORK/runs/local-nested-r004-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:04.12057-05:00",
+          "started_at": "2026-12-16T05:50:04.120687-05:00",
+          "completed_at": "2026-12-16T05:50:07.046596-05:00",
+          "real_seconds": 2.925904375,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0010"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r004-n03",
+          "sha": "9d984876ebcff8275ce6b13063b8dabdb1c5b0aa",
+          "base_sha": "20a34997f804ba4956604c09713979d1bf5ddbb8",
+          "commits": 3,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "failed",
+        "queued_at": "2026-12-16T05:50:04.120625-05:00",
+        "result": {
+          "run_id": "local-nested-r004-n03",
+          "sha": "9d984876ebcff8275ce6b13063b8dabdb1c5b0aa",
+          "status": "failed",
+          "url": "$WORK/runs/local-nested-r004-n03.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:04.120625-05:00",
+          "started_at": "2026-12-16T05:50:04.120714-05:00",
+          "completed_at": "2026-12-16T05:50:07.430462-05:00",
+          "real_seconds": 3.309741875,
+          "modeled_seconds": 570,
+          "changes": [
+            "c0010",
+            "c0011",
+            "c0012"
+          ],
+          "failed_tests": [
+            "TestChangeVerification",
+            "TestChangeVerification/c0012"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r004-n10",
+          "sha": "e8a9ab04d818c31aa244e573ee588bf9ec969e6b",
+          "base_sha": "20a34997f804ba4956604c09713979d1bf5ddbb8",
+          "commits": 10,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "failed",
+        "queued_at": "2026-12-16T05:50:04.120955-05:00",
+        "result": {
+          "run_id": "local-nested-r004-n10",
+          "sha": "e8a9ab04d818c31aa244e573ee588bf9ec969e6b",
+          "status": "failed",
+          "url": "$WORK/runs/local-nested-r004-n10.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:04.120955-05:00",
+          "started_at": "2026-12-16T05:50:04.12113-05:00",
+          "completed_at": "2026-12-16T05:50:08.529097-05:00",
+          "real_seconds": 4.40795925,
+          "modeled_seconds": 780,
+          "changes": [
+            "c0010",
+            "c0011",
+            "c0012",
+            "c0013",
+            "c0014",
+            "c0015",
+            "c0016",
+            "c0017",
+            "c0018",
+            "c0019"
+          ],
+          "failed_tests": [
+            "TestChangeVerification",
+            "TestChangeVerification/c0018"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r004-n05",
+          "sha": "c56f594cf8c6b0e51bb8c1332a14dfc452ba0b6c",
+          "base_sha": "20a34997f804ba4956604c09713979d1bf5ddbb8",
+          "commits": 5,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:04.121011-05:00",
+        "result": {
+          "run_id": "local-nested-r004-n05",
+          "sha": "c56f594cf8c6b0e51bb8c1332a14dfc452ba0b6c",
+          "status": "passed",
+          "url": "$WORK/runs/local-nested-r004-n05.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:04.121011-05:00",
+          "started_at": "2026-12-16T05:50:04.121154-05:00",
+          "completed_at": "2026-12-16T05:50:07.763607-05:00",
+          "real_seconds": 3.642446292,
+          "modeled_seconds": 630,
+          "changes": [
+            "c0010",
+            "c0011",
+            "c0012",
+            "c0013",
+            "c0014"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r005-n07",
+          "sha": "91cf5a48c71a685f50c0c51828be22124d844b11",
+          "base_sha": "c56f594cf8c6b0e51bb8c1332a14dfc452ba0b6c",
+          "commits": 7,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:08.932749-05:00",
+        "result": {
+          "run_id": "local-nested-r005-n07",
+          "sha": "91cf5a48c71a685f50c0c51828be22124d844b11",
+          "status": "passed",
+          "url": "$WORK/runs/local-nested-r005-n07.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:08.932749-05:00",
+          "started_at": "2026-12-16T05:50:08.93292-05:00",
+          "completed_at": "2026-12-16T05:50:12.820385-05:00",
+          "real_seconds": 3.887457542,
+          "modeled_seconds": 690,
+          "changes": [
+            "c0015",
+            "c0016",
+            "c0017",
+            "c0018",
+            "c0019",
+            "c0020",
+            "c0021"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r005-n01",
+          "sha": "a5693f9bd510840f5cdd74d89273a04e9414bbaa",
+          "base_sha": "c56f594cf8c6b0e51bb8c1332a14dfc452ba0b6c",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:08.932881-05:00",
+        "result": {
+          "run_id": "local-nested-r005-n01",
+          "sha": "a5693f9bd510840f5cdd74d89273a04e9414bbaa",
+          "status": "passed",
+          "url": "$WORK/runs/local-nested-r005-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:08.932881-05:00",
+          "started_at": "2026-12-16T05:50:08.932951-05:00",
+          "completed_at": "2026-12-16T05:50:11.873977-05:00",
+          "real_seconds": 2.941020625,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0015"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r005-n04",
+          "sha": "f233875b346954d7d9a89637e82762b8e0cd6402",
+          "base_sha": "c56f594cf8c6b0e51bb8c1332a14dfc452ba0b6c",
+          "commits": 4,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:08.933-05:00",
+        "result": {
+          "run_id": "local-nested-r005-n04",
+          "sha": "f233875b346954d7d9a89637e82762b8e0cd6402",
+          "status": "passed",
+          "url": "$WORK/runs/local-nested-r005-n04.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:08.933-05:00",
+          "started_at": "2026-12-16T05:50:08.933086-05:00",
+          "completed_at": "2026-12-16T05:50:12.39028-05:00",
+          "real_seconds": 3.457187167,
+          "modeled_seconds": 600,
+          "changes": [
+            "c0015",
+            "c0016",
+            "c0017",
+            "c0018"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r005-n13",
+          "sha": "6610e84367b616d2922e5ed0615d5bd209933905",
+          "base_sha": "c56f594cf8c6b0e51bb8c1332a14dfc452ba0b6c",
+          "commits": 13,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "failed",
+        "queued_at": "2026-12-16T05:50:08.933039-05:00",
+        "result": {
+          "run_id": "local-nested-r005-n13",
+          "sha": "6610e84367b616d2922e5ed0615d5bd209933905",
+          "status": "failed",
+          "url": "$WORK/runs/local-nested-r005-n13.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:08.933039-05:00",
+          "started_at": "2026-12-16T05:50:08.933094-05:00",
+          "completed_at": "2026-12-16T05:50:13.848988-05:00",
+          "real_seconds": 4.915884584,
+          "modeled_seconds": 870,
+          "changes": [
+            "c0015",
+            "c0016",
+            "c0017",
+            "c0018",
+            "c0019",
+            "c0020",
+            "c0021",
+            "c0022",
+            "c0023",
+            "c0024",
+            "c0025",
+            "c0026",
+            "c0027"
+          ],
+          "failed_tests": [
+            "TestChangeVerification",
+            "TestChangeVerification/c0022"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r006-n01",
+          "sha": "f7546ea6c3a1a43f4efa6654cfc8180c705929a5",
+          "base_sha": "91cf5a48c71a685f50c0c51828be22124d844b11",
+          "commits": 1,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:14.360701-05:00",
+        "result": {
+          "run_id": "local-nested-r006-n01",
+          "sha": "f7546ea6c3a1a43f4efa6654cfc8180c705929a5",
+          "status": "passed",
+          "url": "$WORK/runs/local-nested-r006-n01.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:14.360701-05:00",
+          "started_at": "2026-12-16T05:50:14.36088-05:00",
+          "completed_at": "2026-12-16T05:50:17.311403-05:00",
+          "real_seconds": 2.950517708,
+          "modeled_seconds": 510,
+          "changes": [
+            "c0022"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r006-n06",
+          "sha": "6610e84367b616d2922e5ed0615d5bd209933905",
+          "base_sha": "91cf5a48c71a685f50c0c51828be22124d844b11",
+          "commits": 6,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:14.360905-05:00",
+        "result": {
+          "run_id": "local-nested-r006-n06",
+          "sha": "6610e84367b616d2922e5ed0615d5bd209933905",
+          "status": "passed",
+          "url": "$WORK/runs/local-nested-r006-n06.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:14.360905-05:00",
+          "started_at": "2026-12-16T05:50:14.361003-05:00",
+          "completed_at": "2026-12-16T05:50:18.167937-05:00",
+          "real_seconds": 3.806926291,
+          "modeled_seconds": 660,
+          "changes": [
+            "c0022",
+            "c0023",
+            "c0024",
+            "c0025",
+            "c0026",
+            "c0027"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r006-n11",
+          "sha": "97b35a7e8f68f2d6ff777cf5592024bb88483adb",
+          "base_sha": "91cf5a48c71a685f50c0c51828be22124d844b11",
+          "commits": 11,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:14.361293-05:00",
+        "result": {
+          "run_id": "local-nested-r006-n11",
+          "sha": "97b35a7e8f68f2d6ff777cf5592024bb88483adb",
+          "status": "passed",
+          "url": "$WORK/runs/local-nested-r006-n11.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:14.361293-05:00",
+          "started_at": "2026-12-16T05:50:14.361424-05:00",
+          "completed_at": "2026-12-16T05:50:18.868978-05:00",
+          "real_seconds": 4.507545958,
+          "modeled_seconds": 810,
+          "changes": [
+            "c0022",
+            "c0023",
+            "c0024",
+            "c0025",
+            "c0026",
+            "c0027",
+            "c0028",
+            "c0029",
+            "c0030",
+            "c0031",
+            "c0032"
+          ]
+        },
+        "delivered": true
+      },
+      {
+        "request": {
+          "run_id": "local-nested-r006-n03",
+          "sha": "3e10cae6921c53aa9634e75dd2d9a06df8ed816b",
+          "base_sha": "91cf5a48c71a685f50c0c51828be22124d844b11",
+          "commits": 3,
+          "callback_url": "http://127.0.0.1:53178/results"
+        },
+        "status": "passed",
+        "queued_at": "2026-12-16T05:50:14.361435-05:00",
+        "result": {
+          "run_id": "local-nested-r006-n03",
+          "sha": "3e10cae6921c53aa9634e75dd2d9a06df8ed816b",
+          "status": "passed",
+          "url": "$WORK/runs/local-nested-r006-n03.log",
+          "executor": "local",
+          "queued_at": "2026-12-16T05:50:14.361435-05:00",
+          "started_at": "2026-12-16T05:50:14.361552-05:00",
+          "completed_at": "2026-12-16T05:50:17.671153-05:00",
+          "real_seconds": 3.3095945,
+          "modeled_seconds": 570,
+          "changes": [
+            "c0022",
+            "c0023",
+            "c0024"
+          ]
+        },
+        "delivered": true
+      }
+    ]
+  }
+}

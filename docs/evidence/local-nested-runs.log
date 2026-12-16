@@ -1,0 +1,860 @@
+==> local-nested-r001-n01 (round 1, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r001-n01 b04e1ea12f6501817fafd84de7431359259efac8
+Preparing worktree (detached HEAD b04e1ea)
+HEAD is now at b04e1ea change c0001
+pipeline: b04e1ea against base 7efb008: changes c0001
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0001
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0001 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-r001-n01 verified 1 change(s): modeled 8m30s, real 2.568s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.668s
+$ git worktree remove --force $WORK/worktrees/local-nested-r001-n01
+
+==> local-nested-r002-n05 (round 2, 5 commits, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r002-n05 8a6a4faee028acbfe61ccfa1e06d62f60af1b3b3
+Preparing worktree (detached HEAD 8a6a4fa)
+HEAD is now at 8a6a4fa change c0006
+pipeline: 8a6a4fa against base b04e1ea: changes c0002,c0003,c0004,c0005,c0006
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0002
+=== RUN   TestChangeVerification/c0003
+=== RUN   TestChangeVerification/c0004
+=== RUN   TestChangeVerification/c0005
+=== RUN   TestChangeVerification/c0006
+--- PASS: TestChangeVerification (0.78s)
+    --- PASS: TestChangeVerification/c0002 (0.16s)
+    --- PASS: TestChangeVerification/c0003 (0.16s)
+    --- PASS: TestChangeVerification/c0004 (0.15s)
+    --- PASS: TestChangeVerification/c0005 (0.16s)
+    --- PASS: TestChangeVerification/c0006 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-r002-n05 verified 5 change(s): modeled 10m30s, real 3.188s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	3.259s
+$ git worktree remove --force $WORK/worktrees/local-nested-r002-n05
+
+==> local-nested-r002-n03 (round 2, 3 commits, failed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r002-n03 35fb18d0a8ada7405366b3505d8fcfe309ef2b28
+Preparing worktree (detached HEAD 35fb18d)
+HEAD is now at 35fb18d change c0004
+pipeline: 35fb18d against base b04e1ea: changes c0002,c0003,c0004
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0002
+=== RUN   TestChangeVerification/c0003
+    changes_test.go:150: settlement for c0003 not confirmed within 50ms (flaky: the worker was busy)
+=== RUN   TestChangeVerification/c0004
+--- FAIL: TestChangeVerification (0.52s)
+    --- PASS: TestChangeVerification/c0002 (0.16s)
+    --- FAIL: TestChangeVerification/c0003 (0.20s)
+    --- PASS: TestChangeVerification/c0004 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+FAIL
+lab: run local-nested-r002-n03 verified 3 change(s): modeled 9m30s, real 2.929s (scale 0.005)
+FAIL	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	3.013s
+FAIL
+$ git worktree remove --force $WORK/worktrees/local-nested-r002-n03
+
+==> local-nested-r002-n02 (round 2, 2 commits, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r002-n02 5244345b2639d02fdb4256d9667244869380fa60
+Preparing worktree (detached HEAD 5244345)
+HEAD is now at 5244345 change c0003
+pipeline: 5244345 against base b04e1ea: changes c0002,c0003
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0002
+=== RUN   TestChangeVerification/c0003
+--- PASS: TestChangeVerification (0.31s)
+    --- PASS: TestChangeVerification/c0002 (0.16s)
+    --- PASS: TestChangeVerification/c0003 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-r002-n02 verified 2 change(s): modeled 9m0s, real 2.724s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.787s
+$ git worktree remove --force $WORK/worktrees/local-nested-r002-n02
+
+==> local-nested-r002-n01 (round 2, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r002-n01 8b8182a9a62925401e4a532f245ec7ea058b59ff
+Preparing worktree (detached HEAD 8b8182a)
+HEAD is now at 8b8182a change c0002
+pipeline: 8b8182a against base b04e1ea: changes c0002
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0002
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0002 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-r002-n01 verified 1 change(s): modeled 8m30s, real 2.565s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.638s
+$ git worktree remove --force $WORK/worktrees/local-nested-r002-n01
+
+==> local-nested-r003-n06 (round 3, 6 commits, failed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r003-n06 9d984876ebcff8275ce6b13063b8dabdb1c5b0aa
+Preparing worktree (detached HEAD 9d98487)
+HEAD is now at 9d98487 change c0012
+pipeline: 9d98487 against base 8a6a4fa: changes c0007,c0008,c0009,c0010,c0011,c0012
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0007
+=== RUN   TestChangeVerification/c0008
+=== RUN   TestChangeVerification/c0009
+    changes_test.go:150: settlement for c0009 not confirmed within 50ms (flaky: the worker was busy)
+=== RUN   TestChangeVerification/c0010
+=== RUN   TestChangeVerification/c0011
+=== RUN   TestChangeVerification/c0012
+--- FAIL: TestChangeVerification (0.98s)
+    --- PASS: TestChangeVerification/c0007 (0.15s)
+    --- PASS: TestChangeVerification/c0008 (0.16s)
+    --- FAIL: TestChangeVerification/c0009 (0.20s)
+    --- PASS: TestChangeVerification/c0010 (0.16s)
+    --- PASS: TestChangeVerification/c0011 (0.15s)
+    --- PASS: TestChangeVerification/c0012 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+FAIL
+lab: run local-nested-r003-n06 verified 6 change(s): modeled 11m0s, real 3.393s (scale 0.005)
+FAIL	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	3.457s
+FAIL
+$ git worktree remove --force $WORK/worktrees/local-nested-r003-n06
+
+==> local-nested-r003-n03 (round 3, 3 commits, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r003-n03 20a34997f804ba4956604c09713979d1bf5ddbb8
+Preparing worktree (detached HEAD 20a3499)
+HEAD is now at 20a3499 change c0009
+pipeline: 20a3499 against base 8a6a4fa: changes c0007,c0008,c0009
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0007
+=== RUN   TestChangeVerification/c0008
+=== RUN   TestChangeVerification/c0009
+--- PASS: TestChangeVerification (0.47s)
+    --- PASS: TestChangeVerification/c0007 (0.16s)
+    --- PASS: TestChangeVerification/c0008 (0.15s)
+    --- PASS: TestChangeVerification/c0009 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.61s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-r003-n03 verified 3 change(s): modeled 9m30s, real 2.882s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.943s
+$ git worktree remove --force $WORK/worktrees/local-nested-r003-n03
+
+==> local-nested-r003-n02 (round 3, 2 commits, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r003-n02 7dceaaf9a5250269a39b294b14b69f4ac33af2f0
+Preparing worktree (detached HEAD 7dceaaf)
+HEAD is now at 7dceaaf change c0008
+pipeline: 7dceaaf against base 8a6a4fa: changes c0007,c0008
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0007
+=== RUN   TestChangeVerification/c0008
+--- PASS: TestChangeVerification (0.31s)
+    --- PASS: TestChangeVerification/c0007 (0.16s)
+    --- PASS: TestChangeVerification/c0008 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-r003-n02 verified 2 change(s): modeled 9m0s, real 2.724s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.790s
+$ git worktree remove --force $WORK/worktrees/local-nested-r003-n02
+
+==> local-nested-r003-n01 (round 3, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r003-n01 ca24156821b1a563bc676e1f583ad3a2429528ea
+Preparing worktree (detached HEAD ca24156)
+HEAD is now at ca24156 change c0007
+pipeline: ca24156 against base 8a6a4fa: changes c0007
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0007
+--- PASS: TestChangeVerification (0.16s)
+    --- PASS: TestChangeVerification/c0007 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-r003-n01 verified 1 change(s): modeled 8m30s, real 2.569s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.645s
+$ git worktree remove --force $WORK/worktrees/local-nested-r003-n01
+
+==> local-nested-r004-n10 (round 4, 10 commits, failed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r004-n10 e8a9ab04d818c31aa244e573ee588bf9ec969e6b
+Preparing worktree (detached HEAD e8a9ab0)
+HEAD is now at e8a9ab0 change c0019
+pipeline: e8a9ab0 against base 20a3499: changes c0010,c0011,c0012,c0013,c0014,c0015,c0016,c0017,c0018,c0019
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0010
+=== RUN   TestChangeVerification/c0011
+=== RUN   TestChangeVerification/c0012
+=== RUN   TestChangeVerification/c0013
+=== RUN   TestChangeVerification/c0014
+=== RUN   TestChangeVerification/c0015
+=== RUN   TestChangeVerification/c0016
+=== RUN   TestChangeVerification/c0017
+=== RUN   TestChangeVerification/c0018
+    changes_test.go:150: settlement for c0018 not confirmed within 50ms (flaky: the worker was busy)
+=== RUN   TestChangeVerification/c0019
+--- FAIL: TestChangeVerification (1.59s)
+    --- PASS: TestChangeVerification/c0010 (0.16s)
+    --- PASS: TestChangeVerification/c0011 (0.15s)
+    --- PASS: TestChangeVerification/c0012 (0.15s)
+    --- PASS: TestChangeVerification/c0013 (0.15s)
+    --- PASS: TestChangeVerification/c0014 (0.15s)
+    --- PASS: TestChangeVerification/c0015 (0.15s)
+    --- PASS: TestChangeVerification/c0016 (0.16s)
+    --- PASS: TestChangeVerification/c0017 (0.16s)
+    --- FAIL: TestChangeVerification/c0018 (0.20s)
+    --- PASS: TestChangeVerification/c0019 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+FAIL
+lab: run local-nested-r004-n10 verified 10 change(s): modeled 13m0s, real 4.003s (scale 0.005)
+FAIL	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	4.069s
+FAIL
+$ git worktree remove --force $WORK/worktrees/local-nested-r004-n10
+
+==> local-nested-r004-n05 (round 4, 5 commits, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r004-n05 c56f594cf8c6b0e51bb8c1332a14dfc452ba0b6c
+Preparing worktree (detached HEAD c56f594)
+HEAD is now at c56f594 change c0014
+pipeline: c56f594 against base 20a3499: changes c0010,c0011,c0012,c0013,c0014
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0010
+=== RUN   TestChangeVerification/c0011
+=== RUN   TestChangeVerification/c0012
+=== RUN   TestChangeVerification/c0013
+=== RUN   TestChangeVerification/c0014
+--- PASS: TestChangeVerification (0.79s)
+    --- PASS: TestChangeVerification/c0010 (0.16s)
+    --- PASS: TestChangeVerification/c0011 (0.16s)
+    --- PASS: TestChangeVerification/c0012 (0.16s)
+    --- PASS: TestChangeVerification/c0013 (0.16s)
+    --- PASS: TestChangeVerification/c0014 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-r004-n05 verified 5 change(s): modeled 10m30s, real 3.196s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	3.259s
+$ git worktree remove --force $WORK/worktrees/local-nested-r004-n05
+
+==> local-nested-r004-n03 (round 4, 3 commits, failed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r004-n03 9d984876ebcff8275ce6b13063b8dabdb1c5b0aa
+Preparing worktree (detached HEAD 9d98487)
+HEAD is now at 9d98487 change c0012
+pipeline: 9d98487 against base 20a3499: changes c0010,c0011,c0012
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0010
+=== RUN   TestChangeVerification/c0011
+=== RUN   TestChangeVerification/c0012
+    changes_test.go:150: settlement for c0012 not confirmed within 50ms (flaky: the worker was busy)
+--- FAIL: TestChangeVerification (0.52s)
+    --- PASS: TestChangeVerification/c0010 (0.16s)
+    --- PASS: TestChangeVerification/c0011 (0.16s)
+    --- FAIL: TestChangeVerification/c0012 (0.20s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+FAIL
+lab: run local-nested-r004-n03 verified 3 change(s): modeled 9m30s, real 2.925s (scale 0.005)
+FAIL	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.995s
+FAIL
+$ git worktree remove --force $WORK/worktrees/local-nested-r004-n03
+
+==> local-nested-r004-n01 (round 4, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r004-n01 18cb1df502c2b2a672c70ed6db37f951b88cc169
+Preparing worktree (detached HEAD 18cb1df)
+HEAD is now at 18cb1df change c0010
+pipeline: 18cb1df against base 20a3499: changes c0010
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0010
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0010 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-r004-n01 verified 1 change(s): modeled 8m30s, real 2.565s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.642s
+$ git worktree remove --force $WORK/worktrees/local-nested-r004-n01
+
+==> local-nested-r005-n13 (round 5, 13 commits, failed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r005-n13 6610e84367b616d2922e5ed0615d5bd209933905
+Preparing worktree (detached HEAD 6610e84)
+HEAD is now at 6610e84 change c0027
+pipeline: 6610e84 against base c56f594: changes c0015,c0016,c0017,c0018,c0019,c0020,c0021,c0022,c0023,c0024,c0025,c0026,c0027
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0015
+=== RUN   TestChangeVerification/c0016
+=== RUN   TestChangeVerification/c0017
+=== RUN   TestChangeVerification/c0018
+=== RUN   TestChangeVerification/c0019
+=== RUN   TestChangeVerification/c0020
+=== RUN   TestChangeVerification/c0021
+=== RUN   TestChangeVerification/c0022
+    changes_test.go:150: settlement for c0022 not confirmed within 50ms (flaky: the worker was busy)
+=== RUN   TestChangeVerification/c0023
+=== RUN   TestChangeVerification/c0024
+=== RUN   TestChangeVerification/c0025
+=== RUN   TestChangeVerification/c0026
+=== RUN   TestChangeVerification/c0027
+--- FAIL: TestChangeVerification (2.07s)
+    --- PASS: TestChangeVerification/c0015 (0.16s)
+    --- PASS: TestChangeVerification/c0016 (0.15s)
+    --- PASS: TestChangeVerification/c0017 (0.16s)
+    --- PASS: TestChangeVerification/c0018 (0.16s)
+    --- PASS: TestChangeVerification/c0019 (0.16s)
+    --- PASS: TestChangeVerification/c0020 (0.15s)
+    --- PASS: TestChangeVerification/c0021 (0.16s)
+    --- FAIL: TestChangeVerification/c0022 (0.20s)
+    --- PASS: TestChangeVerification/c0023 (0.15s)
+    --- PASS: TestChangeVerification/c0024 (0.15s)
+    --- PASS: TestChangeVerification/c0025 (0.15s)
+    --- PASS: TestChangeVerification/c0026 (0.15s)
+    --- PASS: TestChangeVerification/c0027 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+FAIL
+lab: run local-nested-r005-n13 verified 13 change(s): modeled 14m30s, real 4.483s (scale 0.005)
+FAIL	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	4.545s
+FAIL
+$ git worktree remove --force $WORK/worktrees/local-nested-r005-n13
+
+==> local-nested-r005-n07 (round 5, 7 commits, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r005-n07 91cf5a48c71a685f50c0c51828be22124d844b11
+Preparing worktree (detached HEAD 91cf5a4)
+HEAD is now at 91cf5a4 change c0021
+pipeline: 91cf5a4 against base c56f594: changes c0015,c0016,c0017,c0018,c0019,c0020,c0021
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0015
+=== RUN   TestChangeVerification/c0016
+=== RUN   TestChangeVerification/c0017
+=== RUN   TestChangeVerification/c0018
+=== RUN   TestChangeVerification/c0019
+=== RUN   TestChangeVerification/c0020
+=== RUN   TestChangeVerification/c0021
+--- PASS: TestChangeVerification (1.09s)
+    --- PASS: TestChangeVerification/c0015 (0.16s)
+    --- PASS: TestChangeVerification/c0016 (0.15s)
+    --- PASS: TestChangeVerification/c0017 (0.15s)
+    --- PASS: TestChangeVerification/c0018 (0.16s)
+    --- PASS: TestChangeVerification/c0019 (0.16s)
+    --- PASS: TestChangeVerification/c0020 (0.16s)
+    --- PASS: TestChangeVerification/c0021 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-r005-n07 verified 7 change(s): modeled 11m30s, real 3.501s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	3.590s
+$ git worktree remove --force $WORK/worktrees/local-nested-r005-n07
+
+==> local-nested-r005-n04 (round 5, 4 commits, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r005-n04 f233875b346954d7d9a89637e82762b8e0cd6402
+Preparing worktree (detached HEAD f233875)
+HEAD is now at f233875 change c0018
+pipeline: f233875 against base c56f594: changes c0015,c0016,c0017,c0018
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0015
+=== RUN   TestChangeVerification/c0016
+=== RUN   TestChangeVerification/c0017
+=== RUN   TestChangeVerification/c0018
+--- PASS: TestChangeVerification (0.62s)
+    --- PASS: TestChangeVerification/c0015 (0.15s)
+    --- PASS: TestChangeVerification/c0016 (0.16s)
+    --- PASS: TestChangeVerification/c0017 (0.15s)
+    --- PASS: TestChangeVerification/c0018 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-r005-n04 verified 4 change(s): modeled 10m0s, real 3.039s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	3.111s
+$ git worktree remove --force $WORK/worktrees/local-nested-r005-n04
+
+==> local-nested-r005-n01 (round 5, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r005-n01 a5693f9bd510840f5cdd74d89273a04e9414bbaa
+Preparing worktree (detached HEAD a5693f9)
+HEAD is now at a5693f9 change c0015
+pipeline: a5693f9 against base c56f594: changes c0015
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0015
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0015 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-r005-n01 verified 1 change(s): modeled 8m30s, real 2.562s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.636s
+$ git worktree remove --force $WORK/worktrees/local-nested-r005-n01
+
+==> local-nested-r006-n11 (round 6, 11 commits, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r006-n11 97b35a7e8f68f2d6ff777cf5592024bb88483adb
+Preparing worktree (detached HEAD 97b35a7)
+HEAD is now at 97b35a7 change c0032
+pipeline: 97b35a7 against base 91cf5a4: changes c0022,c0023,c0024,c0025,c0026,c0027,c0028,c0029,c0030,c0031,c0032
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0022
+=== RUN   TestChangeVerification/c0023
+=== RUN   TestChangeVerification/c0024
+=== RUN   TestChangeVerification/c0025
+=== RUN   TestChangeVerification/c0026
+=== RUN   TestChangeVerification/c0027
+=== RUN   TestChangeVerification/c0028
+=== RUN   TestChangeVerification/c0029
+=== RUN   TestChangeVerification/c0030
+=== RUN   TestChangeVerification/c0031
+=== RUN   TestChangeVerification/c0032
+--- PASS: TestChangeVerification (1.70s)
+    --- PASS: TestChangeVerification/c0022 (0.16s)
+    --- PASS: TestChangeVerification/c0023 (0.15s)
+    --- PASS: TestChangeVerification/c0024 (0.15s)
+    --- PASS: TestChangeVerification/c0025 (0.15s)
+    --- PASS: TestChangeVerification/c0026 (0.16s)
+    --- PASS: TestChangeVerification/c0027 (0.16s)
+    --- PASS: TestChangeVerification/c0028 (0.16s)
+    --- PASS: TestChangeVerification/c0029 (0.15s)
+    --- PASS: TestChangeVerification/c0030 (0.16s)
+    --- PASS: TestChangeVerification/c0031 (0.15s)
+    --- PASS: TestChangeVerification/c0032 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-r006-n11 verified 11 change(s): modeled 13m30s, real 4.114s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	4.180s
+$ git worktree remove --force $WORK/worktrees/local-nested-r006-n11
+
+==> local-nested-r006-n06 (round 6, 6 commits, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r006-n06 6610e84367b616d2922e5ed0615d5bd209933905
+Preparing worktree (detached HEAD 6610e84)
+HEAD is now at 6610e84 change c0027
+pipeline: 6610e84 against base 91cf5a4: changes c0022,c0023,c0024,c0025,c0026,c0027
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0022
+=== RUN   TestChangeVerification/c0023
+=== RUN   TestChangeVerification/c0024
+=== RUN   TestChangeVerification/c0025
+=== RUN   TestChangeVerification/c0026
+=== RUN   TestChangeVerification/c0027
+--- PASS: TestChangeVerification (0.93s)
+    --- PASS: TestChangeVerification/c0022 (0.15s)
+    --- PASS: TestChangeVerification/c0023 (0.16s)
+    --- PASS: TestChangeVerification/c0024 (0.15s)
+    --- PASS: TestChangeVerification/c0025 (0.15s)
+    --- PASS: TestChangeVerification/c0026 (0.15s)
+    --- PASS: TestChangeVerification/c0027 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.61s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-r006-n06 verified 6 change(s): modeled 11m0s, real 3.345s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	3.405s
+$ git worktree remove --force $WORK/worktrees/local-nested-r006-n06
+
+==> local-nested-r006-n03 (round 6, 3 commits, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r006-n03 3e10cae6921c53aa9634e75dd2d9a06df8ed816b
+Preparing worktree (detached HEAD 3e10cae)
+HEAD is now at 3e10cae change c0024
+pipeline: 3e10cae against base 91cf5a4: changes c0022,c0023,c0024
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0022
+=== RUN   TestChangeVerification/c0023
+=== RUN   TestChangeVerification/c0024
+--- PASS: TestChangeVerification (0.47s)
+    --- PASS: TestChangeVerification/c0022 (0.15s)
+    --- PASS: TestChangeVerification/c0023 (0.16s)
+    --- PASS: TestChangeVerification/c0024 (0.16s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.60s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-r006-n03 verified 3 change(s): modeled 9m30s, real 2.879s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.944s
+$ git worktree remove --force $WORK/worktrees/local-nested-r006-n03
+
+==> local-nested-r006-n01 (round 6, 1 commit, passed) <==
+$ git worktree add --detach $WORK/worktrees/local-nested-r006-n01 f7546ea6c3a1a43f4efa6654cfc8180c705929a5
+Preparing worktree (detached HEAD f7546ea)
+HEAD is now at f7546ea change c0022
+pipeline: f7546ea against base 91cf5a4: changes c0022
+=== RUN   TestChangeVerification
+=== RUN   TestChangeVerification/c0022
+--- PASS: TestChangeVerification (0.15s)
+    --- PASS: TestChangeVerification/c0022 (0.15s)
+=== RUN   TestTransferMovesMoney
+--- PASS: TestTransferMovesMoney (0.00s)
+=== RUN   TestTransferRefusesOverdraft
+--- PASS: TestTransferRefusesOverdraft (0.00s)
+=== RUN   TestTransferRejectsBadInput
+--- PASS: TestTransferRejectsBadInput (0.00s)
+=== RUN   TestTotalIsConserved
+--- PASS: TestTotalIsConserved (0.00s)
+=== RUN   TestReplayExplainsBalances
+--- PASS: TestReplayExplainsBalances (0.00s)
+=== RUN   TestSettleConfirmsEveryEntry
+--- PASS: TestSettleConfirmsEveryEntry (0.00s)
+=== RUN   TestArtificiallySlowMonthEndReconcile
+--- PASS: TestArtificiallySlowMonthEndReconcile (0.90s)
+=== RUN   TestArtificiallySlowAuditReplay
+--- PASS: TestArtificiallySlowAuditReplay (0.61s)
+=== RUN   TestArtificiallySlowStatementExport
+--- PASS: TestArtificiallySlowStatementExport (0.30s)
+=== RUN   ExampleLedger_Transfer
+--- PASS: ExampleLedger_Transfer (0.00s)
+PASS
+lab: run local-nested-r006-n01 verified 1 change(s): modeled 8m30s, real 2.577s (scale 0.005)
+ok  	github.com/walkerrandolphsmith/ci-orchestration-lab/subject	2.656s
+$ git worktree remove --force $WORK/worktrees/local-nested-r006-n01
+

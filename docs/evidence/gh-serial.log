@@ -1,0 +1,143 @@
+==> receiver.log <==
+receiver: 2026/12/16 06:59:16.216363 listening on 127.0.0.1:55193 for pushes to lab/gh-serial, strategy serial, scheduler http://127.0.0.1:55194
+receiver: 2026/12/16 06:59:22.974527 baseline: first push seen: 6555007 is the starting verified-green point
+receiver: 2026/12/16 06:59:26.548269 queued: push to lab/gh-serial queued 1 commit(s); 1 pending
+receiver: 2026/12/16 06:59:27.058982 round 1: plan: 1 pending on top of 6555007, serial strategy: run shards of 1 (e8a3b32..e8a3b32) commits
+receiver: 2026/12/16 06:59:37.904397 queued: push to lab/gh-serial queued 1 commit(s); 2 pending
+receiver: 2026/12/16 06:59:49.591065 queued: push to lab/gh-serial queued 1 commit(s); 3 pending
+receiver: 2026/12/16 07:00:00.993816 queued: push to lab/gh-serial queued 1 commit(s); 4 pending
+receiver: 2026/12/16 07:00:01.174131 round 1: run gh-serial-r001-n01 (1 commits at e8a3b32) passed in 30.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791375250
+receiver: 2026/12/16 07:00:01.174164 round 1: advance: the only shard, 1 commit, passed (run gh-serial-r001-n01); verified-green moves to e8a3b32
+receiver: 2026/12/16 07:00:01.174171 round 1: requeue: 3 commit(s) after e8a3b32 stay pending for the next round
+receiver: 2026/12/16 07:00:01.504037 round 2: plan: 3 pending on top of e8a3b32, serial strategy: run shards of 1 (de6f85a..de6f85a) commits
+receiver: 2026/12/16 07:00:12.573843 queued: push to lab/gh-serial queued 1 commit(s); 4 pending
+receiver: 2026/12/16 07:00:24.204878 queued: push to lab/gh-serial queued 1 commit(s); 5 pending
+receiver: 2026/12/16 07:00:36.075611 queued: push to lab/gh-serial queued 1 commit(s); 6 pending
+receiver: 2026/12/16 07:00:41.182588 round 2: run gh-serial-r002-n01 (1 commits at de6f85a) passed in 36.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791468234
+receiver: 2026/12/16 07:00:41.182617 round 2: advance: the only shard, 1 commit, passed (run gh-serial-r002-n01); verified-green moves to de6f85a
+receiver: 2026/12/16 07:00:41.182634 round 2: requeue: 5 commit(s) after de6f85a stay pending for the next round
+receiver: 2026/12/16 07:00:41.684780 round 3: plan: 5 pending on top of de6f85a, serial strategy: run shards of 1 (3d1e1f2..3d1e1f2) commits
+receiver: 2026/12/16 07:00:47.488934 queued: push to lab/gh-serial queued 1 commit(s); 6 pending
+receiver: 2026/12/16 07:00:59.022639 queued: push to lab/gh-serial queued 1 commit(s); 7 pending
+receiver: 2026/12/16 07:01:10.593463 queued: push to lab/gh-serial queued 1 commit(s); 8 pending
+receiver: 2026/12/16 07:01:16.226494 round 3: run gh-serial-r003-n01 (1 commits at 3d1e1f2) passed in 29.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791602368
+receiver: 2026/12/16 07:01:16.226523 round 3: advance: the only shard, 1 commit, passed (run gh-serial-r003-n01); verified-green moves to 3d1e1f2
+receiver: 2026/12/16 07:01:16.226531 round 3: requeue: 7 commit(s) after 3d1e1f2 stay pending for the next round
+receiver: 2026/12/16 07:01:16.728612 round 4: plan: 7 pending on top of 3d1e1f2, serial strategy: run shards of 1 (549b5ca..549b5ca) commits
+receiver: 2026/12/16 07:01:21.973531 queued: push to lab/gh-serial queued 1 commit(s); 8 pending
+receiver: 2026/12/16 07:01:33.438570 queued: push to lab/gh-serial queued 1 commit(s); 9 pending
+receiver: 2026/12/16 07:01:45.613636 queued: push to lab/gh-serial queued 1 commit(s); 10 pending
+receiver: 2026/12/16 07:01:45.799309 round 4: run gh-serial-r004-n01 (1 commits at 549b5ca) passed in 25.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791712348
+receiver: 2026/12/16 07:01:45.799330 round 4: advance: the only shard, 1 commit, passed (run gh-serial-r004-n01); verified-green moves to 549b5ca
+receiver: 2026/12/16 07:01:45.799337 round 4: requeue: 9 commit(s) after 549b5ca stay pending for the next round
+receiver: 2026/12/16 07:01:46.121701 round 5: plan: 9 pending on top of 549b5ca, serial strategy: run shards of 1 (81c77b3..81c77b3) commits
+receiver: 2026/12/16 07:01:56.404736 queued: push to lab/gh-serial queued 1 commit(s); 10 pending
+receiver: 2026/12/16 07:02:07.917030 queued: push to lab/gh-serial queued 1 commit(s); 11 pending
+receiver: 2026/12/16 07:02:19.708351 queued: push to lab/gh-serial queued 1 commit(s); 12 pending
+receiver: 2026/12/16 07:02:20.277130 round 5: run gh-serial-r005-n01 (1 commits at 81c77b3) passed in 28.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791799205
+receiver: 2026/12/16 07:02:20.277166 round 5: advance: the only shard, 1 commit, passed (run gh-serial-r005-n01); verified-green moves to 81c77b3
+receiver: 2026/12/16 07:02:20.277179 round 5: requeue: 11 commit(s) after 81c77b3 stay pending for the next round
+receiver: 2026/12/16 07:02:20.777674 round 6: plan: 11 pending on top of 81c77b3, serial strategy: run shards of 1 (41fde21..41fde21) commits
+receiver: 2026/12/16 07:02:51.728318 round 6: run gh-serial-r006-n01 (1 commits at 41fde21) passed in 24.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791900534
+receiver: 2026/12/16 07:02:51.728376 round 6: advance: the only shard, 1 commit, passed (run gh-serial-r006-n01); verified-green moves to 41fde21
+receiver: 2026/12/16 07:02:51.728397 round 6: requeue: 10 commit(s) after 41fde21 stay pending for the next round
+receiver: 2026/12/16 07:02:52.230563 round 7: plan: 10 pending on top of 41fde21, serial strategy: run shards of 1 (3f49eab..3f49eab) commits
+receiver: 2026/12/16 07:03:26.155014 round 7: run gh-serial-r007-n01 (1 commits at 3f49eab) passed in 28.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791992864
+receiver: 2026/12/16 07:03:26.155048 round 7: advance: the only shard, 1 commit, passed (run gh-serial-r007-n01); verified-green moves to 3f49eab
+receiver: 2026/12/16 07:03:26.155057 round 7: requeue: 9 commit(s) after 3f49eab stay pending for the next round
+receiver: 2026/12/16 07:03:26.656000 round 8: plan: 9 pending on top of 3f49eab, serial strategy: run shards of 1 (e01a8a6..e01a8a6) commits
+receiver: 2026/12/16 07:03:55.672428 round 8: run gh-serial-r008-n01 (1 commits at e01a8a6) passed in 25.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792094739
+receiver: 2026/12/16 07:03:55.672472 round 8: advance: the only shard, 1 commit, passed (run gh-serial-r008-n01); verified-green moves to e01a8a6
+receiver: 2026/12/16 07:03:55.672487 round 8: requeue: 8 commit(s) after e01a8a6 stay pending for the next round
+receiver: 2026/12/16 07:03:56.173175 round 9: plan: 8 pending on top of e01a8a6, serial strategy: run shards of 1 (ab2534a..ab2534a) commits
+receiver: 2026/12/16 07:04:30.401656 round 9: run gh-serial-r009-n01 (1 commits at ab2534a) passed in 31.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792180875
+receiver: 2026/12/16 07:04:30.401688 round 9: advance: the only shard, 1 commit, passed (run gh-serial-r009-n01); verified-green moves to ab2534a
+receiver: 2026/12/16 07:04:30.401702 round 9: requeue: 7 commit(s) after ab2534a stay pending for the next round
+receiver: 2026/12/16 07:04:30.902662 round 10: plan: 7 pending on top of ab2534a, serial strategy: run shards of 1 (5135a4e..5135a4e) commits
+receiver: 2026/12/16 07:05:10.103537 round 10: run gh-serial-r010-n01 (1 commits at 5135a4e) passed in 32.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792286502
+receiver: 2026/12/16 07:05:10.103557 round 10: advance: the only shard, 1 commit, passed (run gh-serial-r010-n01); verified-green moves to 5135a4e
+receiver: 2026/12/16 07:05:10.103565 round 10: requeue: 6 commit(s) after 5135a4e stay pending for the next round
+receiver: 2026/12/16 07:05:10.605652 round 11: plan: 6 pending on top of 5135a4e, serial strategy: run shards of 1 (ffa839d..ffa839d) commits
+receiver: 2026/12/16 07:05:50.102389 round 11: run gh-serial-r011-n01 (1 commits at ffa839d) passed in 33.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792406271
+receiver: 2026/12/16 07:05:50.102429 round 11: advance: the only shard, 1 commit, passed (run gh-serial-r011-n01); verified-green moves to ffa839d
+receiver: 2026/12/16 07:05:50.102441 round 11: requeue: 5 commit(s) after ffa839d stay pending for the next round
+receiver: 2026/12/16 07:05:50.603051 round 12: plan: 5 pending on top of ffa839d, serial strategy: run shards of 1 (702502a..702502a) commits
+receiver: 2026/12/16 07:06:24.905369 round 12: run gh-serial-r012-n01 (1 commits at 702502a) passed in 31.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792529933
+receiver: 2026/12/16 07:06:24.905407 round 12: advance: the only shard, 1 commit, passed (run gh-serial-r012-n01); verified-green moves to 702502a
+receiver: 2026/12/16 07:06:24.905419 round 12: requeue: 4 commit(s) after 702502a stay pending for the next round
+receiver: 2026/12/16 07:06:25.406919 round 13: plan: 4 pending on top of 702502a, serial strategy: run shards of 1 (0d4a9e8..0d4a9e8) commits
+receiver: 2026/12/16 07:06:56.401157 round 13: run gh-serial-r013-n01 (1 commits at 0d4a9e8) passed in 27.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792641981
+receiver: 2026/12/16 07:06:56.401206 round 13: advance: the only shard, 1 commit, passed (run gh-serial-r013-n01); verified-green moves to 0d4a9e8
+receiver: 2026/12/16 07:06:56.401224 round 13: requeue: 3 commit(s) after 0d4a9e8 stay pending for the next round
+receiver: 2026/12/16 07:06:56.902945 round 14: plan: 3 pending on top of 0d4a9e8, serial strategy: run shards of 1 (9088b68..9088b68) commits
+receiver: 2026/12/16 07:07:30.655948 round 14: run gh-serial-r014-n01 (1 commits at 9088b68) failed in 31.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792725914
+receiver: 2026/12/16 07:07:30.655984 round 14: requeue: every shard failed (1 commit), so no commit is verified and all are requeued (1 round(s) in a row)
+receiver: 2026/12/16 07:07:31.158157 round 15: plan: 3 pending on top of 0d4a9e8, serial strategy: run shards of 1 (9088b68..9088b68) commits
+receiver: 2026/12/16 07:08:10.139101 round 15: run gh-serial-r015-n01 (1 commits at 9088b68) passed in 32.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792830785
+receiver: 2026/12/16 07:08:10.139212 round 15: advance: the only shard, 1 commit, passed (run gh-serial-r015-n01); verified-green moves to 9088b68
+receiver: 2026/12/16 07:08:10.139257 round 15: requeue: 2 commit(s) after 9088b68 stay pending for the next round
+receiver: 2026/12/16 07:08:10.641448 round 16: plan: 2 pending on top of 9088b68, serial strategy: run shards of 1 (e875568..e875568) commits
+receiver: 2026/12/16 07:08:39.014678 round 16: run gh-serial-r016-n01 (1 commits at e875568) passed in 23.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792948818
+receiver: 2026/12/16 07:08:39.014787 round 16: advance: the only shard, 1 commit, passed (run gh-serial-r016-n01); verified-green moves to e875568
+receiver: 2026/12/16 07:08:39.014819 round 16: requeue: 1 commit(s) after e875568 stay pending for the next round
+receiver: 2026/12/16 07:08:39.516403 round 17: plan: 1 pending on top of e875568, serial strategy: run shards of 1 (6c5ffc2..6c5ffc2) commits
+receiver: 2026/12/16 07:09:07.745159 round 17: run gh-serial-r017-n01 (1 commits at 6c5ffc2) passed in 26.0s real, 8m30s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49793031484
+receiver: 2026/12/16 07:09:07.745186 round 17: advance: the only shard, 1 commit, passed (run gh-serial-r017-n01); verified-green moves to 6c5ffc2
+
+==> scheduler.log <==
+scheduler: 2026/12/16 06:59:16.261882 listening on 127.0.0.1:55194, executor github, concurrency 4
+scheduler: 2026/12/16 06:59:27.066765 queued gh-serial-r001-n01: 1 commit(s) at e8a3b32 on 6555007
+scheduler: 2026/12/16 06:59:27.066816 start gh-serial-r001-n01 on github (1 running)
+scheduler: 2026/12/16 07:00:01.173702 done gh-serial-r001-n01: passed in 30.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791375250
+scheduler: 2026/12/16 07:00:01.509742 queued gh-serial-r002-n01: 1 commit(s) at de6f85a on e8a3b32
+scheduler: 2026/12/16 07:00:01.509768 start gh-serial-r002-n01 on github (1 running)
+scheduler: 2026/12/16 07:00:41.182338 done gh-serial-r002-n01: passed in 36.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791468234
+scheduler: 2026/12/16 07:00:41.693292 queued gh-serial-r003-n01: 1 commit(s) at 3d1e1f2 on de6f85a
+scheduler: 2026/12/16 07:00:41.693377 start gh-serial-r003-n01 on github (1 running)
+scheduler: 2026/12/16 07:01:16.226257 done gh-serial-r003-n01: passed in 29.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791602368
+scheduler: 2026/12/16 07:01:16.733989 queued gh-serial-r004-n01: 1 commit(s) at 549b5ca on 3d1e1f2
+scheduler: 2026/12/16 07:01:16.734032 start gh-serial-r004-n01 on github (1 running)
+scheduler: 2026/12/16 07:01:45.799104 done gh-serial-r004-n01: passed in 25.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791712348
+scheduler: 2026/12/16 07:01:46.129467 queued gh-serial-r005-n01: 1 commit(s) at 81c77b3 on 549b5ca
+scheduler: 2026/12/16 07:01:46.129534 start gh-serial-r005-n01 on github (1 running)
+scheduler: 2026/12/16 07:02:20.276925 done gh-serial-r005-n01: passed in 28.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791799205
+scheduler: 2026/12/16 07:02:20.784946 queued gh-serial-r006-n01: 1 commit(s) at 41fde21 on 81c77b3
+scheduler: 2026/12/16 07:02:20.784990 start gh-serial-r006-n01 on github (1 running)
+scheduler: 2026/12/16 07:02:51.727963 done gh-serial-r006-n01: passed in 24.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791900534
+scheduler: 2026/12/16 07:02:52.239055 queued gh-serial-r007-n01: 1 commit(s) at 3f49eab on 41fde21
+scheduler: 2026/12/16 07:02:52.239134 start gh-serial-r007-n01 on github (1 running)
+scheduler: 2026/12/16 07:03:26.154774 done gh-serial-r007-n01: passed in 28.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49791992864
+scheduler: 2026/12/16 07:03:26.662540 queued gh-serial-r008-n01: 1 commit(s) at e01a8a6 on 3f49eab
+scheduler: 2026/12/16 07:03:26.662592 start gh-serial-r008-n01 on github (1 running)
+scheduler: 2026/12/16 07:03:55.672066 done gh-serial-r008-n01: passed in 25.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792094739
+scheduler: 2026/12/16 07:03:56.179735 queued gh-serial-r009-n01: 1 commit(s) at ab2534a on e01a8a6
+scheduler: 2026/12/16 07:03:56.179804 start gh-serial-r009-n01 on github (1 running)
+scheduler: 2026/12/16 07:04:30.401413 done gh-serial-r009-n01: passed in 31.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792180875
+scheduler: 2026/12/16 07:04:30.908408 queued gh-serial-r010-n01: 1 commit(s) at 5135a4e on ab2534a
+scheduler: 2026/12/16 07:04:30.908451 start gh-serial-r010-n01 on github (1 running)
+scheduler: 2026/12/16 07:05:10.103343 done gh-serial-r010-n01: passed in 32.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792286502
+scheduler: 2026/12/16 07:05:10.611074 queued gh-serial-r011-n01: 1 commit(s) at ffa839d on 5135a4e
+scheduler: 2026/12/16 07:05:10.611119 start gh-serial-r011-n01 on github (1 running)
+scheduler: 2026/12/16 07:05:50.102137 done gh-serial-r011-n01: passed in 33.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792406271
+scheduler: 2026/12/16 07:05:50.609488 queued gh-serial-r012-n01: 1 commit(s) at 702502a on ffa839d
+scheduler: 2026/12/16 07:05:50.609572 start gh-serial-r012-n01 on github (1 running)
+scheduler: 2026/12/16 07:06:24.905130 done gh-serial-r012-n01: passed in 31.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792529933
+scheduler: 2026/12/16 07:06:25.413651 queued gh-serial-r013-n01: 1 commit(s) at 0d4a9e8 on 702502a
+scheduler: 2026/12/16 07:06:25.413700 start gh-serial-r013-n01 on github (1 running)
+scheduler: 2026/12/16 07:06:56.400845 done gh-serial-r013-n01: passed in 27.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792641981
+scheduler: 2026/12/16 07:06:56.909844 queued gh-serial-r014-n01: 1 commit(s) at 9088b68 on 0d4a9e8
+scheduler: 2026/12/16 07:06:56.909879 start gh-serial-r014-n01 on github (1 running)
+scheduler: 2026/12/16 07:07:30.655671 done gh-serial-r014-n01: failed in 31.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792725914
+scheduler: 2026/12/16 07:07:31.166879 queued gh-serial-r015-n01: 1 commit(s) at 9088b68 on 0d4a9e8
+scheduler: 2026/12/16 07:07:31.166962 start gh-serial-r015-n01 on github (1 running)
+scheduler: 2026/12/16 07:08:10.138430 done gh-serial-r015-n01: passed in 32.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792830785
+scheduler: 2026/12/16 07:08:10.649204 queued gh-serial-r016-n01: 1 commit(s) at e875568 on 9088b68
+scheduler: 2026/12/16 07:08:10.649285 start gh-serial-r016-n01 on github (1 running)
+scheduler: 2026/12/16 07:08:39.014157 done gh-serial-r016-n01: passed in 23.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49792948818
+scheduler: 2026/12/16 07:08:39.523927 queued gh-serial-r017-n01: 1 commit(s) at 6c5ffc2 on e875568
+scheduler: 2026/12/16 07:08:39.523988 start gh-serial-r017-n01 on github (1 running)
+scheduler: 2026/12/16 07:09:07.744939 done gh-serial-r017-n01: passed in 26.0s real, 510s modeled https://github.com/walkerrandolphsmith/ci-orchestration-lab/actions/runs/49793031484
+
+==> forward.log <==
+Forwarding Webhook events from GitHub...
+

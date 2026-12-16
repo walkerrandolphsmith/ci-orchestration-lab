@@ -1,0 +1,109 @@
+==> receiver.log <==
+receiver: 2026/12/16 05:52:11.938855 listening on 127.0.0.1:53259 for pushes to lab/local-nested-broken, strategy nested, scheduler http://127.0.0.1:53260
+receiver: 2026/12/16 05:52:12.109577 baseline: first push seen: 7efb008 is the starting verified-green point
+receiver: 2026/12/16 05:52:12.109595 queued: push to lab/local-nested-broken queued 1 commit(s); 1 pending
+receiver: 2026/12/16 05:52:12.440769 round 1: plan: 1 pending on top of 7efb008, nested strategy: run shards of 1 (95ca86e..95ca86e) commits
+receiver: 2026/12/16 05:52:12.702633 queued: push to lab/local-nested-broken queued 1 commit(s); 2 pending
+receiver: 2026/12/16 05:52:13.316666 queued: push to lab/local-nested-broken queued 1 commit(s); 3 pending
+receiver: 2026/12/16 05:52:13.927852 queued: push to lab/local-nested-broken queued 1 commit(s); 4 pending
+receiver: 2026/12/16 05:52:14.539921 queued: push to lab/local-nested-broken queued 1 commit(s); 5 pending
+receiver: 2026/12/16 05:52:15.152119 queued: push to lab/local-nested-broken queued 1 commit(s); 6 pending
+receiver: 2026/12/16 05:52:15.373587 round 1: run local-nested-broken-r001-n01 (1 commits at 95ca86e) passed in 2.9s real, 8m30s modeled $WORK/runs/local-nested-broken-r001-n01.log
+receiver: 2026/12/16 05:52:15.373626 round 1: advance: the only shard, 1 commit, passed (run local-nested-broken-r001-n01); verified-green moves to 95ca86e
+receiver: 2026/12/16 05:52:15.373632 round 1: requeue: 5 commit(s) after 95ca86e stay pending for the next round
+receiver: 2026/12/16 05:52:15.659270 round 2: plan: 5 pending on top of 95ca86e, nested strategy: run shards of 5 (9796f25..72e4822), 3 (9796f25..780c339), 2 (9796f25..cab8c72), 1 (9796f25..9796f25) commits
+receiver: 2026/12/16 05:52:15.759327 queued: push to lab/local-nested-broken queued 1 commit(s); 6 pending
+receiver: 2026/12/16 05:52:16.379565 queued: push to lab/local-nested-broken queued 1 commit(s); 7 pending
+receiver: 2026/12/16 05:52:16.983567 queued: push to lab/local-nested-broken queued 1 commit(s); 8 pending
+receiver: 2026/12/16 05:52:17.578969 queued: push to lab/local-nested-broken queued 1 commit(s); 9 pending
+receiver: 2026/12/16 05:52:18.173677 queued: push to lab/local-nested-broken queued 1 commit(s); 10 pending
+receiver: 2026/12/16 05:52:18.658879 round 2: run local-nested-broken-r002-n01 (1 commits at 9796f25) passed in 3.0s real, 8m30s modeled $WORK/runs/local-nested-broken-r002-n01.log
+receiver: 2026/12/16 05:52:18.766317 queued: push to lab/local-nested-broken queued 1 commit(s); 11 pending
+receiver: 2026/12/16 05:52:18.778299 round 2: run local-nested-broken-r002-n02 (2 commits at cab8c72) passed in 3.1s real, 9m0s modeled $WORK/runs/local-nested-broken-r002-n02.log
+receiver: 2026/12/16 05:52:18.987133 round 2: run local-nested-broken-r002-n03 (3 commits at 780c339) passed in 3.3s real, 9m30s modeled $WORK/runs/local-nested-broken-r002-n03.log
+receiver: 2026/12/16 05:52:19.317576 round 2: run local-nested-broken-r002-n05 (5 commits at 72e4822) failed in 3.7s real, 10m30s modeled $WORK/runs/local-nested-broken-r002-n05.log
+receiver: 2026/12/16 05:52:19.317596 round 2: fallback: shard of 5 commits failed, so fall back to the largest passing shard, 3 commits (run local-nested-broken-r002-n03); verified-green moves to 780c339
+receiver: 2026/12/16 05:52:19.317605 round 2: requeue: 8 commit(s) after 780c339 stay pending for the next round
+receiver: 2026/12/16 05:52:19.364351 queued: push to lab/local-nested-broken queued 1 commit(s); 9 pending
+receiver: 2026/12/16 05:52:19.818186 round 3: plan: 9 pending on top of 780c339, nested strategy: run shards of 9 (f155934..2ff442b), 5 (f155934..9c7c3d9), 3 (f155934..2518066), 1 (f155934..f155934) commits
+receiver: 2026/12/16 05:52:19.984801 queued: push to lab/local-nested-broken queued 1 commit(s); 10 pending
+receiver: 2026/12/16 05:52:20.592876 queued: push to lab/local-nested-broken queued 1 commit(s); 11 pending
+receiver: 2026/12/16 05:52:21.215200 queued: push to lab/local-nested-broken queued 1 commit(s); 12 pending
+receiver: 2026/12/16 05:52:21.830116 queued: push to lab/local-nested-broken queued 1 commit(s); 13 pending
+receiver: 2026/12/16 05:52:22.434935 queued: push to lab/local-nested-broken queued 1 commit(s); 14 pending
+receiver: 2026/12/16 05:52:22.762711 round 3: run local-nested-broken-r003-n01 (1 commits at f155934) passed in 2.9s real, 8m30s modeled $WORK/runs/local-nested-broken-r003-n01.log
+receiver: 2026/12/16 05:52:23.035298 queued: push to lab/local-nested-broken queued 1 commit(s); 15 pending
+receiver: 2026/12/16 05:52:23.137071 round 3: run local-nested-broken-r003-n03 (3 commits at 2518066) passed in 3.3s real, 9m30s modeled $WORK/runs/local-nested-broken-r003-n03.log
+receiver: 2026/12/16 05:52:23.422031 round 3: run local-nested-broken-r003-n05 (5 commits at 9c7c3d9) passed in 3.6s real, 10m30s modeled $WORK/runs/local-nested-broken-r003-n05.log
+receiver: 2026/12/16 05:52:23.636538 queued: push to lab/local-nested-broken queued 1 commit(s); 16 pending
+receiver: 2026/12/16 05:52:23.999025 round 3: run local-nested-broken-r003-n09 (9 commits at 2ff442b) failed in 4.2s real, 12m30s modeled $WORK/runs/local-nested-broken-r003-n09.log
+receiver: 2026/12/16 05:52:23.999047 round 3: fallback: shard of 9 commits failed, so fall back to the largest passing shard, 5 commits (run local-nested-broken-r003-n05); verified-green moves to 9c7c3d9
+receiver: 2026/12/16 05:52:23.999053 round 3: requeue: 11 commit(s) after 9c7c3d9 stay pending for the next round
+receiver: 2026/12/16 05:52:24.143587 round 4: plan: 11 pending on top of 9c7c3d9, nested strategy: run shards of 11 (4d19be3..3757bee), 6 (4d19be3..61ef33a), 3 (4d19be3..1a93da5), 1 (4d19be3..4d19be3) commits
+receiver: 2026/12/16 05:52:24.230980 queued: push to lab/local-nested-broken queued 1 commit(s); 12 pending
+receiver: 2026/12/16 05:52:24.822199 queued: push to lab/local-nested-broken queued 1 commit(s); 13 pending
+receiver: 2026/12/16 05:52:25.411533 queued: push to lab/local-nested-broken queued 1 commit(s); 14 pending
+receiver: 2026/12/16 05:52:26.005990 queued: push to lab/local-nested-broken queued 1 commit(s); 15 pending
+receiver: 2026/12/16 05:52:27.069464 round 4: run local-nested-broken-r004-n01 (1 commits at 4d19be3) failed in 2.9s real, 8m30s modeled $WORK/runs/local-nested-broken-r004-n01.log
+receiver: 2026/12/16 05:52:27.517167 round 4: run local-nested-broken-r004-n03 (3 commits at 1a93da5) failed in 3.4s real, 9m30s modeled $WORK/runs/local-nested-broken-r004-n03.log
+receiver: 2026/12/16 05:52:27.942553 round 4: run local-nested-broken-r004-n06 (6 commits at 61ef33a) failed in 3.8s real, 11m0s modeled $WORK/runs/local-nested-broken-r004-n06.log
+receiver: 2026/12/16 05:52:28.711319 round 4: run local-nested-broken-r004-n11 (11 commits at 3757bee) passed in 4.6s real, 13m30s modeled $WORK/runs/local-nested-broken-r004-n11.log
+receiver: 2026/12/16 05:52:28.711344 round 4: advance: the largest shard, 11 commits, passed (run local-nested-broken-r004-n11); verified-green moves to 3757bee
+receiver: 2026/12/16 05:52:28.711353 round 4: requeue: 4 commit(s) after 3757bee stay pending for the next round
+receiver: 2026/12/16 05:52:29.213520 round 5: plan: 4 pending on top of 3757bee, nested strategy: run shards of 4 (4898509..9ab1ef1), 2 (4898509..58826ae), 1 (4898509..4898509) commits
+receiver: 2026/12/16 05:52:32.191967 round 5: run local-nested-broken-r005-n01 (1 commits at 4898509) passed in 3.0s real, 8m30s modeled $WORK/runs/local-nested-broken-r005-n01.log
+receiver: 2026/12/16 05:52:32.324555 round 5: run local-nested-broken-r005-n02 (2 commits at 58826ae) passed in 3.1s real, 9m0s modeled $WORK/runs/local-nested-broken-r005-n02.log
+receiver: 2026/12/16 05:52:32.679967 round 5: run local-nested-broken-r005-n04 (4 commits at 9ab1ef1) passed in 3.5s real, 10m0s modeled $WORK/runs/local-nested-broken-r005-n04.log
+receiver: 2026/12/16 05:52:32.679990 round 5: advance: the largest shard, 4 commits, passed (run local-nested-broken-r005-n04); verified-green moves to 9ab1ef1
+
+==> scheduler.log <==
+scheduler: 2026/12/16 05:52:11.939746 listening on 127.0.0.1:53260, executor local, concurrency 4
+scheduler: 2026/12/16 05:52:12.449895 queued local-nested-broken-r001-n01: 1 commit(s) at 95ca86e on 7efb008
+scheduler: 2026/12/16 05:52:12.449992 start local-nested-broken-r001-n01 on local (1 running)
+scheduler: 2026/12/16 05:52:15.372788 done local-nested-broken-r001-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-nested-broken-r001-n01.log
+scheduler: 2026/12/16 05:52:15.664387 queued local-nested-broken-r002-n01: 1 commit(s) at 9796f25 on 95ca86e
+scheduler: 2026/12/16 05:52:15.664410 start local-nested-broken-r002-n01 on local (1 running)
+scheduler: 2026/12/16 05:52:15.664801 queued local-nested-broken-r002-n05: 5 commit(s) at 72e4822 on 95ca86e
+scheduler: 2026/12/16 05:52:15.664824 queued local-nested-broken-r002-n02: 2 commit(s) at cab8c72 on 95ca86e
+scheduler: 2026/12/16 05:52:15.664832 start local-nested-broken-r002-n02 on local (3 running)
+scheduler: 2026/12/16 05:52:15.664868 queued local-nested-broken-r002-n03: 3 commit(s) at 780c339 on 95ca86e
+scheduler: 2026/12/16 05:52:15.664819 start local-nested-broken-r002-n05 on local (2 running)
+scheduler: 2026/12/16 05:52:15.664958 start local-nested-broken-r002-n03 on local (4 running)
+scheduler: 2026/12/16 05:52:18.658576 done local-nested-broken-r002-n01: passed in 3.0s real, 510s modeled $WORK/runs/local-nested-broken-r002-n01.log
+scheduler: 2026/12/16 05:52:18.778155 done local-nested-broken-r002-n02: passed in 3.1s real, 540s modeled $WORK/runs/local-nested-broken-r002-n02.log
+scheduler: 2026/12/16 05:52:18.986891 done local-nested-broken-r002-n03: passed in 3.3s real, 570s modeled $WORK/runs/local-nested-broken-r002-n03.log
+scheduler: 2026/12/16 05:52:19.317356 done local-nested-broken-r002-n05: failed in 3.7s real, 630s modeled $WORK/runs/local-nested-broken-r002-n05.log
+scheduler: 2026/12/16 05:52:19.824332 queued local-nested-broken-r003-n01: 1 commit(s) at f155934 on 780c339
+scheduler: 2026/12/16 05:52:19.824353 queued local-nested-broken-r003-n09: 9 commit(s) at 2ff442b on 780c339
+scheduler: 2026/12/16 05:52:19.824351 start local-nested-broken-r003-n01 on local (1 running)
+scheduler: 2026/12/16 05:52:19.824398 start local-nested-broken-r003-n09 on local (2 running)
+scheduler: 2026/12/16 05:52:19.824509 queued local-nested-broken-r003-n05: 5 commit(s) at 9c7c3d9 on 780c339
+scheduler: 2026/12/16 05:52:19.824708 start local-nested-broken-r003-n05 on local (3 running)
+scheduler: 2026/12/16 05:52:19.824740 queued local-nested-broken-r003-n03: 3 commit(s) at 2518066 on 780c339
+scheduler: 2026/12/16 05:52:19.824777 start local-nested-broken-r003-n03 on local (4 running)
+scheduler: 2026/12/16 05:52:22.762409 done local-nested-broken-r003-n01: passed in 2.9s real, 510s modeled $WORK/runs/local-nested-broken-r003-n01.log
+scheduler: 2026/12/16 05:52:23.136860 done local-nested-broken-r003-n03: passed in 3.3s real, 570s modeled $WORK/runs/local-nested-broken-r003-n03.log
+scheduler: 2026/12/16 05:52:23.421783 done local-nested-broken-r003-n05: passed in 3.6s real, 630s modeled $WORK/runs/local-nested-broken-r003-n05.log
+scheduler: 2026/12/16 05:52:23.998807 done local-nested-broken-r003-n09: failed in 4.2s real, 750s modeled $WORK/runs/local-nested-broken-r003-n09.log
+scheduler: 2026/12/16 05:52:24.148644 queued local-nested-broken-r004-n06: 6 commit(s) at 61ef33a on 9c7c3d9
+scheduler: 2026/12/16 05:52:24.148691 queued local-nested-broken-r004-n01: 1 commit(s) at 4d19be3 on 9c7c3d9
+scheduler: 2026/12/16 05:52:24.148770 start local-nested-broken-r004-n06 on local (1 running)
+scheduler: 2026/12/16 05:52:24.148777 start local-nested-broken-r004-n01 on local (2 running)
+scheduler: 2026/12/16 05:52:24.148794 queued local-nested-broken-r004-n03: 3 commit(s) at 1a93da5 on 9c7c3d9
+scheduler: 2026/12/16 05:52:24.148833 queued local-nested-broken-r004-n11: 11 commit(s) at 3757bee on 9c7c3d9
+scheduler: 2026/12/16 05:52:24.148848 start local-nested-broken-r004-n11 on local (3 running)
+scheduler: 2026/12/16 05:52:24.148849 start local-nested-broken-r004-n03 on local (4 running)
+scheduler: 2026/12/16 05:52:27.068931 done local-nested-broken-r004-n01: failed in 2.9s real, 510s modeled $WORK/runs/local-nested-broken-r004-n01.log
+scheduler: 2026/12/16 05:52:27.516869 done local-nested-broken-r004-n03: failed in 3.4s real, 570s modeled $WORK/runs/local-nested-broken-r004-n03.log
+scheduler: 2026/12/16 05:52:27.942265 done local-nested-broken-r004-n06: failed in 3.8s real, 660s modeled $WORK/runs/local-nested-broken-r004-n06.log
+scheduler: 2026/12/16 05:52:28.711066 done local-nested-broken-r004-n11: passed in 4.6s real, 810s modeled $WORK/runs/local-nested-broken-r004-n11.log
+scheduler: 2026/12/16 05:52:29.222138 queued local-nested-broken-r005-n02: 2 commit(s) at 58826ae on 3757bee
+scheduler: 2026/12/16 05:52:29.222257 queued local-nested-broken-r005-n04: 4 commit(s) at 9ab1ef1 on 3757bee
+scheduler: 2026/12/16 05:52:29.222237 start local-nested-broken-r005-n02 on local (1 running)
+scheduler: 2026/12/16 05:52:29.222380 queued local-nested-broken-r005-n01: 1 commit(s) at 4898509 on 3757bee
+scheduler: 2026/12/16 05:52:29.222442 start local-nested-broken-r005-n04 on local (2 running)
+scheduler: 2026/12/16 05:52:29.222522 start local-nested-broken-r005-n01 on local (3 running)
+scheduler: 2026/12/16 05:52:32.191681 done local-nested-broken-r005-n01: passed in 3.0s real, 510s modeled $WORK/runs/local-nested-broken-r005-n01.log
+scheduler: 2026/12/16 05:52:32.324303 done local-nested-broken-r005-n02: passed in 3.1s real, 540s modeled $WORK/runs/local-nested-broken-r005-n02.log
+scheduler: 2026/12/16 05:52:32.679679 done local-nested-broken-r005-n04: passed in 3.5s real, 600s modeled $WORK/runs/local-nested-broken-r005-n04.log
+
