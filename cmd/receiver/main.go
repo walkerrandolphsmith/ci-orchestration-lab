@@ -23,7 +23,7 @@ import (
 func main() {
 	addr := flag.String("addr", envOr("LAB_RECEIVER_ADDR", "127.0.0.1:8080"), "listen address")
 	branch := flag.String("branch", envOr("LAB_BRANCH", "lab/trunk"), "orchestrated branch (never main)")
-	strat := flag.String("strategy", envOr("LAB_STRATEGY", strategy.Nested), "nested or serial")
+	strat := flag.String("strategy", envOr("LAB_STRATEGY", strategy.Nested), "nested, batch or serial")
 	maxBatch := flag.Int("max-batch", 16, "largest shard, in commits")
 	storePath := flag.String("store", envOr("LAB_RECEIVER_STORE", "var/receiver-state.json"), "state file")
 	schedURL := flag.String("scheduler", envOr("LAB_SCHEDULER_URL", "http://127.0.0.1:8081"), "scheduler base URL")

@@ -85,7 +85,7 @@ func runCmd(args []string) error {
 	var interval time.Duration
 	fs.StringVar(&o.cfg.Name, "name", "", "experiment name; names the evidence files (default <mode>-<strategy>)")
 	fs.StringVar(&o.cfg.Mode, "mode", "local", "local or github")
-	fs.StringVar(&o.cfg.Strategy, "strategy", strategy.Nested, "nested or serial")
+	fs.StringVar(&o.cfg.Strategy, "strategy", strategy.Nested, "nested, batch or serial")
 	fs.StringVar(&o.cfg.Branch, "branch", "", "orchestrated branch (default lab/<name>); must start with lab/")
 	fs.IntVar(&o.cfg.Commits, "commits", 24, "commits to produce")
 	fs.DurationVar(&interval, "interval", 1500*time.Millisecond, "time between pushes")
@@ -125,7 +125,8 @@ func runCmd(args []string) error {
 	if (o.cfg.Broken == 0) != (o.cfg.Fix == 0) || (o.cfg.Fix != 0 && o.cfg.Fix <= o.cfg.Broken) {
 		return errors.New("-broken and -fix go together, and the fix comes after the broken commit")
 	}
-	return run(o)
+	_, err := run(o)
+	return err
 }
 
 type proc struct {
@@ -191,7 +192,9 @@ func (p *proc) wait(pgid int, timeout time.Duration) bool {
 	return true
 }
 
-func run(o runOpts) error {
+// run does one experiment, writes its evidence to o.out and returns the
+// report.
+func run(o runOpts) (Report, error) {
 	// The children run in their own process groups, so a terminal interrupt
 	// does not reach them. Cancel the context instead, so the deferred stops
 	// run and the temporary webhook is deleted.
@@ -202,15 +205,15 @@ func run(o runOpts) error {
 
 	source, err := filepath.Abs(o.source)
 	if err != nil {
-		return err
+		return Report{}, err
 	}
 	if o.work == "" {
 		if o.work, err = os.MkdirTemp("", "lab-experiment-"); err != nil {
-			return err
+			return Report{}, err
 		}
 	}
 	if o.work, err = filepath.Abs(o.work); err != nil {
-		return err
+		return Report{}, err
 	}
 	if !o.keepWork {
 		defer os.RemoveAll(o.work)
@@ -219,24 +222,24 @@ func run(o runOpts) error {
 
 	repo := filepath.Join(o.work, "repo")
 	if err := sh(ctx, "", "git", "clone", "--quiet", "--no-local", source, repo); err != nil {
-		return err
+		return Report{}, err
 	}
 	// Build the services from the clone, so they match the base commit.
 	bin := filepath.Join(o.work, "bin")
 	for _, c := range []string{"receiver", "scheduler"} {
 		if err := sh(ctx, repo, "go", "build", "-o", filepath.Join(bin, c), "./cmd/"+c); err != nil {
-			return fmt.Errorf("build %s: %w", c, err)
+			return Report{}, fmt.Errorf("build %s: %w", c, err)
 		}
 	}
 	if err := git(ctx, repo, "checkout", "--quiet", "-B", o.cfg.Branch); err != nil {
-		return err
+		return Report{}, err
 	}
 	if left, _ := filepath.Glob(filepath.Join(repo, "subject/changes/*.txt")); len(left) > 0 {
-		return fmt.Errorf("source has change files already: %v", left)
+		return Report{}, fmt.Errorf("source has change files already: %v", left)
 	}
 	base, err := gitOut(ctx, repo, "rev-parse", "HEAD")
 	if err != nil {
-		return err
+		return Report{}, err
 	}
 
 	secretBytes := make([]byte, 24)
@@ -252,13 +255,13 @@ func run(o runOpts) error {
 	if o.cfg.Mode == "github" {
 		o.remote = "https://github.com/" + o.cfg.GitHubRepo + ".git"
 		if err := git(ctx, repo, "remote", "set-url", "origin", o.remote); err != nil {
-			return err
+			return Report{}, err
 		}
 		// Start from a fresh branch so the first push creates it.
 		if out, _ := gitOut(ctx, repo, "ls-remote", "--heads", "origin", o.cfg.Branch); out != "" {
 			logf("deleting the old remote branch %s", o.cfg.Branch)
 			if err := git(ctx, repo, "push", "--quiet", "origin", "--delete", o.cfg.Branch); err != nil {
-				return err
+				return Report{}, err
 			}
 		}
 	}
@@ -271,7 +274,7 @@ func run(o runOpts) error {
 	}
 	sched, err := start(o.work, "scheduler", filepath.Join(bin, "scheduler"), schedArgs, knobs)
 	if err != nil {
-		return err
+		return Report{}, err
 	}
 	defer sched.stop()
 	recv, err := start(o.work, "receiver", filepath.Join(bin, "receiver"), []string{
@@ -280,12 +283,12 @@ func run(o runOpts) error {
 		"-scheduler", "http://" + schedAddr, "-run-prefix", o.cfg.Name, "-debounce", o.debounce.String(),
 	}, []string{"LAB_WEBHOOK_SECRET=" + secret})
 	if err != nil {
-		return err
+		return Report{}, err
 	}
 	defer recv.stop()
 	for _, a := range []string{schedAddr, recvAddr} {
 		if err := waitHealthy(ctx, "http://"+a+"/healthz"); err != nil {
-			return err
+			return Report{}, err
 		}
 	}
 
@@ -293,7 +296,7 @@ func run(o runOpts) error {
 	if o.cfg.Mode == "github" && o.forward {
 		fwd, err = startForward(ctx, o.work, o.cfg.GitHubRepo, "http://"+recvAddr+"/webhook", secret)
 		if err != nil {
-			return err
+			return Report{}, err
 		}
 		defer fwd.stop()
 	}
@@ -303,10 +306,10 @@ func run(o runOpts) error {
 		// Create the branch at the base commit. The push event sets the
 		// starting verified-green point.
 		if err := git(ctx, repo, "push", "--quiet", "origin", "HEAD:refs/heads/"+o.cfg.Branch); err != nil {
-			return err
+			return Report{}, err
 		}
 		if err := waitGreen(ctx, recvAddr); err != nil {
-			return fmt.Errorf("the branch creation webhook never arrived: %w", err)
+			return Report{}, fmt.Errorf("the branch creation webhook never arrived: %w", err)
 		}
 	}
 
@@ -321,14 +324,14 @@ func run(o runOpts) error {
 		}
 		sha, msg, err := commitChange(ctx, repo, i, kind, o.cfg.Broken)
 		if err != nil {
-			return err
+			return Report{}, err
 		}
 		if o.cfg.Mode == "local" {
 			if err := deliverPush(ctx, recvAddr, secret, o.cfg.Branch, prev, sha, msg); err != nil {
-				return err
+				return Report{}, err
 			}
 		} else if err := git(ctx, repo, "push", "--quiet", "origin", "HEAD:refs/heads/"+o.cfg.Branch); err != nil {
-			return err
+			return Report{}, err
 		}
 		rep.Pushed = append(rep.Pushed, Pushed{Seq: i, SHA: sha, Kind: kind, PushedAt: time.Now().UTC()})
 		logf("pushed %d/%d %s (%s)", i, o.cfg.Commits, sha[:7], kind)
@@ -336,7 +339,7 @@ func run(o runOpts) error {
 		if i < o.cfg.Commits {
 			select {
 			case <-ctx.Done():
-				return ctx.Err()
+				return Report{}, ctx.Err()
 			case <-time.After(time.Duration(o.cfg.IntervalSec * float64(time.Second))):
 			}
 		}
@@ -346,16 +349,16 @@ func run(o runOpts) error {
 	rep.FinishedAt = time.Now().UTC()
 	logf("outcome: %s", rep.Outcome)
 	if err := getJSON("http://"+recvAddr+"/state", &rep.State); err != nil {
-		return err
+		return Report{}, err
 	}
 	if err := getJSON("http://"+schedAddr+"/runs", &rep.Runs); err != nil {
-		return err
+		return Report{}, err
 	}
 	fwd.stop()
 	recv.stop()
 	sched.stop()
 	rep.Summary = summarize(rep)
-	return writeEvidence(o, rep)
+	return rep, writeEvidence(o, rep)
 }
 
 // httpClient talks to the local receiver and scheduler. The timeout keeps a
@@ -469,6 +472,13 @@ func waitGreen(ctx context.Context, addr string) error {
 	return errors.New("timed out")
 }
 
+// The ways a run can end, as written in the reports.
+const (
+	outcomeVerified = "all verified"
+	outcomeStalled  = "stalled"
+	outcomeTimedOut = "timed out"
+)
+
 // waitDone polls the receiver until every commit is verified, or it has
 // stalled with nothing in flight, or the context ends.
 func waitDone(ctx context.Context, addr string, commits int) string {
@@ -476,15 +486,15 @@ func waitDone(ctx context.Context, addr string, commits int) string {
 		var st store.State
 		if err := getJSON("http://"+addr+"/state", &st); err == nil && len(st.Commits) >= commits {
 			if len(st.Pending()) == 0 && st.Current() == nil {
-				return "all verified"
+				return outcomeVerified
 			}
 			if st.Stalled && st.Current() == nil {
-				return "stalled"
+				return outcomeStalled
 			}
 		}
 		select {
 		case <-ctx.Done():
-			return "timed out"
+			return outcomeTimedOut
 		case <-time.After(500 * time.Millisecond):
 		}
 	}

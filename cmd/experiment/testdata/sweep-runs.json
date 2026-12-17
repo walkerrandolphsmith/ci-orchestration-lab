@@ -1,0 +1,80 @@
+[
+ {
+  "name": "sw-nested-p0.12-s01",
+  "strategy": "nested",
+  "flake_rate": 0.12,
+  "flake_seed": "s01",
+  "outcome": "all verified",
+  "summary": {
+   "verified": 32,
+   "runs": 25,
+   "time_to_verify_seconds": 32.198847,
+   "runner_modeled_seconds": 15570
+  }
+ },
+ {
+  "name": "sw-batch-p0.12-s01",
+  "strategy": "batch",
+  "flake_rate": 0.12,
+  "flake_seed": "s01",
+  "outcome": "stalled",
+  "summary": {
+   "verified": 1,
+   "runs": 4,
+   "time_to_verify_seconds": 3.337133,
+   "runner_modeled_seconds": 2970
+  }
+ },
+ {
+  "name": "sw-serial-p0.12-s01",
+  "strategy": "serial",
+  "flake_rate": 0.12,
+  "flake_seed": "s01",
+  "outcome": "stalled",
+  "summary": {
+   "verified": 21,
+   "runs": 28,
+   "time_to_verify_seconds": 84.004517,
+   "runner_modeled_seconds": 14280
+  }
+ },
+ {
+  "name": "sw-nested-p0.12-s02",
+  "strategy": "nested",
+  "flake_rate": 0.12,
+  "flake_seed": "s02",
+  "outcome": "all verified",
+  "summary": {
+   "verified": 32,
+   "runs": 25,
+   "time_to_verify_seconds": 29.801791,
+   "runner_modeled_seconds": 14850
+  }
+ },
+ {
+  "name": "sw-batch-p0.12-s02",
+  "strategy": "batch",
+  "flake_rate": 0.12,
+  "flake_seed": "s02",
+  "outcome": "stalled",
+  "summary": {
+   "verified": 1,
+   "runs": 4,
+   "time_to_verify_seconds": 3.289736,
+   "runner_modeled_seconds": 2970
+  }
+ },
+ {
+  "name": "sw-serial-p0.12-s02",
+  "strategy": "serial",
+  "flake_rate": 0.12,
+  "flake_seed": "s02",
+  "outcome": "all verified",
+  "summary": {
+   "verified": 32,
+   "runs": 38,
+   "time_to_verify_seconds": 128.952405,
+   "runner_modeled_seconds": 19380
+  }
+ }
+]

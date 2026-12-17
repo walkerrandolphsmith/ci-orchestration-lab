@@ -30,7 +30,7 @@ const zeroSHA = "0000000000000000000000000000000000000000"
 type Config struct {
 	// Branch is the orchestrated branch, without refs/heads/.
 	Branch string
-	// Strategy is strategy.Nested or strategy.Serial.
+	// Strategy is strategy.Nested, strategy.Batch or strategy.Serial.
 	Strategy string
 	// MaxBatch caps the largest shard.
 	MaxBatch int

@@ -11,6 +11,7 @@ import (
 
 	"github.com/walkerrandolphsmith/ci-orchestration-lab/internal/protocol"
 	"github.com/walkerrandolphsmith/ci-orchestration-lab/internal/store"
+	"github.com/walkerrandolphsmith/ci-orchestration-lab/internal/strategy"
 )
 
 // Summary holds the numbers the README cites.
@@ -271,7 +272,7 @@ func markdown(r Report) string {
 	fmt.Fprintf(&b, "| Flake rate | %g per change test, seed `%s` |\n", c.FlakeRate, c.FlakeSeed)
 	fmt.Fprintf(&b, "| Time scale | %g real seconds per modeled second |\n", c.TimeScale)
 	fmt.Fprintf(&b, "| Scheduler | %s executor, concurrency %d |\n", r.Runs.Executor, c.Concurrency)
-	if c.Strategy == "nested" {
+	if c.Strategy != strategy.Serial {
 		fmt.Fprintf(&b, "| Largest shard | %d commits |\n", c.MaxBatch)
 	}
 	b.WriteString("\n## Summary\n\n| Measure | Value |\n|---|---|\n")

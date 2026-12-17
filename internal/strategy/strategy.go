@@ -19,12 +19,15 @@ const (
 	// commit.
 	Nested = "nested"
 	// Serial runs one pipeline per commit, one at a time. It is the
-	// baseline.
+	// first baseline.
 	Serial = "serial"
+	// Batch runs one shard of all pending commits, with no smaller shard to
+	// fall back to. It is the baseline that shows what the nested shards add.
+	Batch = "batch"
 )
 
 // Valid reports whether name is a known strategy.
-func Valid(name string) bool { return name == Nested || name == Serial }
+func Valid(name string) bool { return name == Nested || name == Batch || name == Serial }
 
 // Sizes returns the shard sizes to run for n pending commits, largest
 // first, without duplicates. maxBatch caps the largest shard (0 means no
@@ -39,6 +42,9 @@ func Sizes(name string, n, maxBatch int) []int {
 	b := n
 	if maxBatch > 0 && b > maxBatch {
 		b = maxBatch
+	}
+	if name == Batch {
+		return []int{b}
 	}
 	cand := []int{b, ceilDiv(b, 2), ceilDiv(b, 4), 1}
 	var out []int

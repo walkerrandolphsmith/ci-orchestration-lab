@@ -3,7 +3,7 @@ SHELL := bash
 .SHELLFLAGS := -eu -o pipefail -c
 .DEFAULT_GOAL := help
 
-.PHONY: help build test lint subject evidence-local evidence-github
+.PHONY: help build test lint subject evidence-local evidence-sweep evidence-github
 
 help: ## List the targets
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F':.*## ' '{printf "  %-16s %s\n", $$1, $$2}'
@@ -25,6 +25,9 @@ lint: ## gofmt, go vet and shellcheck
 
 evidence-local: ## Run the local experiments and rewrite docs/evidence/local-*
 	scripts/evidence-local.sh
+
+evidence-sweep: ## Run the seed sweep and rewrite docs/evidence/sweep.*
+	scripts/evidence-sweep.sh
 
 evidence-github: ## Run the GitHub experiments and rewrite docs/evidence/gh-*
 	scripts/evidence-github.sh
